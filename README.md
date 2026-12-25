@@ -50,18 +50,18 @@ as regenerable backups.
 
 | set | instances | our count, under the set's stated grading | reference solver on the same host | CSV | commit | date |
 |---|---:|---|---|---|---|---|
-| Netlib | 94 | **83 of 94** (exact optimum and verified, `passed`) | - | `bench/results/netlib-full-1659c8b.csv` | `1659c8b` | 2026-11-16 |
-| Netlib certified bounds | 94 | **93 of 94** (optimal answer within 1e-6 of a rigorous bound the verifier re-derives, with `certified_gap_seconds=120`) | - | `bench/results/certified-gap-netlib-full-1659c8b.csv` | `1659c8b` | 2026-11-16 |
-| Netlib infeasible | 29 | **29 of 29** (certified infeasible, `passed`) | - | `bench/results/netlib-infeasible-1659c8b.csv` | `1659c8b` | 2026-11-16 |
-| Kennington | 16 | **16 of 16** (matches published optimum and verified, `passed`) | - | `bench/results/kennington-full-1659c8b.csv` | `1659c8b` | 2026-11-16 |
+| Netlib | 94 | **83 of 94** (exact optimum and verified, `passed`) | - | `bench/results/netlib-full-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
+| Netlib certified bounds | 94 | **93 of 94** (optimal answer within 1e-6 of a rigorous bound the verifier re-derives, with `certified_gap_seconds=120`) | - | `bench/results/certified-gap-netlib-full-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
+| Netlib infeasible | 29 | **29 of 29** (certified infeasible, `passed`) | - | `bench/results/netlib-infeasible-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
+| Kennington | 16 | **16 of 16** (matches published optimum and verified, `passed`) | - | `bench/results/kennington-full-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
 | Mittelmann | 16 | **7 of 16** (matches HiGHS's objective and verified, `passed`) | HiGHS (objective check) | `bench/results/mittelmann-2e53805.csv` | `2e53805` | 2026-11-16 |
-| MIPLIB 3 | 65 | **46 of 65** (proved the published optimum and verified, best of 3 seeds, 60 s, 1 thread) | HiGHS 50 of 65 (same job, same rule) | `bench/results/miplib3-60s-seeds3-243006f.csv` | `243006f` | 2026-11-16 |
-| MIPLIB 2017 | 30 | **14 of 30** (matched the published optimum and verified) | - | `bench/results/miplib-ad57c03.csv` | `ad57c03` | 2026-09-27 |
-| Maros-Meszaros (QP) | 138 | **129 of 138** (within relative 1e-6 of the reference and verified, `passed`) | - | `bench/results/maros-meszaros-1659c8b.csv` | `1659c8b` | 2026-11-16 |
+| MIPLIB 3 | 65 | **46 of 65** (proved the published optimum and verified, best of 3 seeds, 60 s, 1 thread) | HiGHS 50 of 65 (same job, same rule) | `bench/results/miplib3-60s-seeds3-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
+| MIPLIB 2017 | 30 | **18 of 30** (matched the published optimum and verified) | - | `bench/results/miplib-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
+| Maros-Meszaros (QP) | 138 | **131 of 138** (within relative 1e-6 of the reference and verified, `passed`) | - | `bench/results/maros-meszaros-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
 | Maros-Meszaros head-to-head (QP) | 138 | **129 of 138** (matched within 1e-6 and verified, every solver graded the same, 60 s) | PIQP 128 of 138, Clarabel 90 of 138, SCS 65 of 138, OSQP 46 of 138 | `bench/results/head-to-head-maros-meszaros-1659c8b.csv` | `1659c8b` | 2026-11-16 |
 | Refinery QP, convex cost (13k / 110k / 1M columns) | 3 | **2 of 3** (matched the constructed optimum within 1e-6 and verified, default engine, 600 s) | HiGHS QP 0 of 3 (same job, same rule) | `bench/results/head-to-head-refinery-qp-90d952a.csv` | `90d952a` | 2026-11-11 |
 | QPLIB (convex) | 16 | **9 of 16** (within relative 1e-6 of the published or best-known value and verified, `passed`) | - | `bench/results/qplib-5a39fb2.csv` | `5a39fb2` | 2026-10-01 |
-| Stress set | 126 | **117 of 126** (verdict `correct`) | - | `bench/results/stress-1659c8b.csv` | `1659c8b` | 2026-11-16 |
+| Stress set | 126 | **118 of 126** (verdict `correct`) | - | `bench/results/stress-1fc8526b.csv` | `1fc8526b` | 2026-11-27 |
 | GPU, real instances (A100) | 3 | **2 of 3** (faster than the faster CPU arm on the same instance) | construction, highs | `bench/results/gpu-real-a100-fdd1f35.csv` | `fdd1f35` | 2026-09-27 |
 | GPU, real instances (L4) | 3 | **2 of 3** (faster than the faster CPU arm on the same instance) | construction, highs | `bench/results/gpu-real-l4-58a8374.csv` | `58a8374` | 2026-09-25 |
 
@@ -71,12 +71,12 @@ as regenerable backups.
 
 | suite | instances | limit | SANKHYA | HiGHS | SCIP | CBC | GLPK | CSV | commit |
 |---|---:|---:|---|---|---|---|---|---|---|
-| Netlib LP | 94 | 120 s | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 90 / 0 | 94 / 94 / 93 / 0 | `bench/results/head-to-head-netlib-1659c8b.csv` | `1659c8b` |
-| MIPLIB 3 MILP | 65 | 60 s | 45 / 44 / 45 / 0 | 53 / 50 / 53 / 0 | 51 / 46 / 51 / 0 | 49 / 48 / 49 / 0 | 34 / 33 / 33 / 0 | `bench/results/head-to-head-miplib3-60s-5ce0630.csv` | `5ce0630` |
-| Stress set LP | 126 | 60 s | 117 / 117 / 118 / 0 | 116 / 28 / 42 / 86 | 97 / 27 / 23 / 69 | 126 / 59 / 55 / 24 | 126 / 45 / 40 / 60 | `bench/results/stress-1659c8b.csv` | `1659c8b` |
+| Netlib LP | 94 | 120 s | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 90 / 0 | 94 / 94 / 93 / 0 | `bench/results/head-to-head-netlib-1fc8526b.csv` | `1fc8526b` |
+| MIPLIB 3 MILP | 65 | 60 s | 46 / 45 / 46 / 0 | 53 / 50 / 53 / 0 | 51 / 46 / 51 / 0 | 49 / 48 / 49 / 0 | 34 / 33 / 33 / 0 | `bench/results/head-to-head-miplib3-60s-1fc8526b.csv` | `1fc8526b` |
+| Stress set LP | 126 | 60 s | 118 / 118 / 119 / 0 | 116 / 28 / 41 / 86 | 97 / 27 / 23 / 69 | 126 / 59 / 55 / 24 | 126 / 45 / 40 / 60 | `bench/results/stress-1fc8526b.csv` | `1fc8526b` |
 | Maros-Meszaros QP | 138 | 60 s | 131 / 129 / 131 / 2 | 102 / 94 / 28 / 8 | 87 / 85 / 60 / 2 | no QP | no QP | `bench/results/head-to-head-maros-meszaros-partial-1659c8b.csv` | `1659c8b` |
 
-Netlib LP, matched and verified: SANKHYA 94, HiGHS 94, SCIP 94, GLPK 93, CBC 90. MIPLIB 3 MILP, matched and verified: HiGHS 50, CBC 48, SCIP 46, SANKHYA 44, GLPK 32. Stress set LP, graded correct: SANKHYA 117, CBC 59, GLPK 45, HiGHS 28, SCIP 27. Maros-Meszaros QP, matched and verified: SANKHYA 129, SCIP 58, HiGHS 28.
+Netlib LP, matched and verified: SANKHYA 94, HiGHS 94, SCIP 94, GLPK 93, CBC 90. MIPLIB 3 MILP, matched and verified: HiGHS 50, CBC 48, SCIP 46, SANKHYA 45, GLPK 32. Stress set LP, graded correct: SANKHYA 118, CBC 59, GLPK 45, HiGHS 28, SCIP 27. Maros-Meszaros QP, matched and verified: SANKHYA 129, SCIP 58, HiGHS 28.
 
 **HiGHS off its defaults, `qp_regularization_value = 0`** (same job, same files, not the HiGHS column above): at its defaults HiGHS solves a regularized QP (`qp_regularization_value = 1e-7` in its manual) and its point misses the stationarity of the QP as stated by 1e-7 |x_j|; with the regularization off it reads **106 / 103 / 84 / 3**, 84 matched and verified, of 138; not optimal: 1 `crashed`, 11 `solve error`, 20 `time_limit`.
 
