@@ -105,12 +105,12 @@ the one stamped in the file's rows, the build that produced it.
 | Netlib LP, full set: 94 of 94 within 1e-6 of Koch's exact optimum and verified; 83 match the readme; 94 accepted by the independent verifier | `bench/results/netlib-full-1fc8526b.csv` | `1fc8526b` |
 | Head-to-head, Netlib LP, 92 instances: SGM10 0.229 s against HiGHS 0.128 s; against HiGHS faster on 5, tie on 81, slower on 6 | `bench/results/head-to-head-netlib-1fc8526b.csv` | `1fc8526b` |
 | Head-to-head, Kennington LP, 16 instances: SGM10 1.425 s against HiGHS 1.295 s; against HiGHS faster on 5, tie on 5, slower on 6 | `bench/results/head-to-head-kennington-1fc8526b.csv` | `1fc8526b` |
-| Head-to-head, Maros-Meszaros QP, 138 instances: SGM10 2.387 s against HiGHS 37.928 s; against HiGHS faster on 107, tie on 21, slower on 2 | `bench/results/head-to-head-maros-meszaros-1659c8b.csv` | `1659c8b` |
-| Safe bounds on Netlib: 93 of 94 optimal answers certified to 1e-6 by a rigorous bound, 0 with no finite bound (with `certified_gap_seconds=120`) | `bench/results/certified-gap-netlib-full-1fc8526b.csv` | `1fc8526b` |
+| Head-to-head, Maros-Meszaros QP, 138 instances: SGM10 2.398 s against HiGHS 38.044 s; against HiGHS faster on 109, tie on 20, slower on 3 | `bench/results/head-to-head-maros-meszaros-1fc8526b.csv` | `1fc8526b` |
+| Safe bounds on Netlib: 94 of 94 optimal answers certified to 1e-6 by a rigorous bound, 0 with no finite bound (with `certified_gap_seconds=120`) | `bench/results/certified-gap-netlib-full-d412fae9.csv` | `d412fae9` |
 | Netlib infeasible set, verdict with a verified Farkas certificate: 29 of 29 | `bench/results/netlib-infeasible-1fc8526b.csv` | `1fc8526b` |
 | Exact sensitivity: 69 of 96 LPs with every dual, reduced cost and range re-derived in rational arithmetic; 4,479 of 431,730 floating-point values corrected | `bench/results/exact-sensitivity-60455ce.csv` | `60455ce` |
 | Kennington LP, matched and verified: 16 of 16 | `bench/results/kennington-full-1fc8526b.csv` | `1fc8526b` |
-| Mittelmann LP, solved and verified inside the limit: 7 of 16 | `bench/results/mittelmann-2e53805.csv` | `2e53805` |
+| Mittelmann LP, solved and verified inside the limit: 8 of 16 | `bench/results/mittelmann-1fc8526b.csv` | `1fc8526b` |
 | MIPLIB 2017 easy set: 18 of 30 reach the published optimum, 10 prove it | `bench/results/miplib-1fc8526b.csv` | `1fc8526b` |
 | Maros-Meszaros convex QP: 131 of 138 at the published objective, 137 verifier-accepted, 0 optimal answers rejected | `bench/results/maros-meszaros-1fc8526b.csv` | `1fc8526b` |
 | Hock-Schittkowski NLP: 64 of 70 at the published objective, 70 accepted by the checker | `bench/results/nlp-hs-ad57c03.csv` | `ad57c03` |
@@ -184,34 +184,34 @@ machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB 
 
 ### Maros-Meszaros QP
 
-`bench/results/head-to-head-maros-meszaros-1659c8b.csv`, commit `1659c8b`, 60 s limit, machine
-`github-actions ubuntu-24.04; AMD EPYC 9V45 96-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`.
+`bench/results/head-to-head-maros-meszaros-1fc8526b.csv`, commit `1fc8526b`, 60 s limit, machine
+`github-actions ubuntu-24.04; AMD EPYC 9V74 80-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`.
 
 | solver | version | runs | solved | matched | verified | checked on | SGM time, shift 10 s |
 |---|---|---:|---:|---:|---:|---|---:|
-| SANKHYA | 1659c8b | 138 | 131 | 129 | 131 | primal+dual | 2.387 s |
-| HiGHS | 1.16.0 | 138 | 102 | 94 | 28 | primal+dual | 37.928 s |
-| HiGHS, QP regularization 0 | 1.16.0 | 138 | 106 | 103 | 84 | primal+dual | 12.899 s |
-| SCIP | 10.0.2 | 138 | 87 | 85 | 60 | primal-only | 23.655 s |
-| CBC/Clp | 1.17.9 | 138 | 129 | 115 | 64 | primal+dual | 20.019 s |
+| SANKHYA | 1fc8526b | 138 | 133 | 131 | 133 | primal+dual | 2.398 s |
+| HiGHS | 1.16.0 | 138 | 102 | 94 | 28 | primal+dual | 38.044 s |
+| HiGHS, QP regularization 0 | 1.16.0 | 138 | 106 | 103 | 84 | primal+dual | 13.428 s |
+| SCIP | 10.0.2 | 138 | 87 | 85 | 60 | primal-only | 24.403 s |
+| CBC/Clp | 1.17.9 | 138 | 129 | 115 | 64 | primal+dual | 20.182 s |
 | GLPK | - | 138 | unsupported | - | - | - | - |
-| OSQP | 1.1.3 | 138 | 65 | 61 | 48 | primal-only | 26.644 s |
-| Clarabel | 0.11.1 | 138 | 132 | 105 | 107 | primal-only | 10.074 s |
-| PIQP | 0.7.0 | 138 | 136 | 130 | 134 | primal-only | 1.932 s |
-| SCS | 3.3.2 | 138 | 124 | 101 | 65 | primal-only | 18.506 s |
+| OSQP | 1.1.3 | 138 | 65 | 61 | 48 | primal-only | 26.669 s |
+| Clarabel | 0.11.1 | 138 | 132 | 105 | 107 | primal-only | 10.219 s |
+| PIQP | 0.8.0 | 138 | 136 | 130 | 134 | primal-only | 2.087 s |
+| SCS | 3.3.2 | 138 | 124 | 101 | 65 | primal-only | 18.623 s |
 
 **Instance by instance, SANKHYA against each rival:**
 
 | against | instances compared | SANKHYA faster | tie | rival faster | median of SANKHYA's time over the rival's, floored | the same, clocks as recorded |
 |---|---:|---:|---:|---:|---:|---:|
-| HiGHS | 130 | 107 | 21 | 2 | 1.00x | 0.21x |
-| HiGHS, QP regularization 0 | 130 | 70 | 52 | 8 | 1.00x | 0.33x |
-| SCIP | 130 | 100 | 25 | 5 | 1.00x | 0.09x |
-| CBC/Clp | 130 | 80 | 34 | 16 | 1.00x | 0.39x |
-| OSQP | 130 | 88 | 40 | 2 | 1.00x | 1.58x |
-| Clarabel | 132 | 49 | 67 | 16 | 1.00x | 1.41x |
-| PIQP | 134 | 6 | 86 | 42 | 1.00x | 3.16x |
-| SCS | 129 | 71 | 53 | 5 | 1.00x | 0.66x |
+| HiGHS | 132 | 109 | 20 | 3 | 1.00x | 0.22x |
+| HiGHS, QP regularization 0 | 132 | 71 | 52 | 9 | 1.00x | 0.35x |
+| SCIP | 131 | 103 | 24 | 4 | 0.86x | 0.11x |
+| CBC/Clp | 132 | 82 | 34 | 16 | 1.00x | 0.46x |
+| OSQP | 132 | 90 | 40 | 2 | 1.00x | 1.62x |
+| Clarabel | 133 | 51 | 66 | 16 | 1.00x | 1.50x |
+| PIQP | 134 | 6 | 83 | 45 | 1.00x | 3.49x |
+| SCS | 131 | 73 | 52 | 6 | 1.00x | 0.70x |
 
 *A tie is two times within 10% of each other, or both under 0.1 s (the coarsest clock here cannot tell those apart). A run that did not count loses to one that did, and an instance on which neither counted is left out. Both medians are over the instances both solvers counted on, and above 1x SANKHYA is the slower one: the first floors each time at 0.1 s as the profile below does, the second takes each solver's clock as recorded, which on instances of a few milliseconds is a ratio of start-up costs and, for a solver that prints 0.0, is left out.*
 
@@ -229,9 +229,9 @@ machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB 
 - **Certificates of infeasibility.** 29 of 29 of Netlib's
   infeasible LPs end with a Farkas certificate the verifier accepts (`bench/results/netlib-infeasible-1fc8526b.csv`,
   section 3a). A verdict with no certificate is not counted.
-- **Safe bounds.** 93 of 94 optimal Netlib answers carry a
+- **Safe bounds.** 94 of 94 optimal Netlib answers carry a
   Neumaier-Shcherbina bound within 1e-6 of the objective, re-derived exactly by the
-  verifier; 0 have no finite bound and say so (`bench/results/certified-gap-netlib-full-1fc8526b.csv`,
+  verifier; 0 have no finite bound and say so (`bench/results/certified-gap-netlib-full-d412fae9.csv`,
   section 1c.2).
 - **Exact sensitivity.** On 69 of 96 LPs every dual, reduced cost and range
   was re-derived in rational arithmetic, correcting 4,479 of 431,730
@@ -246,14 +246,14 @@ machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB 
   0.128 s; Kennington 1.425 s against
   1.295 s, slower on 6 of
   16 instances (`bench/results/head-to-head-netlib-1fc8526b.csv`, `bench/results/head-to-head-kennington-1fc8526b.csv`).
-- **Large LPs.** Mittelmann: 7 of 16 inside the limit
-  (`bench/results/mittelmann-2e53805.csv`, `docs/BENCHMARKS.md` section 1d).
+- **Large LPs.** Mittelmann: 8 of 16 inside the limit
+  (`bench/results/mittelmann-1fc8526b.csv`, `docs/BENCHMARKS.md` section 1d).
 - **MILP proofs.** 10 of 30 MIPLIB instances proved, 18
   at the published optimum (`bench/results/miplib-1fc8526b.csv`, section 2).
 - **Declined instances.** Stress set: 8 of 126 declined,
   0 wrong (`bench/results/stress-1fc8526b.csv`, section 5b). Maros-Meszaros: 133
   of 138 optimal (`bench/results/maros-meszaros-1fc8526b.csv`, section 2b). Safe bounds: 0 of
-  94 with no finite bound (`bench/results/certified-gap-netlib-full-1fc8526b.csv`).
+  94 with no finite bound (`bench/results/certified-gap-netlib-full-d412fae9.csv`).
 - **No real industrial model.** Every refinery number is from a generated model.
 - **The GPU, against the faster CPU arm of the same engine** (`bench/results/gpu-real-a100-fdd1f35.csv`, commit
   `fdd1f35`, NVIDIA A100-SXM4-40GB; `docs/BENCHMARKS.md` section 1g.3, where the small-model losses
@@ -359,15 +359,15 @@ Slower in the aggregate. Shifted geometric mean with a 10 s shift over 92 instan
 
 **Q6. And on larger LPs?**
 
-On the Kennington set HiGHS is clearly ahead: SGM 1.425 s against 1.295 s, SANKHYA faster on 5 of 16 and slower on 6, a median ratio of 1.00x. On Mittelmann's LPs SANKHYA finishes 7 of 16 inside the limit. Speed at size is the main open work.
+On the Kennington set HiGHS is clearly ahead: SGM 1.425 s against 1.295 s, SANKHYA faster on 5 of 16 and slower on 6, a median ratio of 1.00x. On Mittelmann's LPs SANKHYA finishes 8 of 16 inside the limit. Speed at size is the main open work.
 
-*Evidence: `bench/results/head-to-head-kennington-1fc8526b.csv`, section 4a.2; `bench/results/mittelmann-2e53805.csv`, section 1d of `docs/BENCHMARKS.md`.*
+*Evidence: `bench/results/head-to-head-kennington-1fc8526b.csv`, section 4a.2; `bench/results/mittelmann-1fc8526b.csv`, section 1d of `docs/BENCHMARKS.md`.*
 
 **Q7. How does the QP engine compare?**
 
-On the Maros-Meszaros convex QPs in the head-to-head run SANKHYA reports optimal on 131 of 138, at the published objective on 129, and the verifier accepts 129 of those; HiGHS reports optimal on 102, at the published objective on 94, and the verifier accepts 28, the rest failing its 1e-7 dual feasibility or 1e-6 gap conditions by small margins (each named in section 4a.3), so the SGM of 2.387 s against 37.928 s rests on the verifier's tolerances as much as on speed. In SANKHYA's own run 131 of 138 reach the published objective and 0 `optimal` answers are rejected by the verifier.
+On the Maros-Meszaros convex QPs in the head-to-head run SANKHYA reports optimal on 133 of 138, at the published objective on 131, and the verifier accepts 131 of those; HiGHS reports optimal on 102, at the published objective on 94, and the verifier accepts 28, the rest failing its 1e-7 dual feasibility or 1e-6 gap conditions by small margins (each named in section 4a.3), so the SGM of 2.398 s against 38.044 s rests on the verifier's tolerances as much as on speed. In SANKHYA's own run 131 of 138 reach the published objective and 0 `optimal` answers are rejected by the verifier.
 
-*Evidence: `bench/results/head-to-head-maros-meszaros-1659c8b.csv`, `docs/BENCHMARKS.md` section 4a.3; `bench/results/maros-meszaros-1fc8526b.csv`, section 2b.*
+*Evidence: `bench/results/head-to-head-maros-meszaros-1fc8526b.csv`, `docs/BENCHMARKS.md` section 4a.3; `bench/results/maros-meszaros-1fc8526b.csv`, section 2b.*
 
 **Q8. What does the GPU actually buy?**
 
@@ -407,9 +407,9 @@ A Farkas certificate, written to the solution file and checked by the verifier: 
 
 **Q14. What is a "safe bound", and why does it matter to a planner?**
 
-A lower bound on the true optimum computed from the reported duals with outward rounding (Neumaier and Shcherbina), so it holds despite floating-point error, and re-derived exactly by the verifier. Of 94 optimal Netlib answers, 93 are certified within 1e-6 of the true optimum this way, 1 have a looser finite bound and 0 have none, and the file then claims nothing.
+A lower bound on the true optimum computed from the reported duals with outward rounding (Neumaier and Shcherbina), so it holds despite floating-point error, and re-derived exactly by the verifier. Of 94 optimal Netlib answers, 94 are certified within 1e-6 of the true optimum this way, 0 have a looser finite bound and 0 have none, and the file then claims nothing.
 
-*Evidence: `bench/results/certified-gap-netlib-full-1fc8526b.csv` at `1fc8526b`; `docs/BENCHMARKS.md` section 1c.2.*
+*Evidence: `bench/results/certified-gap-netlib-full-d412fae9.csv` at `d412fae9`; `docs/BENCHMARKS.md` section 1c.2.*
 
 **Q15. Can the shadow prices be trusted for pricing decisions?**
 
