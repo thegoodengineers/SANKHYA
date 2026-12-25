@@ -2854,7 +2854,9 @@ def main() -> int:
     kennington_engine_csvs = {engine: newest_option_run("kennington-*.csv",
                                                         f"algorithm={engine}")
                               for engine in KENNINGTON_ENGINES}
-    milp_csv = newest("miplib-*.csv", prefix="miplib")
+    # mip_threads=1: tier 1 is reported at one thread, as MIPLIB 3 is (latest_result.py).
+    milp_csv = latest_result.latest("miplib-*.csv", prefix="miplib",
+                                    allowed_options=latest_result.MIPLIB3_TIER_OPTIONS)
     milp_tier2_csv = newest("miplib-tier2-seeds*-*.csv")
     # A/B legs carry their option in solver_options, which latest() skips by design; each leg
     # is read by the option it measures (#501, #506).

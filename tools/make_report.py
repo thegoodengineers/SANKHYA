@@ -264,7 +264,11 @@ def gather() -> None:
              m_passed("Kennington LP, matched and verified"))
     evidence("mittelmann", new("mittelmann-*.csv"),
              m_passed("Mittelmann LP, solved and verified inside the limit"))
-    evidence("miplib", new("miplib-*.csv", prefix="miplib"), m_miplib)
+    # mip_threads=1: tier 1 is reported at one thread, as MIPLIB 3 is (latest_result.py).
+    evidence("miplib",
+             mbd.latest_result.latest("miplib-*.csv", prefix="miplib",
+                                      allowed_options=mbd.latest_result.MIPLIB3_TIER_OPTIONS),
+             m_miplib)
     evidence("maros", new("maros-meszaros-*.csv", prefix="maros-meszaros"), m_maros)
     evidence("hs", new("nlp-hs-*.csv"), m_nlp("Hock-Schittkowski NLP"))
     evidence("minlp", new("nlp-minlplib-*.csv"), m_nlp("Convex MINLPLib"))

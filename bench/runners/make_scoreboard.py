@@ -255,7 +255,8 @@ def qplib_row() -> Row | None:
 
 
 def miplib_row() -> Row | None:
-    path = latest_result.latest("miplib-*.csv", prefix="miplib")
+    path = latest_result.latest("miplib-*.csv", prefix="miplib",
+                                allowed_options=latest_result.MIPLIB3_TIER_OPTIONS)
     if path is None:
         return None
     rows = read_csv(path)
