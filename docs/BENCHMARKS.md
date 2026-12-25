@@ -272,8 +272,8 @@ Every instance in Netlib's summary table. Both tiers above are defined by a row 
 makes them the easier half of the library by construction; this is the number Phase 6's
 ">= 95% of Netlib" exit criterion is measured against, and the one the README quotes.
 
-Source CSV: `bench/results/netlib-full-1659c8b.csv`  
-Commit `1659c8b` · machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM` · generated 2026-11-16T13:57:36+00:00
+Source CSV: `bench/results/netlib-full-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM` · generated 2026-11-27T05:45:43+00:00
 
 **83 of 94 instances in this working set** matched their published optimum to a relative 1e-6 **and** passed independent verification by `tools/verify_solution.py`.
 
@@ -289,105 +289,105 @@ Coverage: this run used **94 of the 97 instances** Netlib publishes an optimal v
 
 | instance | rows | cols | status | our objective | published optimum | rel. error | iters | time (s) | verified |
 |---|---:|---:|---|---:|---:|---:|---:|---:|:--:|
-| `25fv47` | 821 | 1571 | optimal | 5.5018458883e+03 | 5.5018458883e+03 | 2.4e-12 | 2016 | 0.511 | yes |
-| `80bau3b` | 2262 | 9799 | optimal | 9.8722419241e+05 | 9.8723216072e+05 | 8.1e-06 | 3495 | 0.157 | yes |
+| `25fv47` | 821 | 1571 | optimal | 5.5018458883e+03 | 5.5018458883e+03 | 2.4e-12 | 2016 | 0.512 | yes |
+| `80bau3b` | 2262 | 9799 | optimal | 9.8722419241e+05 | 9.8723216072e+05 | 8.1e-06 | 3495 | 0.152 | yes |
 | `adlittle` | 56 | 97 | optimal | 2.2549496316e+05 | 2.2549496316e+05 | 1.1e-11 | 77 | 0.003 | yes |
 | `afiro` | 27 | 32 | optimal | -4.6475314286e+02 | -4.6475314286e+02 | 6.1e-12 | 11 | 0.002 | yes |
-| `agg` | 488 | 163 | optimal | -3.5991767287e+07 | -3.5991767287e+07 | 1.2e-11 | 112 | 0.005 | yes |
-| `agg2` | 516 | 302 | optimal | -2.0239252356e+07 | -2.0239252356e+07 | 1.1e-12 | 173 | 0.006 | yes |
-| `agg3` | 516 | 302 | optimal | 1.0312115935e+07 | 1.0312115935e+07 | 8.7e-12 | 168 | 0.006 | yes |
-| `bandm` | 305 | 472 | optimal | -1.5862801845e+02 | -1.5862801845e+02 | 7.6e-13 | 319 | 0.009 | yes |
+| `agg` | 488 | 163 | optimal | -3.5991767287e+07 | -3.5991767287e+07 | 1.2e-11 | 112 | 0.006 | yes |
+| `agg2` | 516 | 302 | optimal | -2.0239252356e+07 | -2.0239252356e+07 | 1.1e-12 | 173 | 0.007 | yes |
+| `agg3` | 516 | 302 | optimal | 1.0312115935e+07 | 1.0312115935e+07 | 8.7e-12 | 168 | 0.007 | yes |
+| `bandm` | 305 | 472 | optimal | -1.5862801845e+02 | -1.5862801845e+02 | 7.6e-13 | 319 | 0.010 | yes |
 | `beaconfd` | 173 | 262 | optimal | 3.3592485807e+04 | 3.3592485807e+04 | 6.0e-12 | 101 | 0.005 | yes |
 | `blend` | 74 | 83 | optimal | -3.0812149846e+01 | -3.0812149846e+01 | 5.6e-12 | 67 | 0.003 | yes |
-| `bnl1` | 643 | 1175 | optimal | 1.9776295615e+03 | 1.9776292856e+03 | 1.4e-07 | 812 | 0.024 | yes |
+| `bnl1` | 643 | 1175 | optimal | 1.9776295615e+03 | 1.9776292856e+03 | 1.4e-07 | 812 | 0.025 | yes |
 | `bnl2` | 2324 | 3489 | optimal | 1.8112365404e+03 | 1.8112365404e+03 | 2.3e-11 | 1106 | 0.163 | yes |
 | `boeing1` | 351 | 384 | optimal | -3.3521356751e+02 | -3.3521356751e+02 | 8.6e-12 | 402 | 0.010 | yes |
 | `boeing2` | 166 | 143 | optimal | -3.1501872802e+02 | -3.1501872802e+02 | 1.5e-11 | 195 | 0.004 | yes |
 | `bore3d` | 233 | 315 | optimal | 1.3730803942e+03 | 1.3730803942e+03 | 6.2e-12 | 51 | 0.004 | yes |
 | `brandy` | 220 | 249 | optimal | 1.5185098965e+03 | 1.5185098965e+03 | 7.8e-12 | 154 | 0.017 | yes |
-| `capri` | 271 | 353 | optimal | 2.6900129138e+03 | 2.6900129138e+03 | 1.2e-11 | 191 | 0.005 | yes |
+| `capri` | 271 | 353 | optimal | 2.6900129138e+03 | 2.6900129138e+03 | 1.2e-11 | 191 | 0.006 | yes |
 | `cycle` | 1903 | 2857 | optimal | -5.2263930249e+00 | -5.2263930249e+00 | 1.1e-12 | 245 | 0.028 | yes |
 | `czprob` | 929 | 3523 | optimal | 2.1851966989e+06 | 2.1851966989e+06 | 2.0e-11 | 774 | 0.027 | yes |
-| `d2q06c` | 2171 | 5167 | optimal | 1.2278421081e+05 | 1.2278423615e+05 | 2.1e-07 | 4772 | 5.541 | yes |
-| `d6cube` | 415 | 6184 | optimal | 3.1549166667e+02 | 3.1549166667e+02 | 1.1e-11 | 353 | 0.053 | yes |
-| `degen2` | 444 | 534 | optimal | -1.4351780000e+03 | -1.4351780000e+03 | 0.0e+00 | 434 | 0.015 | yes |
-| `degen3` | 1503 | 1818 | optimal | -9.8729400000e+02 | -9.8729400000e+02 | 3.5e-16 | 1797 | 0.140 | yes |
-| `dfl001` | 6071 | 12230 | optimal | 1.1266396047e+07 | 1.1266400000e+07 | 3.5e-07 | 17112 | 5.199 | yes |
+| `d2q06c` | 2171 | 5167 | optimal | 1.2278421081e+05 | 1.2278423615e+05 | 2.1e-07 | 4772 | 5.508 | yes |
+| `d6cube` | 415 | 6184 | optimal | 3.1549166667e+02 | 3.1549166667e+02 | 1.1e-11 | 353 | 0.052 | yes |
+| `degen2` | 444 | 534 | optimal | -1.4351780000e+03 | -1.4351780000e+03 | 0.0e+00 | 434 | 0.016 | yes |
+| `degen3` | 1503 | 1818 | optimal | -9.8729400000e+02 | -9.8729400000e+02 | 3.5e-16 | 1797 | 0.139 | yes |
+| `dfl001` | 6071 | 12230 | optimal | 1.1266396047e+07 | 1.1266400000e+07 | 3.5e-07 | 17112 | 5.185 | yes |
 | `e226` | 223 | 282 | optimal | -1.1638929066e+01 | -1.8751929066e+01 | 3.8e-01 | 300 | 0.009 | yes |
-| `etamacro` | 400 | 688 | optimal | -7.5571523331e+02 | -7.5571521774e+02 | 2.1e-08 | 508 | 0.012 | yes |
-| `fffff800` | 524 | 854 | optimal | 5.5567956482e+05 | 5.5567961165e+05 | 8.4e-08 | 486 | 0.015 | yes |
-| `finnis` | 497 | 614 | optimal | 1.7279106560e+05 | 1.7279096547e+05 | 5.8e-07 | 343 | 0.018 | yes |
-| `fit1d` | 24 | 1026 | optimal | -9.1463780924e+03 | -9.1463780924e+03 | 2.3e-12 | 45 | 0.009 | yes |
-| `fit1p` | 627 | 1677 | optimal | 9.1463780924e+03 | 9.1463780924e+03 | 2.3e-12 | 802 | 0.044 | yes |
-| `fit2d` | 25 | 10500 | optimal | -6.8464293294e+04 | -6.8464293294e+04 | 2.5e-12 | 126 | 0.096 | yes |
-| `fit2p` | 3000 | 13525 | optimal | 6.8464293294e+04 | 6.8464293232e+04 | 9.0e-10 | 4975 | 1.528 | yes |
+| `etamacro` | 400 | 688 | optimal | -7.5571523331e+02 | -7.5571521774e+02 | 2.1e-08 | 508 | 0.013 | yes |
+| `fffff800` | 524 | 854 | optimal | 5.5567956482e+05 | 5.5567961165e+05 | 8.4e-08 | 486 | 0.016 | yes |
+| `finnis` | 497 | 614 | optimal | 1.7279106560e+05 | 1.7279096547e+05 | 5.8e-07 | 343 | 0.019 | yes |
+| `fit1d` | 24 | 1026 | optimal | -9.1463780924e+03 | -9.1463780924e+03 | 2.3e-12 | 45 | 0.010 | yes |
+| `fit1p` | 627 | 1677 | optimal | 9.1463780924e+03 | 9.1463780924e+03 | 2.3e-12 | 802 | 0.045 | yes |
+| `fit2d` | 25 | 10500 | optimal | -6.8464293294e+04 | -6.8464293294e+04 | 2.5e-12 | 126 | 0.097 | yes |
+| `fit2p` | 3000 | 13525 | optimal | 6.8464293294e+04 | 6.8464293232e+04 | 9.0e-10 | 4975 | 1.519 | yes |
 | `forplan` | 161 | 421 | optimal | -6.6421896127e+02 | -6.6421873953e+02 | 3.3e-07 | 223 | 0.008 | yes |
-| `ganges` | 1309 | 1681 | optimal | -1.0958573613e+05 | -1.0958636356e+05 | 5.7e-06 | 633 | 0.013 | yes |
+| `ganges` | 1309 | 1681 | optimal | -1.0958573613e+05 | -1.0958636356e+05 | 5.7e-06 | 633 | 0.014 | yes |
 | `gfrd-pnc` | 616 | 1092 | optimal | 6.9022359995e+06 | 6.9022359995e+06 | 7.1e-12 | 431 | 0.011 | yes |
-| `greenbea` | 2392 | 5405 | optimal | -7.2555248130e+07 | -7.2462405908e+07 | 1.3e-03 | 3053 | 9.329 | yes |
-| `greenbeb` | 2392 | 5405 | optimal | -4.3022602612e+06 | -4.3021476065e+06 | 2.6e-05 | 3177 | 5.994 | yes |
-| `grow15` | 300 | 645 | optimal | -1.0687094129e+08 | -1.0687094129e+08 | 3.3e-11 | 983 | 0.032 | yes |
+| `greenbea` | 2392 | 5405 | optimal | -7.2555248130e+07 | -7.2462405908e+07 | 1.3e-03 | 3053 | 9.294 | yes |
+| `greenbeb` | 2392 | 5405 | optimal | -4.3022602612e+06 | -4.3021476065e+06 | 2.6e-05 | 3177 | 6.024 | yes |
+| `grow15` | 300 | 645 | optimal | -1.0687094129e+08 | -1.0687094129e+08 | 3.3e-11 | 983 | 0.031 | yes |
 | `grow22` | 440 | 946 | optimal | -1.6083433648e+08 | -1.6083433648e+08 | 1.6e-11 | 1710 | 0.072 | yes |
 | `grow7` | 140 | 301 | optimal | -4.7787811815e+07 | -4.7787811815e+07 | 6.0e-12 | 446 | 0.011 | yes |
-| `israel` | 174 | 142 | optimal | -8.9664482186e+05 | -8.9664482186e+05 | 3.4e-12 | 130 | 0.005 | yes |
-| `kb2` | 43 | 41 | optimal | -1.7499001299e+03 | -1.7499001299e+03 | 3.5e-12 | 50 | 0.002 | yes |
-| `lotfi` | 153 | 308 | optimal | -2.5264706062e+01 | -2.5264706062e+01 | 4.7e-12 | 185 | 0.005 | yes |
-| `maros` | 846 | 1443 | optimal | -5.8063743701e+04 | -5.8063743701e+04 | 2.2e-12 | 760 | 0.161 | yes |
-| `maros-r7` | 3136 | 9408 | optimal | 1.4971851665e+06 | 1.4971851665e+06 | 1.4e-11 | 28 | 4.823 | yes |
+| `israel` | 174 | 142 | optimal | -8.9664482186e+05 | -8.9664482186e+05 | 3.4e-12 | 130 | 0.006 | yes |
+| `kb2` | 43 | 41 | optimal | -1.7499001299e+03 | -1.7499001299e+03 | 3.5e-12 | 50 | 0.003 | yes |
+| `lotfi` | 153 | 308 | optimal | -2.5264706062e+01 | -2.5264706062e+01 | 4.7e-12 | 185 | 0.006 | yes |
+| `maros` | 846 | 1443 | optimal | -5.8063743701e+04 | -5.8063743701e+04 | 2.2e-12 | 760 | 0.163 | yes |
+| `maros-r7` | 3136 | 9408 | optimal | 1.4971851665e+06 | 1.4971851665e+06 | 1.4e-11 | 28 | 4.831 | yes |
 | `modszk1` | 687 | 1620 | optimal | 3.2061972906e+02 | 3.2061972906e+02 | 1.4e-11 | 543 | 0.080 | yes |
 | `nesm` | 662 | 2923 | optimal | 1.4076036488e+07 | 1.4076073035e+07 | 2.6e-06 | 2119 | 0.098 | yes |
-| `perold` | 625 | 1376 | optimal | -9.3807552782e+03 | -9.3807580773e+03 | 3.0e-07 | 1084 | 0.459 | yes |
-| `pilot` | 1441 | 3652 | optimal | -5.5748972929e+02 | -5.5740430007e+02 | 1.5e-04 | 5694 | 1.519 | yes |
-| `pilot.ja` | 940 | 1988 | optimal | -6.1131364656e+03 | -6.1131344111e+03 | 3.4e-07 | 1578 | 0.804 | yes |
-| `pilot.we` | 722 | 2789 | optimal | -2.7201075328e+06 | -2.7201027439e+06 | 1.8e-06 | 2419 | 0.118 | yes |
-| `pilot4` | 410 | 1000 | optimal | -2.5811392589e+03 | -2.5811392641e+03 | 2.0e-09 | 644 | 0.205 | yes |
-| `pilot87` | 2030 | 4883 | optimal | 3.0171034818e+02 | 3.0171072827e+02 | 1.3e-06 | 18887 | 81.939 | yes |
-| `pilotnov` | 975 | 2172 | optimal | -4.4972761882e+03 | -4.4972761882e+03 | 4.2e-12 | 1104 | 0.059 | yes |
+| `perold` | 625 | 1376 | optimal | -9.3807552782e+03 | -9.3807580773e+03 | 3.0e-07 | 1084 | 0.460 | yes |
+| `pilot` | 1441 | 3652 | optimal | -5.5748972929e+02 | -5.5740430007e+02 | 1.5e-04 | 5694 | 1.517 | yes |
+| `pilot.ja` | 940 | 1988 | optimal | -6.1131364656e+03 | -6.1131344111e+03 | 3.4e-07 | 1578 | 0.801 | yes |
+| `pilot.we` | 722 | 2789 | optimal | -2.7201075328e+06 | -2.7201027439e+06 | 1.8e-06 | 2419 | 0.119 | yes |
+| `pilot4` | 410 | 1000 | optimal | -2.5811392589e+03 | -2.5811392641e+03 | 2.0e-09 | 644 | 0.204 | yes |
+| `pilot87` | 2030 | 4883 | optimal | 3.0171034818e+02 | 3.0171072827e+02 | 1.3e-06 | 18887 | 81.585 | yes |
+| `pilotnov` | 975 | 2172 | optimal | -4.4972761882e+03 | -4.4972761882e+03 | 4.2e-12 | 1104 | 0.058 | yes |
 | `recipe` | 91 | 180 | optimal | -2.6661600000e+02 | -2.6661600000e+02 | 1.1e-15 | 41 | 0.003 | yes |
 | `sc105` | 105 | 103 | optimal | -5.2202061212e+01 | -5.2202061212e+01 | 5.6e-12 | 70 | 0.003 | yes |
 | `sc205` | 205 | 203 | optimal | -5.2202061212e+01 | -5.2202061212e+01 | 5.6e-12 | 166 | 0.004 | yes |
-| `sc50a` | 50 | 48 | optimal | -6.4575077059e+01 | -6.4575077059e+01 | 6.7e-12 | 28 | 0.003 | yes |
-| `sc50b` | 50 | 48 | optimal | -7.0000000000e+01 | -7.0000000000e+01 | 0.0e+00 | 28 | 0.003 | yes |
-| `scagr25` | 471 | 500 | optimal | -1.4753433061e+07 | -1.4753433061e+07 | 1.6e-11 | 277 | 0.007 | yes |
-| `scagr7` | 129 | 140 | optimal | -2.3313898243e+06 | -2.3313892548e+06 | 2.4e-07 | 69 | 0.004 | yes |
-| `scfxm1` | 330 | 457 | optimal | 1.8416759028e+04 | 1.8416759028e+04 | 1.9e-11 | 376 | 0.025 | yes |
-| `scfxm2` | 660 | 914 | optimal | 3.6660261565e+04 | 3.6660261565e+04 | 3.3e-14 | 738 | 0.069 | yes |
-| `scfxm3` | 990 | 1371 | optimal | 5.4901254550e+04 | 5.4901254550e+04 | 4.5e-12 | 1111 | 0.104 | yes |
-| `scorpion` | 388 | 358 | optimal | 1.8781248227e+03 | 1.8781248227e+03 | 2.0e-11 | 59 | 0.019 | yes |
-| `scrs8` | 490 | 1169 | optimal | 9.0429695380e+02 | 9.0429998619e+02 | 3.4e-06 | 340 | 0.024 | yes |
+| `sc50a` | 50 | 48 | optimal | -6.4575077059e+01 | -6.4575077059e+01 | 6.7e-12 | 28 | 0.002 | yes |
+| `sc50b` | 50 | 48 | optimal | -7.0000000000e+01 | -7.0000000000e+01 | 0.0e+00 | 28 | 0.002 | yes |
+| `scagr25` | 471 | 500 | optimal | -1.4753433061e+07 | -1.4753433061e+07 | 1.6e-11 | 277 | 0.006 | yes |
+| `scagr7` | 129 | 140 | optimal | -2.3313898243e+06 | -2.3313892548e+06 | 2.4e-07 | 69 | 0.003 | yes |
+| `scfxm1` | 330 | 457 | optimal | 1.8416759028e+04 | 1.8416759028e+04 | 1.9e-11 | 376 | 0.024 | yes |
+| `scfxm2` | 660 | 914 | optimal | 3.6660261565e+04 | 3.6660261565e+04 | 3.3e-14 | 738 | 0.071 | yes |
+| `scfxm3` | 990 | 1371 | optimal | 5.4901254550e+04 | 5.4901254550e+04 | 4.5e-12 | 1111 | 0.101 | yes |
+| `scorpion` | 388 | 358 | optimal | 1.8781248227e+03 | 1.8781248227e+03 | 2.0e-11 | 59 | 0.018 | yes |
+| `scrs8` | 490 | 1169 | optimal | 9.0429695380e+02 | 9.0429998619e+02 | 3.4e-06 | 340 | 0.023 | yes |
 | `scsd1` | 77 | 760 | optimal | 8.6666666743e+00 | 8.6666666743e+00 | 3.9e-12 | 95 | 0.005 | yes |
-| `scsd6` | 147 | 1350 | optimal | 5.0500000078e+01 | 5.0500000078e+01 | 3.8e-13 | 224 | 0.009 | yes |
-| `scsd8` | 397 | 2750 | optimal | 9.0499999993e+02 | 9.0499999993e+02 | 5.0e-12 | 786 | 0.028 | yes |
-| `sctap1` | 300 | 480 | optimal | 1.4122500000e+03 | 1.4122500000e+03 | 0.0e+00 | 273 | 0.006 | yes |
+| `scsd6` | 147 | 1350 | optimal | 5.0500000078e+01 | 5.0500000078e+01 | 3.8e-13 | 224 | 0.008 | yes |
+| `scsd8` | 397 | 2750 | optimal | 9.0499999993e+02 | 9.0499999993e+02 | 5.0e-12 | 786 | 0.027 | yes |
+| `sctap1` | 300 | 480 | optimal | 1.4122500000e+03 | 1.4122500000e+03 | 0.0e+00 | 273 | 0.005 | yes |
 | `sctap2` | 1090 | 1880 | optimal | 1.7248071429e+03 | 1.7248071429e+03 | 2.5e-11 | 725 | 0.012 | yes |
-| `sctap3` | 1480 | 2480 | optimal | 1.4240000000e+03 | 1.4240000000e+03 | 0.0e+00 | 949 | 0.016 | yes |
-| `seba` | 515 | 1028 | optimal | 1.5711600000e+04 | 1.5711600000e+04 | 1.2e-16 | 106 | 0.007 | yes |
+| `sctap3` | 1480 | 2480 | optimal | 1.4240000000e+03 | 1.4240000000e+03 | 0.0e+00 | 949 | 0.015 | yes |
+| `seba` | 515 | 1028 | optimal | 1.5711600000e+04 | 1.5711600000e+04 | 1.2e-16 | 106 | 0.006 | yes |
 | `share1b` | 117 | 225 | optimal | -7.6589318579e+04 | -7.6589318579e+04 | 2.4e-12 | 129 | 0.004 | yes |
-| `share2b` | 96 | 79 | optimal | -4.1573224074e+02 | -4.1573224074e+02 | 3.4e-12 | 123 | 0.004 | yes |
-| `shell` | 536 | 1775 | optimal | 1.2088253460e+09 | 1.2088253460e+09 | 0.0e+00 | 291 | 0.011 | yes |
+| `share2b` | 96 | 79 | optimal | -4.1573224074e+02 | -4.1573224074e+02 | 3.4e-12 | 123 | 0.003 | yes |
+| `shell` | 536 | 1775 | optimal | 1.2088253460e+09 | 1.2088253460e+09 | 0.0e+00 | 291 | 0.009 | yes |
 | `ship04l` | 402 | 2118 | optimal | 1.7933245380e+06 | 1.7933245380e+06 | 1.7e-11 | 457 | 0.010 | yes |
-| `ship04s` | 402 | 1458 | optimal | 1.7987147004e+06 | 1.7987147004e+06 | 2.5e-11 | 310 | 0.008 | yes |
-| `ship08l` | 778 | 4283 | optimal | 1.9090552114e+06 | 1.9090552114e+06 | 5.7e-12 | 770 | 0.020 | yes |
-| `ship08s` | 778 | 2387 | optimal | 1.9200982105e+06 | 1.9200982105e+06 | 1.8e-11 | 434 | 0.012 | yes |
-| `ship12l` | 1151 | 5427 | optimal | 1.4701879193e+06 | 1.4701879193e+06 | 2.0e-11 | 1095 | 0.026 | yes |
-| `ship12s` | 1151 | 2763 | optimal | 1.4892361344e+06 | 1.4892361344e+06 | 4.1e-12 | 575 | 0.014 | yes |
-| `sierra` | 1227 | 2036 | optimal | 1.5394362184e+07 | 1.5394362184e+07 | 2.4e-11 | 583 | 0.015 | yes |
-| `stair` | 356 | 467 | optimal | -2.5126695119e+02 | -2.5126695119e+02 | 1.2e-11 | 333 | 0.181 | yes |
+| `ship04s` | 402 | 1458 | optimal | 1.7987147004e+06 | 1.7987147004e+06 | 2.5e-11 | 310 | 0.007 | yes |
+| `ship08l` | 778 | 4283 | optimal | 1.9090552114e+06 | 1.9090552114e+06 | 5.7e-12 | 770 | 0.019 | yes |
+| `ship08s` | 778 | 2387 | optimal | 1.9200982105e+06 | 1.9200982105e+06 | 1.8e-11 | 434 | 0.011 | yes |
+| `ship12l` | 1151 | 5427 | optimal | 1.4701879193e+06 | 1.4701879193e+06 | 2.0e-11 | 1095 | 0.024 | yes |
+| `ship12s` | 1151 | 2763 | optimal | 1.4892361344e+06 | 1.4892361344e+06 | 4.1e-12 | 575 | 0.013 | yes |
+| `sierra` | 1227 | 2036 | optimal | 1.5394362184e+07 | 1.5394362184e+07 | 2.4e-11 | 583 | 0.014 | yes |
+| `stair` | 356 | 467 | optimal | -2.5126695119e+02 | -2.5126695119e+02 | 1.2e-11 | 333 | 0.175 | yes |
 | `standata` | 359 | 1075 | optimal | 1.2576995000e+03 | 1.2576995000e+03 | 1.8e-16 | 37 | 0.006 | yes |
-| `standmps` | 467 | 1075 | optimal | 1.4060175000e+03 | 1.4060175000e+03 | 1.6e-16 | 177 | 0.008 | yes |
-| `stocfor1` | 117 | 111 | optimal | -4.1131976219e+04 | -4.1131976219e+04 | 1.1e-11 | 75 | 0.004 | yes |
-| `stocfor2` | 2157 | 2031 | optimal | -3.9024408538e+04 | -3.9024408538e+04 | 3.0e-12 | 1363 | 0.053 | yes |
-| `stocfor3` | 16675 | 15695 | optimal | -3.9976783944e+04 | -3.9976661576e+04 | 3.1e-06 | 10607 | 1.146 | yes |
-| `truss` | 1000 | 8806 | optimal | 4.5881584719e+05 | 4.5881584719e+05 | 9.6e-12 | 19406 | 2.055 | yes |
+| `standmps` | 467 | 1075 | optimal | 1.4060175000e+03 | 1.4060175000e+03 | 1.6e-16 | 177 | 0.007 | yes |
+| `stocfor1` | 117 | 111 | optimal | -4.1131976219e+04 | -4.1131976219e+04 | 1.1e-11 | 75 | 0.003 | yes |
+| `stocfor2` | 2157 | 2031 | optimal | -3.9024408538e+04 | -3.9024408538e+04 | 3.0e-12 | 1363 | 0.050 | yes |
+| `stocfor3` | 16675 | 15695 | optimal | -3.9976783944e+04 | -3.9976661576e+04 | 3.1e-06 | 10607 | 1.079 | yes |
+| `truss` | 1000 | 8806 | optimal | 4.5881584719e+05 | 4.5881584719e+05 | 9.6e-12 | 19406 | 2.012 | yes |
 | `tuff` | 333 | 587 | optimal | 2.9214776509e-01 | 2.9214776509e-01 | 3.6e-12 | 139 | 0.008 | yes |
-| `vtp.base` | 198 | 203 | optimal | 1.2983146246e+05 | 1.2983146246e+05 | 1.0e-11 | 70 | 0.004 | yes |
-| `wood1p` | 244 | 2594 | optimal | 1.4429024116e+00 | 1.4429024116e+00 | 1.8e-11 | 186 | 0.052 | yes |
-| `woodw` | 1098 | 8405 | optimal | 1.3044763331e+00 | 1.3044763331e+00 | 1.2e-11 | 1173 | 0.085 | yes |
+| `vtp.base` | 198 | 203 | optimal | 1.2983146246e+05 | 1.2983146246e+05 | 1.0e-11 | 70 | 0.003 | yes |
+| `wood1p` | 244 | 2594 | optimal | 1.4429024116e+00 | 1.4429024116e+00 | 1.8e-11 | 186 | 0.050 | yes |
+| `woodw` | 1098 | 8405 | optimal | 1.3044763331e+00 | 1.3044763331e+00 | 1.2e-11 | 1173 | 0.083 | yes |
 
 **Summary**
 
-- shifted geometric mean solve time (shift 1s): **0.142s**
-- slowest solved instance: 5.541s
+- shifted geometric mean solve time (shift 1s): **0.141s**
+- slowest solved instance: 5.508s
 - worst relative error against a published optimum: **5.79e-07**
 - **failed: `80bau3b`, `e226`, `ganges`, `greenbea`, `greenbeb`, `nesm`, `pilot`, `pilot.we`, `pilot87`, `scrs8`, `stocfor3`** — kept in the table on purpose
 
@@ -413,8 +413,8 @@ Operations Research 38(2), 1990), larger and sparser than the core Netlib set. F
 hashed by `bench/runners/fetch_kennington.py`, which parses the published optima from the
 directory's own readme; run by `bench/runners/kennington.py` under the full-set rules.
 
-Source CSV: `bench/results/kennington-full-1659c8b.csv`  
-Commit `1659c8b` · machine `github-actions ubuntu-24.04 4 vCPU INTEL(R) XEON(R) PLATINUM 8573C 15 GiB RAM` · generated 2026-11-16T14:04:17+00:00
+Source CSV: `bench/results/kennington-full-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM` · generated 2026-11-27T06:18:05+00:00
 
 **16 of 16** matched the readme's published optimum to a relative 1e-6 **and** passed independent verification. The published values are Vanderbei's ALPO results printed to eight significant figures, so rounding moves them by at most 5e-8 relative, well inside the tolerance.
 
@@ -422,26 +422,26 @@ Every instance in this set passed.
 
 | instance | rows | cols | status | our objective | published optimum | rel. error | iters | time (s) | verified |
 |---|---:|---:|---|---:|---:|---:|---:|---:|:--:|
-| `cre-a` | 3516 | 4067 | optimal | 2.3595407061e+07 | 2.3595407e+07 | 2.6e-09 | 2499 | 0.098 | yes |
-| `cre-b` | 9648 | 72447 | optimal | 2.3129639887e+07 | 2.3129640e+07 | 4.9e-09 | 7513 | 1.487 | yes |
-| `cre-c` | 3068 | 3678 | optimal | 2.5275116141e+07 | 2.5275116e+07 | 5.6e-09 | 2313 | 0.102 | yes |
-| `cre-d` | 8926 | 69980 | optimal | 2.4454969765e+07 | 2.4454970e+07 | 9.6e-09 | 6369 | 1.075 | yes |
-| `ken-07` | 2426 | 3602 | optimal | -6.7952044338e+08 | -6.7952044e+08 | 5.0e-09 | 1202 | 0.029 | yes |
-| `ken-11` | 14694 | 21349 | optimal | -6.9723822625e+09 | -6.9723823e+09 | 5.4e-09 | 7254 | 0.271 | yes |
-| `ken-13` | 28632 | 42659 | optimal | -1.0257394789e+10 | -1.0257395e+10 | 2.1e-08 | 13345 | 0.886 | yes |
-| `ken-18` | 105127 | 154699 | optimal | -5.2217025287e+10 | -5.2217025e+10 | 5.5e-09 | 51536 | 8.437 | yes |
-| `osa-07` | 1118 | 23949 | optimal | 5.3572251730e+05 | 5.3572252e+05 | 5.0e-09 | 39 | 0.789 | yes |
-| `osa-14` | 2337 | 52460 | optimal | 1.1064628447e+06 | 1.1064628e+06 | 4.0e-08 | 55 | 2.346 | yes |
-| `osa-30` | 4350 | 100024 | optimal | 2.1421398732e+06 | 2.1421399e+06 | 1.3e-08 | 81 | 3.709 | yes |
-| `osa-60` | 10280 | 232966 | optimal | 4.0440725032e+06 | 4.0440725e+06 | 7.8e-10 | 200 | 12.041 | yes |
-| `pds-02` | 2953 | 7535 | optimal | 2.8857862010e+10 | 2.8857862e+10 | 3.5e-10 | 595 | 0.037 | yes |
-| `pds-06` | 9881 | 28655 | optimal | 2.7761037600e+10 | 2.7761038e+10 | 1.4e-08 | 5188 | 0.444 | yes |
-| `pds-10` | 16558 | 48763 | optimal | 2.6727094976e+10 | 2.6727095e+10 | 9.0e-10 | 10971 | 1.282 | yes |
-| `pds-20` | 33874 | 105728 | optimal | 2.3821658640e+10 | 2.3821659e+10 | 1.5e-08 | 26554 | 7.509 | yes |
+| `cre-a` | 3516 | 4067 | optimal | 2.3595407061e+07 | 2.3595407e+07 | 2.6e-09 | 2499 | 0.073 | yes |
+| `cre-b` | 9648 | 72447 | optimal | 2.3129639887e+07 | 2.3129640e+07 | 4.9e-09 | 7513 | 1.092 | yes |
+| `cre-c` | 3068 | 3678 | optimal | 2.5275116141e+07 | 2.5275116e+07 | 5.6e-09 | 2313 | 0.076 | yes |
+| `cre-d` | 8926 | 69980 | optimal | 2.4454969765e+07 | 2.4454970e+07 | 9.6e-09 | 6369 | 0.785 | yes |
+| `ken-07` | 2426 | 3602 | optimal | -6.7952044338e+08 | -6.7952044e+08 | 5.0e-09 | 1202 | 0.022 | yes |
+| `ken-11` | 14694 | 21349 | optimal | -6.9723822625e+09 | -6.9723823e+09 | 5.4e-09 | 7254 | 0.192 | yes |
+| `ken-13` | 28632 | 42659 | optimal | -1.0257394789e+10 | -1.0257395e+10 | 2.1e-08 | 13345 | 0.604 | yes |
+| `ken-18` | 105127 | 154699 | optimal | -5.2217025287e+10 | -5.2217025e+10 | 5.5e-09 | 51536 | 5.505 | yes |
+| `osa-07` | 1118 | 23949 | optimal | 5.3572251730e+05 | 5.3572252e+05 | 5.0e-09 | 39 | 0.629 | yes |
+| `osa-14` | 2337 | 52460 | optimal | 1.1064628447e+06 | 1.1064628e+06 | 4.0e-08 | 55 | 1.879 | yes |
+| `osa-30` | 4350 | 100024 | optimal | 2.1421398732e+06 | 2.1421399e+06 | 1.3e-08 | 81 | 3.019 | yes |
+| `osa-60` | 10280 | 232966 | optimal | 4.0440725032e+06 | 4.0440725e+06 | 7.8e-10 | 200 | 10.122 | yes |
+| `pds-02` | 2953 | 7535 | optimal | 2.8857862010e+10 | 2.8857862e+10 | 3.5e-10 | 595 | 0.028 | yes |
+| `pds-06` | 9881 | 28655 | optimal | 2.7761037600e+10 | 2.7761038e+10 | 1.4e-08 | 5188 | 0.317 | yes |
+| `pds-10` | 16558 | 48763 | optimal | 2.6727094976e+10 | 2.6727095e+10 | 9.0e-10 | 10971 | 0.914 | yes |
+| `pds-20` | 33874 | 105728 | optimal | 2.3821658640e+10 | 2.3821659e+10 | 1.5e-08 | 26554 | 5.467 | yes |
 
 **Summary**
 
-- shifted geometric mean solve time over the passed instances (shift 1s): **1.438s**
+- shifted geometric mean solve time over the passed instances (shift 1s): **1.139s**
 - worst relative error against a published optimum: **4.04e-08**
 - no failures on this set
 
@@ -456,13 +456,11 @@ file in exact rational arithmetic. A certified relative gap at or under 1e-6 mea
 reported objective is within 1e-6 of a proven bound on the true optimum, so that closeness
 rests on a proof and not on a solver tolerance. The timings of this run are not used anywhere.
 
-Run at `1659c8b` on `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz 15 GiB RAM` (`certified-gap-netlib-full-1659c8b.csv`), with `certified_gap_seconds=120`.
+Run at `d412fae9` on `github-actions ubuntu-24.04 4 vCPU AMD EPYC 9V45 96-Core Processor 15 GiB RAM` (`certified-gap-netlib-full-d412fae9.csv`), with `certified_gap_seconds=120`.
 
 | optimal answers | certified to 1e-6 relative | finite bound, looser | no finite bound | stated bound re-derived exactly by the verifier |
 |---:|---:|---:|---:|---:|
-| 94 | **93** (worst 1.4e-07) | 1 | 0 | 94 of 94 |
-
-Finite but looser than 1e-6: pilot87 (5.36e-06).
+| 94 | **94** (worst 1.4e-07) | 0 | 0 | 94 of 94 |
 
 ### 1d. Beyond Netlib — Mittelmann's LP set
 
@@ -472,73 +470,72 @@ instances of that size and name what happens. These are the eight smallest archi
 Mittelmann's LP test set (`bench/runners/fetch_mittelmann.py`, provenance in
 `data/mittelmann/reference.json`).
 
-Source CSV: `bench/results/mittelmann-2e53805.csv`  
-Commit `2e53805` · machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM` · time limit 600 s per instance, both solvers
+Source CSV: `bench/results/mittelmann-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04 4 vCPU AMD EPYC 9V74 80-Core Processor 15 GiB RAM` · time limit 600 s per instance, both solvers
 
-**7 of 16** instances reached `optimal` inside the limit; **7 of 16** also passed the independent verifier and agree with HiGHS. HiGHS, run as a separate process under the same limit, finished **9 of 16**.
+**8 of 16** instances reached `optimal` inside the limit; **8 of 16** also passed the independent verifier and agree with HiGHS. HiGHS, run as a separate process under the same limit, finished **9 of 16**.
 
 These are the smallest archives in Mittelmann's LP directory; against Netlib's largest instance (dfl001, 6,071 rows, 35,632 nonzeros) they range from the same row count with 2.7x the nonzeros (qap15) to 62x the rows and 42x the nonzeros (bdry2). No published optimum exists for them, so there is no pass-against-a-number column: the outcome is the status, the verifier's verdict where a solution was written, and HiGHS's objective where HiGHS finished. `our objective` on a `time_limit` row is the last iterate's value, not a bound, and is printed only so that a later run can be compared with it.
 
 | instance | rows | cols | nonzeros | status | our objective | HiGHS objective | rel. diff | iters | solver time (s) | verified |
 |---|---:|---:|---:|---|---:|---:|---:|---:|---:|:--:|
-| `Linf_520c` | 93326 | 69004 | 566193 | time_limit | 0.1958250349 | 0.19886847 | - | 215387 | 422.7 | - |
-| `bdry2` | 376500 | 250998 | 1500003 | time_limit | 0.001999991446 | Time limit reached | - | 68744 | 426.2 | - |
-| `brazil3` | 14646 | 23968 | 133184 | optimal | 2 | 2 | 3.9e-11 | 15 | 332.9 | yes |
-| `chromaticindex1024-7` | 67583 | 73728 | 270324 | optimal | 3 | 3 | 1.2e-11 | 520 | 0.8 | yes |
-| `datt256_lp` | 11077 | 262144 | 1503732 | optimal | 256 | Time limit reached | - | 10 | 600.1 | yes |
-| `ex10` | 69608 | 17680 | 1162000 | optimal | 100 | 100 | 1.1e-11 | 1600 | 123.3 | yes |
-| `graph40-40` | 360900 | 102600 | 1260900 | optimal | -300 | Time limit reached | - | 1400 | 6.8 | yes |
-| `irish-electricity` | 104259 | 61728 | 523257 | time_limit | 2454384.171 | 2546254.563 | - | 349591 | 430.7 | - |
-| `neos-5251015` | 486531 | 136971 | 1955388 | time_limit | 0.1058 | Time limit reached | - | 89326 | 443.4 | - |
-| `physiciansched3-3` | 266227 | 79555 | 1062479 | time_limit | 2073465.404 | Time limit reached | - | 175551 | 426.2 | - |
-| `qap15` | 6330 | 22275 | 94950 | time_limit | 905.7691413 | 1040.994041 | - | 272875 | 600.0 | - |
-| `rmine15` | 358395 | 42438 | 879732 | time_limit | -5042.482905 | -5042.482963 | - | 123301 | 422.6 | - |
-| `s100` | 14733 | 364417 | 1777917 | feasible | -0.1710967589 | Time limit reached | - | 26099 | 600.1 | yes |
-| `s250r10` | 10962 | 273142 | 1318607 | optimal | -0.1726768597 | -0.1726770419 | 1.8e-07 | 94 | 600.0 | yes |
-| `savsched1` | 295989 | 328575 | 1770507 | optimal | 217.4035706 | Time limit reached | - | 5120 | 41.0 | yes |
-| `supportcase10` | 165684 | 14770 | 555082 | time_limit | 3.383923566 | 3.383923666 | - | 254618 | 426.1 | - |
+| `Linf_520c` | 93326 | 69004 | 566193 | time_limit | 0.186574027 | 0.19886847 | - | 191004 | 422.9 | - |
+| `bdry2` | 376500 | 250998 | 1500003 | time_limit | 0.001999991446 | Time limit reached | - | 62952 | 426.2 | - |
+| `brazil3` | 14646 | 23968 | 133184 | optimal | 2 | 2 | 3.9e-11 | 15 | 300.7 | yes |
+| `chromaticindex1024-7` | 67583 | 73728 | 270324 | optimal | 3 | 3 | 1.2e-11 | 520 | 1.0 | yes |
+| `datt256_lp` | 11077 | 262144 | 1503732 | optimal | 256 | Time limit reached | - | 10 | 315.4 | yes |
+| `ex10` | 69608 | 17680 | 1162000 | optimal | 100 | 100 | 1.1e-11 | 1600 | 123.5 | yes |
+| `graph40-40` | 360900 | 102600 | 1260900 | optimal | -300 | Time limit reached | - | 1400 | 7.7 | yes |
+| `irish-electricity` | 104259 | 61728 | 523257 | time_limit | 2454384.171 | 2546254.563 | - | 334313 | 430.5 | - |
+| `neos-5251015` | 486531 | 136971 | 1955388 | time_limit | 0.1058 | Time limit reached | - | 88635 | 448.2 | - |
+| `physiciansched3-3` | 266227 | 79555 | 1062479 | time_limit | 2073465.404 | Time limit reached | - | 170457 | 426.2 | - |
+| `qap15` | 6330 | 22275 | 94950 | time_limit | 904.2640541 | 1040.994041 | - | 235856 | 600.0 | - |
+| `rmine15` | 358395 | 42438 | 879732 | time_limit | -5042.482905 | -5042.482963 | - | 103762 | 422.9 | - |
+| `s100` | 14733 | 364417 | 1777917 | optimal | -0.1710967109 | Time limit reached | - | 84 | 511.6 | yes |
+| `s250r10` | 10962 | 273142 | 1318607 | optimal | -0.1726768597 | -0.1726770419 | 1.8e-07 | 94 | 339.5 | yes |
+| `savsched1` | 295989 | 328575 | 1770507 | optimal | 217.4035706 | Time limit reached | - | 5120 | 43.9 | yes |
+| `supportcase10` | 165684 | 14770 | 555082 | time_limit | 3.383923605 | 3.383923666 | - | 282490 | 426.2 | - |
 
-**Not solved inside the limit**, named rather than dropped: `Linf_520c`, `bdry2`, `irish-electricity`, `neos-5251015`, `physiciansched3-3`, `qap15`, `rmine15`, `s100`, `supportcase10`.
+**Not solved inside the limit**, named rather than dropped: `Linf_520c`, `bdry2`, `irish-electricity`, `neos-5251015`, `physiciansched3-3`, `qap15`, `rmine15`, `supportcase10`.
 
 Each one attributed to one cause (#417), read from the engine that ran and the solver's own message in the CSV, which is the log line quoted:
 
 | instance | status | engine | cause | the solver's message |
 |---|---|---|---|---|
-| `Linf_520c` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 3.034e-03, dual 6.971e-05, gap 1.845e-02 after 215387 iterations and 20 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
-| `bdry2` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 6.022e-02, dual 4.548e-07, gap 9.911e-01 after 68744 iterations and 16 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iterations |
-| `irish-electricity` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 7.530e-08, dual 2.848e-05, gap 1.266e-07 after 349591 iterations and 21 restarts (target 1.0e-08); the interior-point polish did not improve it (iteration_limit after 50 ite |
-| `neos-5251015` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 1.573e-17, dual 5.753e-15, gap 5.506e-10 after 89326 iterations and 23 restarts (target 1.0e-08); the interior-point polish did not improve it (numerical_error after 0 itera |
-| `physiciansched3-3` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 6.621e-05, dual 2.648e+00, gap 4.666e-02 after 175551 iterations and 19 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
-| `qap15` | time_limit | simplex-dual | too large for the simplex at this iteration cost | stopped at the time limit of 599.995s after 599.99s, 272875 iterations, 0 nodes; route: the scaled attempt returned time_limit after 600.0 s of its 600 s share; nothing was left for an unscaled retry |
-| `rmine15` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 1.043e-07, dual 0.000e+00, gap 3.769e-08 after 123301 iterations and 19 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
-| `s100` | feasible | ipm+crossover | interior point does not converge inside the limit | crossover push: 1542 superbasic, 983 pivots in the push; crossover: 26015 pivots from the starting basis in 102.73s, after 84 interior point iterations; engine reported optimal but strong duality fail |
-| `supportcase10` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 2.131e-09, dual 0.000e+00, gap 2.003e-07 after 254618 iterations and 21 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
+| `Linf_520c` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 2.008e-02, dual 4.502e-08, gap 9.241e-02 after 191004 iterations and 19 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
+| `bdry2` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 6.022e-02, dual 4.548e-07, gap 9.911e-01 after 62952 iterations and 15 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iterations |
+| `irish-electricity` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 7.530e-08, dual 2.848e-05, gap 1.266e-07 after 334313 iterations and 21 restarts (target 1.0e-08); the interior-point polish did not improve it (iteration_limit after 50 ite |
+| `neos-5251015` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 1.573e-17, dual 5.753e-15, gap 5.506e-10 after 88635 iterations and 23 restarts (target 1.0e-08); the interior-point polish did not improve it (numerical_error after 0 itera |
+| `physiciansched3-3` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 6.621e-05, dual 2.648e+00, gap 4.666e-02 after 170457 iterations and 19 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
+| `qap15` | time_limit | simplex-dual | too large for the simplex at this iteration cost | stopped at the time limit of 599.994s after 599.99s, 235856 iterations, 0 nodes; route: the scaled attempt returned time_limit after 600.0 s of its 600 s share; nothing was left for an unscaled retry |
+| `rmine15` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 1.043e-07, dual 0.000e+00, gap 3.769e-08 after 103762 iterations and 19 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
+| `supportcase10` | time_limit | pdhg-cpu | PDHG converges too slowly for the tolerance | stopped at relative primal 7.663e-10, dual 0.000e+00, gap 1.736e-07 after 282490 iterations and 21 restarts (target 1.0e-08); the interior-point polish did not improve it (not_solved after 0 iteration |
 
 #### The same eight under each engine
 
-Source CSVs: `bench/results/mittelmann-2e53805.csv` (default (auto)), `bench/results/mittelmann-pdhg-0fe40ba.csv` (PDHG), `bench/results/mittelmann-brazil3-ipm-xover-65eecbc.csv` (interior point)  
+Source CSVs: `bench/results/mittelmann-1fc8526b.csv` (default (auto)), `bench/results/mittelmann-pdhg-0fe40ba.csv` (PDHG), `bench/results/mittelmann-brazil3-ipm-xover-65eecbc.csv` (interior point)  
 Limit per instance: default (auto) 600 s, PDHG 300 s, interior point 300 s; HiGHS is not re-run here.
 
 | instance | default (auto): status · verified · time (s) | PDHG: status · verified · time (s) | interior point: status · verified · time (s) |
 |---|---|---|---|
-| `Linf_520c` | time_limit · - · 422.7 | time_limit · - · 210.2 | not run |
+| `Linf_520c` | time_limit · - · 422.9 | time_limit · - · 210.2 | not run |
 | `bdry2` | time_limit · - · 426.2 | time_limit · - · 210.5 | not run |
-| `brazil3` | optimal · yes · 332.9 | optimal · yes · 82.7 | optimal · yes · 2.7 |
-| `chromaticindex1024-7` | optimal · yes · 0.8 | optimal · yes · 0.8 | not run |
-| `datt256_lp` | optimal · yes · 600.1 | not run | not run |
-| `ex10` | optimal · yes · 123.3 | not run | not run |
-| `graph40-40` | optimal · yes · 6.8 | not run | not run |
-| `irish-electricity` | time_limit · - · 430.7 | time_limit · - · 240.1 | not run |
-| `neos-5251015` | time_limit · - · 443.4 | not run | not run |
+| `brazil3` | optimal · yes · 300.7 | optimal · yes · 82.7 | optimal · yes · 2.7 |
+| `chromaticindex1024-7` | optimal · yes · 1.0 | optimal · yes · 0.8 | not run |
+| `datt256_lp` | optimal · yes · 315.4 | not run | not run |
+| `ex10` | optimal · yes · 123.5 | not run | not run |
+| `graph40-40` | optimal · yes · 7.7 | not run | not run |
+| `irish-electricity` | time_limit · - · 430.5 | time_limit · - · 240.1 | not run |
+| `neos-5251015` | time_limit · - · 448.2 | not run | not run |
 | `physiciansched3-3` | time_limit · - · 426.2 | not run | not run |
 | `qap15` | time_limit · - · 600.0 | optimal · yes · 93.0 | not run |
-| `rmine15` | time_limit · - · 422.6 | time_limit · - · 216.3 | not run |
-| `s100` | feasible · yes · 600.1 | not run | not run |
-| `s250r10` | optimal · yes · 600.0 | not run | not run |
-| `savsched1` | optimal · yes · 41.0 | not run | not run |
-| `supportcase10` | time_limit · - · 426.1 | time_limit · - · 210.3 | not run |
+| `rmine15` | time_limit · - · 422.9 | time_limit · - · 216.3 | not run |
+| `s100` | optimal · yes · 511.6 | not run | not run |
+| `s250r10` | optimal · yes · 339.5 | not run | not run |
+| `savsched1` | optimal · yes · 43.9 | not run | not run |
+| `supportcase10` | time_limit · - · 426.2 | time_limit · - · 210.3 | not run |
 
-Finished and verified inside the limit: default (auto) **7 of 16** run, PDHG **3 of 8** run, interior point **1 of 1** run.
+Finished and verified inside the limit: default (auto) **8 of 16** run, PDHG **3 of 8** run, interior point **1 of 1** run.
 
 **PDHG at the feasibility-page standard (#486).** The same PDHG runs, read at the standard Mittelmann's LP feasibility page uses: the relative KKT error at or under 1e-6, no basis, no polish (the crossing is taken in the first-order phase, before any polish). This is a first-order tolerance, **not an optimal basis** and not what `optimal` means elsewhere in this document; the last two columns are what the full run went on to report and the verifier's verdict on that point.
 
@@ -1428,10 +1425,10 @@ python bench/runners/decomposition.py --blocks 2 4 8
 The LP tiers above say nothing about the branch and bound. This is the MILP evidence, and it
 is a harder library: MIPLIB instances are chosen to be difficult for mature solvers.
 
-Source CSV: `bench/results/miplib-ad57c03.csv`  
-Commit `ad57c03` · machine `Linux-x86_64`
+Source CSV: `bench/results/miplib-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`
 
-**14 of 30** instances reached the published optimum. **11 of 30** also PROVED it - closed the bound to within the requested gap target rather than stopping at a node or time limit.
+**18 of 30** instances reached the published optimum. **10 of 30** also PROVED it - closed the bound to within the requested gap target rather than stopping at a node or time limit.
 
 Every row above was counted under the #188 convention: a search that meets the requested gap target reports `optimal`, because the incumbent is within the tolerance that was asked for. Only a node or time limit leaves a row unproved.
 Those are different claims and are kept apart deliberately. Branch and bound here finds good incumbents far more often than it finishes the proof: reliability branching (#69) and warm-started dual node LPs (#65) do the searching, and the root cutting planes that exist (#159: Gomory mixed-integer and lifted knapsack cover, selected by score since #415) have their default decided by the measurement below, not asserted here. Collapsing the two columns would hide exactly the thing cuts are meant to improve.
@@ -1483,50 +1480,48 @@ Root gap closed is (bound after cuts - bound before) / (final objective - bound 
 
 **Per-heuristic A/B (#414):** not measured on this checkout (no `bench/results/miplib-heur-*.csv`).
 
-**Over 3 seeds** (`bench/results/summary-miplib-seeds3-ad57c03.csv`, the published file and 2 permutations of it, same commit and limit): **14 of 30** instances reach the published optimum on every seed and 15 on at least one; **9 of 30** prove it on every seed and 11 on at least one. Instances whose verdict moves with the seed, which is the noise floor a single run carries: `b-ball`, `enlight8`, `neos-3611689-kaihu`.
-
 **The time limit decides some of these, not the solver.** A row that stops at the limit with a small gap says "needs more time than we gave it", not "cannot"; which side of the limit such a row lands on moves with the machine's speed rather than with anything about the search. The remedy is a longer limit, and the reason this table does not already use one is that the set already adds up to 20 minutes of solve time per run at this one.
 
 Instances are the smallest MIPLIB 2017 instances tagged easy that carry a **proven** optimum (`=opt=` in MIPLIB's own solution file). A `=best=` value is the best anyone has found, not a proof, and scoring against one would let a wrong answer look like a record.
 
 | instance | rows | cols | int | status | our objective | published | rel. gap | nodes | time (s) | matched | proved | verified |
 |---|---:|---:|---:|---|---:|---:|---:|---:|---:|:--:|:--:|:--:|
-| `b-ball` | 30 | 100 | 88 | optimal | -1.5 | -1.5 | 0.00e+00 | 7 | 0.1 | yes | yes | yes |
-| `ej` | 1 | 3 | 3 | feasible | 41013 | 25508 | 1.00e+00 | 246049 | 60.1 | **NO** | **NO** | yes |
-| `enlight8` | 64 | 128 | 128 | time_limit | inf | 27 | - | 310481 | 60.1 | **NO** | **NO** | **NO** |
-| `enlight_hard` | 100 | 200 | 200 | time_limit | inf | 37 | - | 188430 | 60.1 | **NO** | **NO** | **NO** |
-| `f2gap40400` | 40 | 400 | 400 | optimal | 20772 | 20772 | 9.63e-05 | 336 | 2.3 | yes | yes | yes |
-| `flugpl` | 18 | 18 | 11 | optimal | 1201500 | 1201500 | 0.00e+00 | 701 | 0.0 | yes | yes | yes |
-| `gen-ip016` | 24 | 28 | 28 | feasible | -9439.769515 | -9476.155197 | 6.25e-03 | 452771 | 60.2 | **NO** | **NO** | yes |
-| `gen-ip054` | 27 | 30 | 30 | feasible | 6859.084635 | 6840.965642 | 9.29e-03 | 389308 | 60.1 | **NO** | **NO** | yes |
-| `gr4x6` | 34 | 48 | 24 | optimal | 202.35 | 202.35 | 0.00e+00 | 44 | 0.0 | yes | yes | yes |
-| `gt2` | 29 | 188 | 188 | optimal | 21166 | 21166 | 0.00e+00 | 1327 | 0.3 | yes | yes | yes |
-| `k16x240b` | 256 | 480 | 240 | feasible | 12506 | 11393 | 3.94e-01 | 119921 | 60.1 | **NO** | **NO** | yes |
-| `markshare1` | 6 | 62 | 50 | feasible | 24 | 1 | 1.00e+00 | 742917 | 60.2 | **NO** | **NO** | yes |
-| `markshare_4_0` | 4 | 34 | 30 | feasible | 1 | 1 | 1.00e+00 | 1185510 | 60.1 | yes | **NO** | yes |
-| `markshare_5_0` | 5 | 45 | 40 | feasible | 14 | 1 | 1.00e+00 | 862411 | 60.2 | **NO** | **NO** | yes |
-| `neos-1425699` | 89 | 105 | 85 | optimal | 3179698977 | 3179698977 | 0.00e+00 | 3 | 0.0 | yes | yes | yes |
-| `neos-3072252-nete` | 432 | 576 | 144 | feasible | 12046823 | 11807698 | 1.12e-01 | 42685 | 60.0 | **NO** | **NO** | yes |
-| `neos-3611689-kaihu` | 323 | 421 | 88 | optimal | 119 | 119 | 0.00e+00 | 70614 | 51.3 | yes | yes | yes |
-| `neos-5140963-mincio` | 184 | 196 | 183 | feasible | 14535 | 14393 | 1.89e-01 | 135624 | 60.0 | **NO** | **NO** | yes |
+| `b-ball` | 30 | 100 | 88 | optimal | -1.5 | -1.5 | 0.00e+00 | 279 | 0.1 | yes | yes | yes |
+| `ej` | 1 | 3 | 3 | feasible | 25508 | 25508 | 1.00e+00 | 184546 | 60.0 | yes | **NO** | yes |
+| `enlight8` | 64 | 128 | 128 | feasible | 27 | 27 | 7.41e-02 | 558999 | 60.0 | yes | **NO** | yes |
+| `enlight_hard` | 100 | 200 | 200 | feasible | 37 | 37 | 2.97e-01 | 356484 | 60.1 | yes | **NO** | yes |
+| `f2gap40400` | 40 | 400 | 400 | optimal | 20772 | 20772 | 0.00e+00 | 279 | 0.6 | yes | yes | yes |
+| `flugpl` | 18 | 18 | 11 | optimal | 1201500 | 1201500 | 0.00e+00 | 459 | 0.0 | yes | yes | yes |
+| `gen-ip016` | 24 | 28 | 28 | feasible | -9452.914212 | -9476.155197 | 4.80e-03 | 689354 | 60.2 | **NO** | **NO** | yes |
+| `gen-ip054` | 27 | 30 | 30 | feasible | 6848.562534 | 6840.965642 | 7.33e-03 | 594496 | 60.2 | **NO** | **NO** | yes |
+| `gr4x6` | 34 | 48 | 24 | optimal | 202.35 | 202.35 | 0.00e+00 | 1 | 0.0 | yes | yes | yes |
+| `gt2` | 29 | 188 | 188 | optimal | 21166 | 21166 | 0.00e+00 | 232 | 0.1 | yes | yes | yes |
+| `k16x240b` | 256 | 480 | 240 | feasible | 12246 | 11393 | 2.00e-01 | 50047 | 60.0 | **NO** | **NO** | yes |
+| `markshare1` | 6 | 62 | 50 | feasible | 31 | 1 | 1.00e+00 | 572710 | 60.1 | **NO** | **NO** | yes |
+| `markshare_4_0` | 4 | 34 | 30 | feasible | 3 | 1 | 1.00e+00 | 706899 | 60.1 | **NO** | **NO** | yes |
+| `markshare_5_0` | 5 | 45 | 40 | feasible | 10 | 1 | 1.00e+00 | 596246 | 60.1 | **NO** | **NO** | yes |
+| `neos-1425699` | 89 | 105 | 85 | optimal | 3179698977 | 3179698977 | 0.00e+00 | 1 | 0.0 | yes | yes | yes |
+| `neos-3072252-nete` | 432 | 576 | 144 | feasible | 12031833 | 11807698 | 2.86e-02 | 19266 | 60.0 | **NO** | **NO** | yes |
+| `neos-3611689-kaihu` | 323 | 421 | 88 | feasible | 119 | 119 | 1.68e-02 | 185127 | 60.0 | yes | **NO** | yes |
+| `neos-5140963-mincio` | 184 | 196 | 183 | feasible | 14410 | 14393 | 1.85e-01 | 267829 | 60.1 | **NO** | **NO** | yes |
 | `neos-5192052-neckar` | 57 | 180 | 24 | optimal | -11670000 | -11670000 | 0.00e+00 | 9 | 0.0 | yes | yes | yes |
-| `neos5` | 63 | 63 | 53 | feasible | 15.5 | 15 | 9.68e-02 | 65418 | 60.0 | **NO** | **NO** | yes |
-| `noswot` | 182 | 128 | 100 | feasible | -39 | -41.00000885 | 1.03e-01 | 169146 | 60.1 | **NO** | **NO** | yes |
-| `opt1217` | 64 | 769 | 768 | feasible | -16 | -16 | 2.50e-01 | 157511 | 60.1 | yes | **NO** | yes |
-| `p0201` | 133 | 201 | 201 | optimal | 7615 | 7615 | 0.00e+00 | 389 | 1.3 | yes | yes | yes |
-| `pk1` | 45 | 86 | 55 | feasible | 17 | 11 | 5.27e-01 | 272062 | 60.1 | **NO** | **NO** | yes |
-| `ran12x21` | 285 | 504 | 252 | feasible | 3681 | 3664 | 5.24e-02 | 66979 | 60.0 | **NO** | **NO** | yes |
-| `ran13x13` | 195 | 338 | 169 | feasible | 3319 | 3252 | 4.93e-02 | 99981 | 60.0 | **NO** | **NO** | yes |
-| `rlp1` | 68 | 461 | 450 | feasible | 15 | 15 | 6.67e-02 | 197074 | 60.1 | yes | **NO** | yes |
-| `supportcase14` | 234 | 304 | 304 | optimal | 288 | 288 | 0.00e+00 | 47 | 0.3 | yes | yes | yes |
-| `supportcase16` | 130 | 319 | 319 | optimal | 288 | 288 | 0.00e+00 | 82 | 0.5 | yes | yes | yes |
-| `timtab1` | 171 | 397 | 171 | feasible | 1172343 | 764772 | 7.18e-01 | 126693 | 60.1 | **NO** | **NO** | yes |
+| `neos5` | 63 | 63 | 53 | feasible | 15 | 15 | 6.04e-02 | 91471 | 60.0 | yes | **NO** | yes |
+| `noswot` | 182 | 128 | 100 | feasible | -41 | -41.00000885 | 4.88e-02 | 262180 | 60.1 | yes | **NO** | yes |
+| `opt1217` | 64 | 769 | 768 | feasible | -16 | -16 | 1.88e-01 | 232014 | 60.1 | yes | **NO** | yes |
+| `p0201` | 133 | 201 | 201 | optimal | 7615 | 7615 | 0.00e+00 | 368 | 0.7 | yes | yes | yes |
+| `pk1` | 45 | 86 | 55 | feasible | 18 | 11 | 5.39e-01 | 336278 | 60.1 | **NO** | **NO** | yes |
+| `ran12x21` | 285 | 504 | 252 | feasible | 3681 | 3664 | 2.10e-02 | 36954 | 60.0 | **NO** | **NO** | yes |
+| `ran13x13` | 195 | 338 | 169 | feasible | 3276 | 3252 | 9.45e-03 | 59853 | 60.0 | **NO** | **NO** | yes |
+| `rlp1` | 68 | 461 | 450 | feasible | 15 | 15 | 6.67e-02 | 294097 | 60.0 | yes | **NO** | yes |
+| `supportcase14` | 234 | 304 | 304 | optimal | 288 | 288 | 0.00e+00 | 15 | 0.1 | yes | yes | yes |
+| `supportcase16` | 130 | 319 | 319 | optimal | 288 | 288 | 0.00e+00 | 28 | 0.2 | yes | yes | yes |
+| `timtab1` | 171 | 397 | 171 | feasible | 1148572 | 764772 | 7.09e-01 | 161394 | 60.1 | **NO** | **NO** | yes |
 
-**Not proved optimal**, named rather than dropped: `ej`, `enlight8`, `enlight_hard`, `gen-ip016`, `gen-ip054`, `k16x240b`, `markshare1`, `markshare_4_0`, `markshare_5_0`, `neos-3072252-nete`, `neos-5140963-mincio`, `neos5`, `noswot`, `opt1217`, `pk1`, `ran12x21`, `ran13x13`, `rlp1`, `timtab1`.
+**Not proved optimal**, named rather than dropped: `ej`, `enlight8`, `enlight_hard`, `gen-ip016`, `gen-ip054`, `k16x240b`, `markshare1`, `markshare_4_0`, `markshare_5_0`, `neos-3072252-nete`, `neos-3611689-kaihu`, `neos-5140963-mincio`, `neos5`, `noswot`, `opt1217`, `pk1`, `ran12x21`, `ran13x13`, `rlp1`, `timtab1`.
 
 #### The same set at 600 s
 
-Source CSV: `bench/results/miplib-600s-cca77e0.csv` (600 s per instance), beside `bench/results/miplib-ad57c03.csv` (60 s)  
+Source CSV: `bench/results/miplib-600s-cca77e0.csv` (600 s per instance), beside `bench/results/miplib-1fc8526b.csv` (60 s)  
 Commit `54e561b`
 
 At 600 s: **15 of 30** reach the published optimum, **9 of 30** prove it.
@@ -1534,9 +1529,9 @@ At 600 s: **15 of 30** reach the published optimum, **9 of 30** prove it.
 | instance | 60 s: status · matched · proved | 600 s: status · matched · proved · gap | verdict |
 |---|---|---|---|
 | `b-ball` | optimal · yes · yes | feasible · yes · no · 2.1e-01 | needs a bound (#221) |
-| `ej` | feasible · no · no | feasible · no · no · 1.0e+00 | needs an incumbent (#290) |
-| `enlight8` | time_limit · no · no | time_limit · no · no · 1.8e-01 | needs an incumbent (#290) |
-| `enlight_hard` | time_limit · no · no | time_limit · no · no · 0.0e+00 | needs an incumbent (#290) |
+| `ej` | feasible · yes · no | feasible · no · no · 1.0e+00 | needs an incumbent (#290) |
+| `enlight8` | feasible · yes · no | time_limit · no · no · 1.8e-01 | needs an incumbent (#290) |
+| `enlight_hard` | feasible · yes · no | time_limit · no · no · 0.0e+00 | needs an incumbent (#290) |
 | `f2gap40400` | optimal · yes · yes | optimal · yes · yes · 4.9e-07 | proved |
 | `flugpl` | optimal · yes · yes | optimal · yes · yes · 1.9e-05 | proved |
 | `gen-ip016` | feasible · no · no | feasible · no · no · 5.6e-03 | needs an incumbent (#290) |
@@ -1545,15 +1540,15 @@ At 600 s: **15 of 30** reach the published optimum, **9 of 30** prove it.
 | `gt2` | optimal · yes · yes | optimal · yes · yes · 0.0e+00 | proved |
 | `k16x240b` | feasible · no · no | feasible · no · no · 3.7e-01 | needs an incumbent (#290) |
 | `markshare1` | feasible · no · no | feasible · no · no · 1.0e+00 | needs an incumbent (#290) |
-| `markshare_4_0` | feasible · yes · no | feasible · no · no · 1.0e+00 | needs an incumbent (#290) |
+| `markshare_4_0` | feasible · no · no | feasible · no · no · 1.0e+00 | needs an incumbent (#290) |
 | `markshare_5_0` | feasible · no · no | feasible · no · no · 1.0e+00 | needs an incumbent (#290) |
 | `neos-1425699` | optimal · yes · yes | optimal · yes · yes · 0.0e+00 | proved |
 | `neos-3072252-nete` | feasible · no · no | feasible · no · no · 1.1e-01 | needs an incumbent (#290) |
-| `neos-3611689-kaihu` | optimal · yes · yes | feasible · yes · no · 8.9e-03 | needs a bound (#221) |
+| `neos-3611689-kaihu` | feasible · yes · no | feasible · yes · no · 8.9e-03 | needs a bound (#221) |
 | `neos-5140963-mincio` | feasible · no · no | feasible · no · no · 1.8e-01 | needs an incumbent (#290) |
 | `neos-5192052-neckar` | optimal · yes · yes | optimal · yes · yes · 0.0e+00 | proved |
-| `neos5` | feasible · no · no | feasible · yes · no · 5.0e-02 | needs a bound (#221) |
-| `noswot` | feasible · no · no | feasible · yes · no · 4.9e-02 | needs a bound (#221) |
+| `neos5` | feasible · yes · no | feasible · yes · no · 5.0e-02 | needs a bound (#221) |
+| `noswot` | feasible · yes · no | feasible · yes · no · 4.9e-02 | needs a bound (#221) |
 | `opt1217` | feasible · yes · no | feasible · yes · no · 2.5e-01 | needs a bound (#221) |
 | `p0201` | optimal · yes · yes | optimal · yes · yes · 0.0e+00 | proved |
 | `pk1` | feasible · no · no | feasible · no · no · 5.3e-01 | needs an incumbent (#290) |
@@ -2300,85 +2295,85 @@ The archive holds 65 models; **65** are the instances below, **64** with a refer
 
 #### At 60 s
 
-SANKHYA: `bench/results/miplib3-60s-seeds3-243006f.csv`, commit `243006f`, machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`, 1 thread(s), shipped defaults.  
-HiGHS: `bench/results/highs-miplib3-60s-243006f.csv`, HiGHS 1.16.0, machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`, one thread, 60.0 s.
+SANKHYA: `bench/results/miplib3-60s-seeds3-1fc8526b.csv`, commit `1fc8526b`, machine `github-actions ubuntu-24.04; AMD EPYC 9V74 80-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`, 1 thread(s), shipped defaults.  
+HiGHS: `bench/results/highs-miplib3-60s-1fc8526b.csv`, HiGHS 1.16.0, machine `github-actions ubuntu-24.04; AMD EPYC 9V74 80-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`, one thread, 60.0 s.
 
-**SANKHYA**, 195 runs (65 instances x 3 seeds): **137** reached the published optimum, **134** proved it, **192 of 192** points verified; reached in every seed on 44 of 65 instances, proved in every seed on 43; shifted geometric mean time 13.39 s (shift 10 s, every run that did not prove charged 60 s).
+**SANKHYA**, 195 runs (65 instances x 3 seeds): **134** reached the published optimum, **131** proved it, **192 of 192** points verified; reached in every seed on 43 of 65 instances, proved in every seed on 42; shifted geometric mean time 13.69 s (shift 10 s, every run that did not prove charged 60 s).
 **HiGHS**, 65 runs: **53** optimal, **50** of them at the published optimum, **53** verified.
 
 | instance | published | reached (seeds) | proved (seeds) | verified | sgm time (s) | HiGHS |
 |---|---:|---:|---:|---:|---:|---|
-| `10teams` | 924 | 3/3 (0 1 2) | 2/3 (1 2) | 3/3 | 22.38 | optimal, matched, verified, 8.0 s |
-| `air03` | 340160 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 2.40 | optimal, matched, verified, 2.5 s |
-| `air04` | 56137 | 2/3 (0 1) | 2/3 (0 1) | 3/3 | 49.15 | optimal, matched, verified, 22.7 s |
-| `air05` | 26374 | 1/3 (2) | 1/3 (2) | 3/3 | 53.41 | optimal, matched, verified, 18.6 s |
+| `10teams` | 924 | 1/3 (2) | 1/3 (2) | 3/3 | 30.47 | optimal, matched, verified, 8.5 s |
+| `air03` | 340160 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 2.62 | optimal, matched, verified, 3.2 s |
+| `air04` | 56137 | 2/3 (0 1) | 2/3 (0 1) | 3/3 | 50.01 | optimal, matched, verified, 22.3 s |
+| `air05` | 26374 | 1/3 (2) | 1/3 (2) | 3/3 | 53.87 | optimal, matched, verified, 18.3 s |
 | `arki001` | 7580813.0459 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
-| `bell3a` | 878430.32 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 8.37 | optimal, matched, verified, 0.2 s |
-| `bell5` | 8966406.49 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 2.20 | optimal, NOT matched, verified, 0.2 s |
-| `blend2` | 7.598985 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 2.05 | optimal, matched, verified, 2.3 s |
-| `cap6000` | -2451377 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, NOT matched, verified, 2.3 s |
-| `dano3mip` | status only | 0/3 | 0/3 | - | 60.00 | time_limit, 60.1 s |
+| `bell3a` | 878430.32 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 7.13 | optimal, matched, verified, 0.2 s |
+| `bell5` | 8966406.49 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.73 | optimal, NOT matched, verified, 0.3 s |
+| `blend2` | 7.598985 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.86 | optimal, matched, verified, 2.4 s |
+| `cap6000` | -2451377 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, NOT matched, verified, 2.7 s |
+| `dano3mip` | status only | 0/3 | 0/3 | - | 60.00 | time_limit, 60.0 s |
 | `danoint` | 65.67 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
-| `dcmulti` | 188182 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.94 | optimal, matched, verified, 1.3 s |
-| `dsbmip` | -305.19817501 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 9.25 | optimal, matched, verified, 0.5 s |
+| `dcmulti` | 188182 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.85 | optimal, matched, verified, 1.3 s |
+| `dsbmip` | -305.19817501 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 2.41 | optimal, matched, verified, 0.5 s |
 | `egout` | 568.101 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.03 | optimal, matched, verified, 0.0 s |
 | `enigma` | 0.0 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.25 | optimal, matched, verified, 0.1 s |
 | `fast0507` | 174 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
-| `fiber` | 405935.18000 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 6.80 | optimal, matched, verified, 0.8 s |
-| `fixnet6` | 3983 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 9.26 | optimal, matched, verified, 2.1 s |
-| `flugpl` | 1201500 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.02 | optimal, matched, verified, 0.1 s |
+| `fiber` | 405935.18000 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 6.82 | optimal, matched, verified, 0.8 s |
+| `fixnet6` | 3983 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 9.70 | optimal, matched, verified, 2.3 s |
+| `flugpl` | 1201500 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.03 | optimal, matched, verified, 0.1 s |
 | `gen` | 112313.3627179998 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.17 | optimal, matched, verified, 0.0 s |
-| `gesa2` | 25779856.372 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.70 | optimal, matched, verified, 0.5 s |
-| `gesa2_o` | 25779856.372 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 7.64 | optimal, matched, verified, 0.5 s |
-| `gesa3` | 27991042.648 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 3.91 | optimal, matched, verified, 1.9 s |
-| `gesa3_o` | 27991042.648 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 3.31 | optimal, matched, verified, 2.2 s |
+| `gesa2` | 25779856.372 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.54 | optimal, matched, verified, 0.5 s |
+| `gesa2_o` | 25779856.372 | 1/3 (0) | 1/3 (0) | 3/3 | 34.14 | optimal, matched, verified, 0.5 s |
+| `gesa3` | 27991042.648 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 3.48 | optimal, matched, verified, 2.0 s |
+| `gesa3_o` | 27991042.648 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 3.76 | optimal, matched, verified, 2.4 s |
 | `gt2` | 21166.000 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.11 | optimal, matched, verified, 0.0 s |
-| `harp2` | -73899798.00 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, NOT matched, verified, 8.9 s |
+| `harp2` | -73899798.00 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, NOT matched, verified, 9.1 s |
 | `khb05250` | 106940226 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.13 | optimal, matched, verified, 0.2 s |
-| `l152lav` | 4722 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 3.24 | optimal, matched, verified, 4.6 s |
-| `lseu` | 1120 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.75 | optimal, matched, verified, 0.1 s |
+| `l152lav` | 4722 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 2.95 | optimal, matched, verified, 5.0 s |
+| `lseu` | 1120 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.81 | optimal, matched, verified, 0.2 s |
 | `markshare1` | 0.9999999999990905 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
 | `markshare2` | 1 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
 | `mas74` | 11801.18572 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
 | `mas76` | 40005.05398999999 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
-| `misc03` | 3360 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.18 | optimal, matched, verified, 0.3 s |
+| `misc03` | 3360 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.13 | optimal, matched, verified, 0.4 s |
 | `misc06` | 12850.8607 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.62 | optimal, matched, verified, 0.3 s |
-| `misc07` | 2810 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 25.28 | optimal, matched, verified, 30.5 s |
-| `mitre` | 115155 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 7.57 | optimal, matched, verified, 1.1 s |
+| `misc07` | 2810 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 29.56 | optimal, matched, verified, 31.8 s |
+| `mitre` | 115155 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 7.88 | optimal, matched, verified, 1.2 s |
 | `mkc` | -563.8460100132 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
-| `mod008` | 307 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.03 | optimal, matched, verified, 0.8 s |
-| `mod010` | 6548 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.00 | optimal, matched, verified, 0.5 s |
-| `mod011` | -54558535 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 13.9 s |
-| `modglob` | 20740508 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.86 | optimal, matched, verified, 0.3 s |
-| `noswot` | -41.00000885 | 2/3 (0 1) | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 25.6 s |
-| `nw04` | 16862 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 32.2 s |
+| `mod008` | 307 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.18 | optimal, matched, verified, 0.9 s |
+| `mod010` | 6548 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.75 | optimal, matched, verified, 0.5 s |
+| `mod011` | -54558535 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 13.8 s |
+| `modglob` | 20740508 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.65 | optimal, matched, verified, 0.4 s |
+| `noswot` | -41.00000885 | 3/3 (0 1 2) | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 26.4 s |
+| `nw04` | 16862 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 38.3 s |
 | `p0033` | 3089 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.03 | optimal, matched, verified, 0.0 s |
-| `p0201` | 7615 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.82 | optimal, matched, verified, 0.7 s |
-| `p0282` | 258411 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.30 | optimal, matched, verified, 0.2 s |
-| `p0548` | 8691 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 7.53 | optimal, matched, verified, 0.1 s |
+| `p0201` | 7615 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.73 | optimal, matched, verified, 0.8 s |
+| `p0282` | 258411 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.28 | optimal, matched, verified, 0.2 s |
+| `p0548` | 8691 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 7.19 | optimal, matched, verified, 0.1 s |
 | `p2756` | 3124 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 0.3 s |
 | `pk1` | 11.0 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
-| `pp08a` | 7350.0 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.29 | optimal, matched, verified, 1.0 s |
-| `pp08aCUTS` | 7350.0 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.57 | optimal, matched, verified, 1.0 s |
-| `qiu` | -132.873137 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 50.71 | optimal, matched, verified, 54.2 s |
-| `qnet1` | 16029.692681 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 3.82 | optimal, matched, verified, 0.6 s |
-| `qnet1_o` | 16029.692681 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 2.12 | optimal, matched, verified, 0.5 s |
-| `rentacar` | 30356761 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 10.13 | optimal, matched, verified, 6.5 s |
-| `rgn` | 82.1999 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.54 | optimal, matched, verified, 0.2 s |
-| `rout` | 1077.56 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 28.7 s |
-| `set1ch` | 54537.75 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.57 | optimal, matched, verified, 0.3 s |
+| `pp08a` | 7350.0 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.26 | optimal, matched, verified, 1.0 s |
+| `pp08aCUTS` | 7350.0 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.55 | optimal, matched, verified, 1.1 s |
+| `qiu` | -132.873137 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 48.69 | optimal, matched, verified, 54.2 s |
+| `qnet1` | 16029.692681 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 3.35 | optimal, matched, verified, 0.6 s |
+| `qnet1_o` | 16029.692681 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.96 | optimal, matched, verified, 0.5 s |
+| `rentacar` | 30356761 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 11.82 | optimal, matched, verified, 7.0 s |
+| `rgn` | 82.1999 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.51 | optimal, matched, verified, 0.2 s |
+| `rout` | 1077.56 | 0/3 | 0/3 | 3/3 | 60.00 | optimal, matched, verified, 29.6 s |
+| `set1ch` | 54537.75 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 1.33 | optimal, matched, verified, 0.4 s |
 | `seymour` | 423 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
 | `stein27` | 18 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.18 | optimal, matched, verified, 0.3 s |
-| `stein45` | 30 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 21.58 | optimal, matched, verified, 19.6 s |
+| `stein45` | 30 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 24.18 | optimal, matched, verified, 21.0 s |
 | `swath` | 467.407491 | 0/3 | 0/3 | 3/3 | 60.00 | time_limit, 60.0 s |
-| `vpm1` | 20 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.07 | optimal, matched, verified, 0.0 s |
-| `vpm2` | 13.75 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 16.56 | optimal, matched, verified, 1.6 s |
+| `vpm1` | 20 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 0.03 | optimal, matched, verified, 0.0 s |
+| `vpm2` | 13.75 | 3/3 (0 1 2) | 3/3 (0 1 2) | 3/3 | 19.27 | optimal, matched, verified, 1.7 s |
 
-SANKHYA runs that did not reach the published optimum, named: `air04` seed 2 (feasible), `air05` seed 0 (feasible), `air05` seed 1 (feasible), `arki001` seed 0 (feasible), `arki001` seed 1 (feasible), `arki001` seed 2 (feasible), `cap6000` seed 0 (optimal), `cap6000` seed 1 (optimal), `cap6000` seed 2 (optimal), `dano3mip` seed 0 (time_limit), `dano3mip` seed 1 (time_limit), `dano3mip` seed 2 (time_limit), `danoint` seed 0 (feasible), `danoint` seed 1 (feasible), `danoint` seed 2 (feasible), `fast0507` seed 0 (feasible), `fast0507` seed 1 (feasible), `fast0507` seed 2 (feasible), `harp2` seed 0 (feasible), `harp2` seed 1 (feasible), `harp2` seed 2 (feasible), `markshare1` seed 0 (feasible), `markshare1` seed 1 (feasible), `markshare1` seed 2 (feasible), `markshare2` seed 0 (feasible), `markshare2` seed 1 (feasible), `markshare2` seed 2 (feasible), `mas74` seed 0 (feasible), `mas74` seed 1 (feasible), `mas74` seed 2 (feasible), `mas76` seed 0 (feasible), `mas76` seed 1 (feasible), `mas76` seed 2 (feasible), `mkc` seed 0 (feasible), `mkc` seed 1 (feasible), `mkc` seed 2 (feasible), `mod011` seed 0 (feasible), `mod011` seed 1 (feasible), `mod011` seed 2 (feasible), `noswot` seed 2 (feasible), `nw04` seed 0 (feasible), `nw04` seed 1 (feasible), `nw04` seed 2 (feasible), `p2756` seed 0 (feasible), `p2756` seed 1 (feasible), `p2756` seed 2 (feasible), `pk1` seed 0 (feasible), `pk1` seed 1 (feasible), `pk1` seed 2 (feasible), `rout` seed 0 (feasible), `rout` seed 1 (feasible), `rout` seed 2 (feasible), `seymour` seed 0 (feasible), `seymour` seed 1 (feasible), `seymour` seed 2 (feasible), `swath` seed 0 (feasible), `swath` seed 1 (feasible), `swath` seed 2 (feasible).
+SANKHYA runs that did not reach the published optimum, named: `10teams` seed 0 (feasible), `10teams` seed 1 (feasible), `air04` seed 2 (feasible), `air05` seed 0 (feasible), `air05` seed 1 (feasible), `arki001` seed 0 (feasible), `arki001` seed 1 (feasible), `arki001` seed 2 (feasible), `cap6000` seed 0 (optimal), `cap6000` seed 1 (optimal), `cap6000` seed 2 (optimal), `dano3mip` seed 0 (time_limit), `dano3mip` seed 1 (time_limit), `dano3mip` seed 2 (time_limit), `danoint` seed 0 (feasible), `danoint` seed 1 (feasible), `danoint` seed 2 (feasible), `fast0507` seed 0 (feasible), `fast0507` seed 1 (feasible), `fast0507` seed 2 (feasible), `gesa2_o` seed 1 (optimal), `gesa2_o` seed 2 (optimal), `harp2` seed 0 (feasible), `harp2` seed 1 (feasible), `harp2` seed 2 (feasible), `markshare1` seed 0 (feasible), `markshare1` seed 1 (feasible), `markshare1` seed 2 (feasible), `markshare2` seed 0 (feasible), `markshare2` seed 1 (feasible), `markshare2` seed 2 (feasible), `mas74` seed 0 (feasible), `mas74` seed 1 (feasible), `mas74` seed 2 (feasible), `mas76` seed 0 (feasible), `mas76` seed 1 (feasible), `mas76` seed 2 (feasible), `mkc` seed 0 (feasible), `mkc` seed 1 (feasible), `mkc` seed 2 (feasible), `mod011` seed 0 (feasible), `mod011` seed 1 (feasible), `mod011` seed 2 (feasible), `nw04` seed 0 (feasible), `nw04` seed 1 (feasible), `nw04` seed 2 (feasible), `p2756` seed 0 (feasible), `p2756` seed 1 (feasible), `p2756` seed 2 (feasible), `pk1` seed 0 (feasible), `pk1` seed 1 (feasible), `pk1` seed 2 (feasible), `rout` seed 0 (feasible), `rout` seed 1 (feasible), `rout` seed 2 (feasible), `seymour` seed 0 (feasible), `seymour` seed 1 (feasible), `seymour` seed 2 (feasible), `swath` seed 0 (feasible), `swath` seed 1 (feasible), `swath` seed 2 (feasible).
 
-Reported optimal but rejected by the verifier: none. Reported optimal away from the published optimum: `cap6000` seed 0, `cap6000` seed 1, `cap6000` seed 2.
+Reported optimal but rejected by the verifier: none. Reported optimal away from the published optimum: `cap6000` seed 0, `cap6000` seed 1, `cap6000` seed 2, `gesa2_o` seed 1, `gesa2_o` seed 2.
 
-HiGHS runs that did not end optimal, matched and verified, named: `arki001` (time_limit, 60.0 s), `bell5` (optimal, NOT matched, verified, 0.2 s), `cap6000` (optimal, NOT matched, verified, 2.3 s), `dano3mip` (time_limit, 60.1 s), `danoint` (time_limit, 60.0 s), `fast0507` (time_limit, 60.0 s), `harp2` (optimal, NOT matched, verified, 8.9 s), `markshare1` (time_limit, 60.0 s), `markshare2` (time_limit, 60.0 s), `mas74` (time_limit, 60.0 s), `mas76` (time_limit, 60.0 s), `mkc` (time_limit, 60.0 s), `pk1` (time_limit, 60.0 s), `seymour` (time_limit, 60.0 s), `swath` (time_limit, 60.0 s).
+HiGHS runs that did not end optimal, matched and verified, named: `arki001` (time_limit, 60.0 s), `bell5` (optimal, NOT matched, verified, 0.3 s), `cap6000` (optimal, NOT matched, verified, 2.7 s), `dano3mip` (time_limit, 60.0 s), `danoint` (time_limit, 60.0 s), `fast0507` (time_limit, 60.0 s), `harp2` (optimal, NOT matched, verified, 9.1 s), `markshare1` (time_limit, 60.0 s), `markshare2` (time_limit, 60.0 s), `mas74` (time_limit, 60.0 s), `mas76` (time_limit, 60.0 s), `mkc` (time_limit, 60.0 s), `pk1` (time_limit, 60.0 s), `seymour` (time_limit, 60.0 s), `swath` (time_limit, 60.0 s).
 
 #### At 300 s
 
@@ -2478,60 +2473,60 @@ Condat-Vu `qp-condat-vu` before it and as the interior point's fallback on a num
 error) and judged the way the published QP benchmark judges it, on primal residual, dual residual and duality gap at 1e-6
 and at 1e-9, as well as against the published objective and by the independent verifier.
 
-Source CSV: `bench/results/maros-meszaros-1659c8b.csv`  
-Commit `1659c8b` · machine `github-actions ubuntu-24.04 4 vCPU AMD EPYC 7763 64-Core Processor 15 GiB RAM` · time limit 60 s per instance · solver defaults
+Source CSV: `bench/results/maros-meszaros-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM` · time limit 60 s per instance · solver defaults
 
-**138 of 138 instances** run. `optimal` on **131**; within 1e-6 relative of the published objective on **129**; accepted by the independent verifier on **135**.
+**138 of 138 instances** run. `optimal` on **133**; within 1e-6 relative of the published objective on **131**; accepted by the independent verifier on **137**.
 
 | level | success, relative measures (#491) | success, absolute measures (the published report's criterion) |
 |---|---:|---:|
-| 1e-6 | 131 / 138 | 113 / 138 |
-| 1e-9 | 117 / 138 | 40 / 138 |
+| 1e-6 | 133 / 138 | 113 / 138 |
+| 1e-9 | 119 / 138 | 40 / 138 |
 
 Success at a level means the status is `optimal` and the primal residual, the dual residual and the duality gap are all within it, each recomputed from the QPS file and the written `.sol` by `bench/runners/qp_residuals.py` through the verifier's own MPS reader. The reference objectives are the readme's OPT column (BPMPD at default settings, eight significant digits), parsed by `bench/runners/fetch_maros_meszaros.py` into `data/maros-meszaros/reference.json` with every file's sha256.
 
-Shifted geometric mean of solver time, shift 10 s, an instance not successful at 1e-6 charged the full limit as the published report does: **2.52 s**.
+Shifted geometric mean of solver time, shift 10 s, an instance not successful at 1e-6 charged the full limit as the published report does: **1.79 s**.
 
 | instance | rows | cols | status | our objective | reference | rel. gap | primal rel. | dual rel. | gap rel. | iters | solver time (s) | verified | 1e-6 | 1e-9 |
 |---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|:--:|:--:|:--:|
-| `aug2d` | 10000 | 20200 | optimal | 1687411.753 | 1687411.8 | 2.8e-08 | 4.1e-16 | 4.6e-15 | 2.8e-16 | 1 | 0.05 | yes | yes | yes |
-| `aug2dc` | 10000 | 20200 | optimal | 1818368.066 | 1818368.1 | 1.9e-08 | 4.1e-16 | 4.6e-15 | 1.3e-16 | 1 | 0.05 | yes | yes | yes |
-| `aug2dcqp` | 10000 | 20200 | optimal | 6498134.739 | 6498134.8 | 9.3e-09 | 4.4e-16 | 1.5e-16 | 1.4e-14 | 16 | 0.31 | yes | yes | yes |
-| `aug2dqp` | 10000 | 20200 | optimal | 6237012.026 | 6237012.1 | 1.2e-08 | 2.8e-16 | 0.0e+00 | 7.0e-13 | 18 | 0.34 | yes | yes | yes |
+| `aug2d` | 10000 | 20200 | optimal | 1687411.753 | 1687411.8 | 2.8e-08 | 4.1e-16 | 4.6e-15 | 2.8e-16 | 1 | 0.04 | yes | yes | yes |
+| `aug2dc` | 10000 | 20200 | optimal | 1818368.066 | 1818368.1 | 1.9e-08 | 4.1e-16 | 4.6e-15 | 1.3e-16 | 1 | 0.04 | yes | yes | yes |
+| `aug2dcqp` | 10000 | 20200 | optimal | 6498134.739 | 6498134.8 | 9.3e-09 | 4.4e-16 | 1.5e-16 | 1.4e-14 | 16 | 0.22 | yes | yes | yes |
+| `aug2dqp` | 10000 | 20200 | optimal | 6237012.026 | 6237012.1 | 1.2e-08 | 2.8e-16 | 0.0e+00 | 7.0e-13 | 18 | 0.25 | yes | yes | yes |
 | `aug3d` | 1000 | 3873 | optimal | 554.0677258 | 554.06773 | 7.6e-09 | 2.8e-16 | 4.4e-16 | 0.0e+00 | 1 | 0.00 | yes | yes | yes |
 | `aug3dc` | 1000 | 3873 | optimal | 771.2624387 | 771.26244 | 1.7e-09 | 4.8e-16 | 4.0e-16 | 0.0e+00 | 1 | 0.01 | yes | yes | yes |
-| `aug3dcqp` | 1000 | 3873 | optimal | 993.3621467 | 993.36215 | 3.4e-09 | 5.4e-16 | 0.0e+00 | 1.7e-10 | 11 | 0.04 | yes | yes | yes |
-| `aug3dqp` | 1000 | 3873 | optimal | 675.2376715 | 675.23767 | 2.2e-09 | 5.2e-16 | 0.0e+00 | 6.4e-10 | 13 | 0.04 | yes | yes | yes |
-| `boyd1` | 18 | 93261 | optimal | -61735219.64 | -61735220 | 5.8e-09 | 1.8e-14 | 1.3e-15 | 1.4e-12 | 36 | 31.64 | yes | yes | yes |
-| `boyd2` | 186531 | 93263 | optimal | 21.256767 | 21.256767 | 2.2e-10 | 1.3e-14 | 3.9e-15 | 8.1e-10 | 69 | 36.24 | yes | yes | yes |
-| `cont-050` | 2401 | 2597 | optimal | -4.563850904 | -4.5638509 | 9.5e-10 | 6.4e-16 | 0.0e+00 | 9.5e-12 | 11 | 0.09 | yes | yes | yes |
-| `cont-100` | 9801 | 10197 | optimal | -4.644397869 | -4.6443979 | 6.7e-09 | 7.0e-16 | 0.0e+00 | 2.4e-11 | 12 | 0.82 | yes | yes | yes |
-| `cont-101` | 10098 | 10197 | optimal | 0.1955273247 | 0.19552733 | 5.3e-09 | 9.4e-16 | 0.0e+00 | 8.2e-11 | 11 | 0.76 | yes | yes | yes |
-| `cont-200` | 39601 | 40397 | optimal | -4.68487592 | -4.6848759 | 4.3e-09 | 7.1e-16 | 0.0e+00 | 1.8e-11 | 13 | 6.88 | yes | yes | yes |
-| `cont-201` | 40198 | 40397 | optimal | 0.192483373 | 0.19248337 | 3.0e-09 | 9.5e-16 | 0.0e+00 | 5.8e-12 | 12 | 6.49 | yes | yes | yes |
-| `cont-300` | 90298 | 90597 | optimal | 0.1915122861 | 0.19151232 | 3.4e-08 | 9.5e-16 | 0.0e+00 | 3.1e-10 | 13 | 39.64 | yes | yes | yes |
-| `cvxqp1l` | 5000 | 10000 | optimal | 108704799.9 | 1.087048e+08 | 7.8e-10 | 1.2e-15 | 0.0e+00 | 8.8e-15 | 15 | 38.27 | yes | yes | yes |
-| `cvxqp1m` | 500 | 1000 | optimal | 1087511.567 | 1087511.6 | 3.0e-08 | 4.4e-15 | 0.0e+00 | 1.9e-14 | 14 | 0.17 | yes | yes | yes |
+| `aug3dcqp` | 1000 | 3873 | optimal | 993.3621467 | 993.36215 | 3.4e-09 | 5.4e-16 | 0.0e+00 | 1.7e-10 | 11 | 0.03 | yes | yes | yes |
+| `aug3dqp` | 1000 | 3873 | optimal | 675.2376715 | 675.23767 | 2.2e-09 | 5.2e-16 | 0.0e+00 | 6.4e-10 | 13 | 0.03 | yes | yes | yes |
+| `boyd1` | 18 | 93261 | optimal | -61735219.64 | -61735220 | 5.8e-09 | 1.7e-14 | 1.2e-15 | 1.4e-12 | 36 | 2.98 | yes | yes | yes |
+| `boyd2` | 186531 | 93263 | optimal | 21.256767 | 21.256767 | 1.8e-10 | 8.9e-15 | 1.9e-15 | 5.4e-12 | 70 | 8.96 | yes | yes | yes |
+| `cont-050` | 2401 | 2597 | optimal | -4.563850904 | -4.5638509 | 9.5e-10 | 6.4e-16 | 0.0e+00 | 9.5e-12 | 11 | 0.07 | yes | yes | yes |
+| `cont-100` | 9801 | 10197 | optimal | -4.644397869 | -4.6443979 | 6.7e-09 | 7.0e-16 | 0.0e+00 | 2.4e-11 | 12 | 0.57 | yes | yes | yes |
+| `cont-101` | 10098 | 10197 | optimal | 0.1955273247 | 0.19552733 | 5.3e-09 | 9.4e-16 | 0.0e+00 | 8.2e-11 | 11 | 0.54 | yes | yes | yes |
+| `cont-200` | 39601 | 40397 | optimal | -4.68487592 | -4.6848759 | 4.3e-09 | 7.1e-16 | 0.0e+00 | 1.8e-11 | 13 | 5.04 | yes | yes | yes |
+| `cont-201` | 40198 | 40397 | optimal | 0.192483373 | 0.19248337 | 3.0e-09 | 9.5e-16 | 0.0e+00 | 5.8e-12 | 12 | 4.83 | yes | yes | yes |
+| `cont-300` | 90298 | 90597 | optimal | 0.1915122861 | 0.19151232 | 3.4e-08 | 9.5e-16 | 0.0e+00 | 3.1e-10 | 13 | 35.52 | yes | yes | yes |
+| `cvxqp1l` | 5000 | 10000 | optimal | 108704799.9 | 1.087048e+08 | 7.8e-10 | 1.2e-15 | 0.0e+00 | 8.8e-15 | 15 | 25.24 | yes | yes | yes |
+| `cvxqp1m` | 500 | 1000 | optimal | 1087511.567 | 1087511.6 | 3.0e-08 | 4.4e-15 | 0.0e+00 | 1.9e-14 | 14 | 0.11 | yes | yes | yes |
 | `cvxqp1s` | 50 | 100 | optimal | 11590.71812 | 11590.718 | 1.0e-08 | 5.9e-16 | 0.0e+00 | 1.9e-12 | 10 | 0.00 | yes | yes | yes |
-| `cvxqp2l` | 2500 | 10000 | optimal | 81842458.26 | 81842458 | 3.2e-09 | 5.0e-15 | 0.0e+00 | 7.3e-16 | 18 | 29.77 | yes | yes | yes |
-| `cvxqp2m` | 250 | 1000 | optimal | 820155.431 | 820155.43 | 1.2e-09 | 1.0e-13 | 0.0e+00 | 7.7e-14 | 13 | 0.07 | yes | yes | yes |
+| `cvxqp2l` | 2500 | 10000 | optimal | 81842458.26 | 81842458 | 3.2e-09 | 5.0e-15 | 0.0e+00 | 7.3e-16 | 18 | 21.12 | yes | yes | yes |
+| `cvxqp2m` | 250 | 1000 | optimal | 820155.431 | 820155.43 | 1.2e-09 | 1.0e-13 | 0.0e+00 | 7.7e-14 | 13 | 0.05 | yes | yes | yes |
 | `cvxqp2s` | 25 | 100 | optimal | 8120.940477 | 8120.9405 | 2.8e-09 | 1.5e-16 | 0.0e+00 | 6.4e-12 | 12 | 0.00 | yes | yes | yes |
-| `cvxqp3l` | 7500 | 10000 | optimal | 115711104.5 | 1.157111e+08 | 3.9e-08 | 3.0e-16 | 0.0e+00 | 1.1e-14 | 13 | 48.79 | yes | yes | yes |
-| `cvxqp3m` | 750 | 1000 | optimal | 1362828.742 | 1362828.7 | 3.1e-08 | 3.0e-16 | 0.0e+00 | 2.4e-13 | 14 | 0.26 | yes | yes | yes |
+| `cvxqp3l` | 7500 | 10000 | optimal | 115711104.5 | 1.157111e+08 | 3.9e-08 | 3.0e-16 | 0.0e+00 | 1.1e-14 | 13 | 30.90 | yes | yes | yes |
+| `cvxqp3m` | 750 | 1000 | optimal | 1362828.742 | 1362828.7 | 3.1e-08 | 3.0e-16 | 0.0e+00 | 2.4e-13 | 14 | 0.16 | yes | yes | yes |
 | `cvxqp3s` | 75 | 100 | optimal | 11943.4322 | 11943.432 | 1.7e-08 | 1.5e-16 | 0.0e+00 | 1.6e-12 | 10 | 0.00 | yes | yes | yes |
 | `dpklo1` | 77 | 133 | optimal | 0.3700962171 | 0.37009622 | 2.9e-09 | 1.9e-16 | 2.2e-15 | 3.2e-15 | 1 | 0.00 | yes | yes | yes |
-| `dtoc3` | 9998 | 14999 | optimal | 235.262481 | 235.26248 | 4.4e-09 | 2.3e-16 | 7.4e-13 | 4.9e-12 | 1 | 0.03 | yes | yes | yes |
-| `dual1` | 1 | 85 | optimal | 0.03501296614 | 0.035012966 | 1.4e-10 | 6.7e-16 | 0.0e+00 | 4.3e-10 | 16 | 0.01 | yes | yes | yes |
+| `dtoc3` | 9998 | 14999 | optimal | 235.262481 | 235.26248 | 4.4e-09 | 2.3e-16 | 7.4e-13 | 4.9e-12 | 1 | 0.02 | yes | yes | yes |
+| `dual1` | 1 | 85 | optimal | 0.03501296614 | 0.035012966 | 1.4e-10 | 6.7e-16 | 0.0e+00 | 4.3e-10 | 16 | 0.00 | yes | yes | yes |
 | `dual2` | 1 | 96 | optimal | 0.03373367613 | 0.033733676 | 1.3e-10 | 8.9e-16 | 0.0e+00 | 1.4e-10 | 14 | 0.01 | yes | yes | yes |
 | `dual3` | 1 | 111 | optimal | 0.1357558371 | 0.13575584 | 2.9e-09 | 0.0e+00 | 0.0e+00 | 4.5e-10 | 18 | 0.01 | yes | yes | yes |
-| `dual4` | 1 | 75 | optimal | 0.7460908418 | 0.74609084 | 1.8e-09 | 2.2e-16 | 0.0e+00 | 1.1e-11 | 16 | 0.01 | yes | yes | yes |
+| `dual4` | 1 | 75 | optimal | 0.7460908418 | 0.74609084 | 1.8e-09 | 2.2e-16 | 0.0e+00 | 1.1e-11 | 16 | 0.00 | yes | yes | yes |
 | `dualc1` | 215 | 9 | optimal | 6155.250829 | 6155.2508 | 4.8e-09 | 2.6e-17 | 0.0e+00 | 1.2e-11 | 14 | 0.00 | yes | yes | yes |
 | `dualc2` | 229 | 7 | optimal | 3551.307693 | 3551.3077 | 2.1e-09 | 3.8e-18 | 0.0e+00 | 1.7e-13 | 11 | 0.00 | yes | yes | yes |
 | `dualc5` | 278 | 8 | optimal | 427.2323268 | 427.23233 | 7.4e-09 | 1.1e-16 | 0.0e+00 | 1.4e-10 | 9 | 0.00 | yes | yes | yes |
 | `dualc8` | 503 | 8 | optimal | 18309.35883 | 18309.359 | 9.1e-09 | 3.0e-16 | 0.0e+00 | 3.3e-11 | 10 | 0.00 | yes | yes | yes |
-| `exdata` | 3001 | 3000 | optimal | -141.8434322 | -141.84343 | 1.5e-08 | 6.4e-15 | 0.0e+00 | 1.6e-10 | 14 | 8.15 | yes | yes | yes |
+| `exdata` | 3001 | 3000 | optimal | -141.8434322 | -141.84343 | 1.5e-08 | 2.2e-16 | 0.0e+00 | 1.6e-10 | 14 | 6.73 | yes | yes | yes |
 | `genhs28` | 8 | 10 | optimal | 0.9271736938 | 0.92717369 | 3.8e-09 | 0.0e+00 | 3.0e-16 | 0.0e+00 | 1 | 0.00 | yes | yes | yes |
-| `gouldqp2` | 349 | 699 | optimal | 0.0001842745318 | 0.00018427534 | 8.1e-10 | 1.0e-16 | 0.0e+00 | 1.2e-10 | 13 | 0.01 | yes | yes | yes |
+| `gouldqp2` | 349 | 699 | optimal | 0.0001842745318 | 0.00018427534 | 8.1e-10 | 1.0e-16 | 0.0e+00 | 1.2e-10 | 13 | 0.00 | yes | yes | yes |
 | `gouldqp3` | 349 | 699 | optimal | 2.062784038 | 2.062784 | 1.8e-08 | 1.4e-15 | 0.0e+00 | 8.6e-07 | 7 | 0.00 | yes | yes | **no** |
 | `hs118` | 17 | 15 | optimal | 664.82045 | 664.82045 | 1.9e-12 | 0.0e+00 | 0.0e+00 | 3.1e-12 | 10 | 0.00 | yes | yes | yes |
 | `hs21` | 1 | 2 | optimal | -99.96 | -99.96 | 4.0e-13 | 0.0e+00 | 0.0e+00 | 4.2e-13 | 9 | 0.00 | yes | yes | yes |
@@ -2542,100 +2537,100 @@ Shifted geometric mean of solver time, shift 10 s, an instance not successful at
 | `hs52` | 3 | 5 | optimal | 5.326647564 | 5.3266476 | 6.7e-09 | 5.6e-17 | 1.1e-16 | 0.0e+00 | 1 | 0.00 | yes | yes | yes |
 | `hs53` | 3 | 5 | optimal | 4.093023256 | 4.0930233 | 1.1e-08 | 1.1e-16 | 0.0e+00 | 2.5e-11 | 5 | 0.00 | yes | yes | yes |
 | `hs76` | 3 | 4 | optimal | -4.681818182 | -4.6818182 | 3.9e-09 | 0.0e+00 | 0.0e+00 | 3.3e-11 | 7 | 0.00 | yes | yes | yes |
-| `hues-mod` | 2 | 10000 | optimal | 34824463.87 | 34824690 | 6.5e-06 | 6.2e-16 | 5.8e-16 | 3.2e-14 | 15 | 0.14 | yes | yes | yes |
-| `huestis` | 2 | 10000 | feasible | 3.482446387e+11 | 3.482469e+11 | 6.5e-06 | 7.2e-17 | 6.7e-16 | 3.9e-15 | 14 | 0.24 | yes | **no** | **no** |
-| `ksip` | 1001 | 20 | optimal | 0.5757979412 | 0.57579794 | 1.2e-09 | 0.0e+00 | 1.9e-13 | 4.4e-11 | 16 | 0.05 | yes | yes | yes |
-| `laser` | 1000 | 1002 | optimal | 2409601.346 | 2409601.4 | 2.3e-08 | 1.6e-16 | 2.2e-16 | 1.9e-14 | 17 | 0.02 | yes | yes | yes |
-| `liswet1` | 10000 | 10002 | optimal | 36.12240099 | 36.122402 | 2.8e-08 | 1.0e-15 | 1.0e-10 | 3.0e-08 | 69 | 4.42 | yes | yes | **no** |
-| `liswet10` | 10000 | 10002 | optimal | 49.4857853 | 49.485785 | 6.0e-09 | 1.8e-16 | 8.5e-11 | 1.2e-08 | 73 | 5.53 | yes | yes | **no** |
-| `liswet11` | 10000 | 10002 | optimal | 49.52395741 | 49.523957 | 8.3e-09 | 0.0e+00 | 2.2e-11 | 5.5e-09 | 62 | 4.54 | yes | yes | **no** |
-| `liswet12` | 10000 | 10002 | optimal | 1736.927426 | 1736.9274 | 1.5e-08 | 1.8e-16 | 6.0e-10 | 1.6e-10 | 96 | 7.37 | yes | yes | yes |
-| `liswet2` | 10000 | 10002 | optimal | 24.99807596 | 24.998076 | 1.8e-09 | 2.9e-13 | 4.0e-12 | 5.9e-09 | 24 | 1.27 | yes | yes | **no** |
-| `liswet3` | 10000 | 10002 | optimal | 25.00122064 | 25.00122 | 2.5e-08 | 0.0e+00 | 2.6e-13 | 2.8e-08 | 14 | 0.25 | yes | yes | **no** |
-| `liswet4` | 10000 | 10002 | optimal | 25.00011267 | 25.000112 | 2.7e-08 | 0.0e+00 | 1.6e-12 | 2.7e-08 | 16 | 0.49 | yes | yes | **no** |
-| `liswet5` | 10000 | 10002 | optimal | 25.03426084 | 25.034253 | 3.1e-07 | 5.6e-11 | 1.3e-10 | 2.2e-07 | 12 | 0.22 | yes | yes | **no** |
-| `liswet6` | 10000 | 10002 | optimal | 24.99574864 | 24.995748 | 2.6e-08 | 2.3e-11 | 5.2e-12 | 6.3e-08 | 15 | 0.46 | yes | yes | **no** |
-| `liswet7` | 10000 | 10002 | optimal | 498.8408925 | 498.84089 | 4.9e-09 | 1.1e-16 | 7.6e-10 | 3.4e-09 | 69 | 5.19 | yes | yes | **no** |
-| `liswet8` | 10000 | 10002 | optimal | 714.4700598 | 7144.7006 | 9.0e-01 | 1.9e-16 | 3.6e-10 | 1.0e-09 | 96 | 7.31 | yes | yes | **no** |
-| `liswet9` | 10000 | 10002 | optimal | 1963.251261 | 1963.2513 | 2.0e-08 | 1.1e-16 | 3.4e-10 | 3.5e-11 | 90 | 6.76 | yes | yes | yes |
+| `hues-mod` | 2 | 10000 | optimal | 34824463.87 | 34824690 | 6.5e-06 | 6.0e-16 | 3.5e-16 | 3.1e-14 | 15 | 0.06 | yes | yes | yes |
+| `huestis` | 2 | 10000 | feasible | 3.482446387e+11 | 3.482469e+11 | 6.5e-06 | 2.1e-16 | 1.5e-15 | 3.5e-15 | 14 | 0.08 | yes | **no** | **no** |
+| `ksip` | 1001 | 20 | optimal | 0.5757979412 | 0.57579794 | 1.2e-09 | 0.0e+00 | 1.9e-13 | 4.4e-11 | 16 | 0.04 | yes | yes | yes |
+| `laser` | 1000 | 1002 | optimal | 2409601.346 | 2409601.4 | 2.3e-08 | 1.6e-16 | 2.2e-16 | 1.9e-14 | 17 | 0.01 | yes | yes | yes |
+| `liswet1` | 10000 | 10002 | optimal | 36.12240099 | 36.122402 | 2.8e-08 | 1.0e-15 | 1.0e-10 | 3.0e-08 | 69 | 2.79 | yes | yes | **no** |
+| `liswet10` | 10000 | 10002 | optimal | 49.4857853 | 49.485785 | 6.0e-09 | 1.8e-16 | 8.5e-11 | 1.2e-08 | 73 | 3.46 | yes | yes | **no** |
+| `liswet11` | 10000 | 10002 | optimal | 49.52395741 | 49.523957 | 8.3e-09 | 0.0e+00 | 2.2e-11 | 5.5e-09 | 62 | 2.86 | yes | yes | **no** |
+| `liswet12` | 10000 | 10002 | optimal | 1736.927426 | 1736.9274 | 1.5e-08 | 1.8e-16 | 6.0e-10 | 1.6e-10 | 96 | 4.61 | yes | yes | yes |
+| `liswet2` | 10000 | 10002 | optimal | 24.99807596 | 24.998076 | 1.8e-09 | 2.9e-13 | 4.0e-12 | 5.9e-09 | 24 | 0.81 | yes | yes | **no** |
+| `liswet3` | 10000 | 10002 | optimal | 25.00122064 | 25.00122 | 2.5e-08 | 0.0e+00 | 2.6e-13 | 2.8e-08 | 14 | 0.17 | yes | yes | **no** |
+| `liswet4` | 10000 | 10002 | optimal | 25.00011267 | 25.000112 | 2.7e-08 | 0.0e+00 | 1.6e-12 | 2.7e-08 | 16 | 0.32 | yes | yes | **no** |
+| `liswet5` | 10000 | 10002 | optimal | 25.03426084 | 25.034253 | 3.1e-07 | 5.6e-11 | 1.3e-10 | 2.2e-07 | 12 | 0.16 | yes | yes | **no** |
+| `liswet6` | 10000 | 10002 | optimal | 24.99574864 | 24.995748 | 2.6e-08 | 2.3e-11 | 5.2e-12 | 6.3e-08 | 15 | 0.31 | yes | yes | **no** |
+| `liswet7` | 10000 | 10002 | optimal | 498.8408925 | 498.84089 | 4.9e-09 | 1.1e-16 | 7.6e-10 | 3.4e-09 | 69 | 3.27 | yes | yes | **no** |
+| `liswet8` | 10000 | 10002 | optimal | 714.4700598 | 7144.7006 | 9.0e-01 | 1.9e-16 | 3.6e-10 | 1.0e-09 | 96 | 4.59 | yes | yes | **no** |
+| `liswet9` | 10000 | 10002 | optimal | 1963.251261 | 1963.2513 | 2.0e-08 | 1.1e-16 | 3.4e-10 | 3.5e-11 | 90 | 4.26 | yes | yes | yes |
 | `lotschd` | 7 | 12 | optimal | 2398.415891 | 2398.4159 | 3.6e-09 | 4.5e-13 | 2.6e-13 | 1.4e-12 | 8 | 0.00 | yes | yes | yes |
-| `mosarqp1` | 700 | 2500 | optimal | -952.875443 | -952.87544 | 3.2e-09 | 0.0e+00 | 0.0e+00 | 9.1e-12 | 10 | 0.02 | yes | yes | yes |
+| `mosarqp1` | 700 | 2500 | optimal | -952.875443 | -952.87544 | 3.2e-09 | 0.0e+00 | 0.0e+00 | 9.1e-12 | 10 | 0.01 | yes | yes | yes |
 | `mosarqp2` | 600 | 900 | optimal | -1597.482118 | -1597.4821 | 1.1e-08 | 0.0e+00 | 0.0e+00 | 5.6e-12 | 10 | 0.01 | yes | yes | yes |
-| `powell20` | 10000 | 10000 | optimal | 5.208958281e+10 | 5.2089583e+10 | 3.6e-09 | 4.0e-15 | 1.2e-13 | 9.6e-12 | 51 | 0.49 | yes | yes | yes |
+| `powell20` | 10000 | 10000 | optimal | 5.208958281e+10 | 5.2089583e+10 | 3.6e-09 | 4.0e-15 | 1.2e-13 | 9.6e-12 | 51 | 0.40 | yes | yes | yes |
 | `primal1` | 85 | 325 | optimal | -0.03501296558 | -0.035012965 | 5.8e-10 | 0.0e+00 | 4.6e-17 | 7.7e-10 | 13 | 0.01 | yes | yes | yes |
-| `primal2` | 96 | 649 | optimal | -0.0337336761 | -0.033733676 | 1.0e-10 | 0.0e+00 | 2.6e-17 | 2.0e-11 | 12 | 0.02 | yes | yes | yes |
-| `primal3` | 111 | 745 | optimal | -0.1357558365 | -0.13575584 | 3.5e-09 | 0.0e+00 | 3.4e-17 | 6.0e-10 | 13 | 0.05 | yes | yes | yes |
-| `primal4` | 75 | 1489 | optimal | -0.7460908417 | -0.74609083 | 1.2e-08 | 0.0e+00 | 2.8e-17 | 5.9e-11 | 11 | 0.04 | yes | yes | yes |
-| `primalc1` | 9 | 230 | optimal | -6155.250829 | -6155.2508 | 4.8e-09 | 1.3e-17 | 7.0e-18 | 2.1e-12 | 17 | 0.00 | yes | yes | yes |
-| `primalc2` | 7 | 231 | optimal | -3551.307693 | -3551.3077 | 2.1e-09 | 1.5e-16 | 4.8e-18 | 2.4e-14 | 14 | 0.00 | yes | yes | yes |
-| `primalc5` | 8 | 287 | optimal | -427.2323268 | -427.23233 | 7.6e-09 | 0.0e+00 | 2.8e-18 | 1.1e-11 | 20 | 0.01 | yes | yes | yes |
-| `primalc8` | 8 | 520 | optimal | -18309.42979 | -18309.43 | 1.2e-08 | 4.6e-15 | 1.1e-17 | 7.2e-15 | 19 | 0.01 | yes | yes | yes |
-| `q25fv47` | 820 | 1571 | optimal | 13744447.89 | 13744448 | 7.6e-09 | 1.2e-16 | 5.8e-14 | 1.9e-12 | 34 | 0.96 | yes | yes | yes |
+| `primal2` | 96 | 649 | optimal | -0.0337336761 | -0.033733676 | 1.0e-10 | 0.0e+00 | 2.6e-17 | 2.0e-11 | 12 | 0.01 | yes | yes | yes |
+| `primal3` | 111 | 745 | optimal | -0.1357558365 | -0.13575584 | 3.5e-09 | 0.0e+00 | 3.4e-17 | 6.0e-10 | 13 | 0.04 | yes | yes | yes |
+| `primal4` | 75 | 1489 | optimal | -0.7460908417 | -0.74609083 | 1.2e-08 | 0.0e+00 | 2.8e-17 | 5.9e-11 | 11 | 0.03 | yes | yes | yes |
+| `primalc1` | 9 | 230 | optimal | -6155.250829 | -6155.2508 | 4.8e-09 | 1.3e-17 | 3.5e-18 | 2.1e-12 | 17 | 0.00 | yes | yes | yes |
+| `primalc2` | 7 | 231 | optimal | -3551.307693 | -3551.3077 | 2.1e-09 | 1.3e-16 | 4.8e-18 | 2.4e-14 | 14 | 0.00 | yes | yes | yes |
+| `primalc5` | 8 | 287 | optimal | -427.2323268 | -427.23233 | 7.6e-09 | 0.0e+00 | 5.9e-18 | 1.1e-11 | 20 | 0.00 | yes | yes | yes |
+| `primalc8` | 8 | 520 | optimal | -18309.42979 | -18309.43 | 1.2e-08 | 4.5e-15 | 1.4e-17 | 7.2e-15 | 19 | 0.01 | yes | yes | yes |
+| `q25fv47` | 820 | 1571 | optimal | 13744447.89 | 13744448 | 7.6e-09 | 1.2e-16 | 5.8e-14 | 1.9e-12 | 34 | 0.65 | yes | yes | yes |
 | `qadlittl` | 56 | 97 | optimal | 480318.8585 | 480318.86 | 3.0e-09 | 9.6e-17 | 3.4e-13 | 2.5e-13 | 15 | 0.00 | yes | yes | yes |
 | `qafiro` | 27 | 32 | optimal | -1.590781794 | -1.5907818 | 3.9e-09 | 7.9e-17 | 1.8e-19 | 2.3e-10 | 11 | 0.00 | yes | yes | yes |
 | `qbandm` | 305 | 472 | optimal | 16352.34204 | 16352.342 | 2.2e-09 | 6.7e-14 | 1.1e-11 | 1.3e-11 | 21 | 0.01 | yes | yes | yes |
 | `qbeaconf` | 173 | 262 | optimal | 164712.0601 | 164712.06 | 9.1e-10 | 7.9e-16 | 5.3e-17 | 4.5e-13 | 17 | 0.01 | yes | yes | yes |
-| `qbore3d` | 233 | 315 | optimal | 3100.200802 | 3100.2008 | 5.7e-10 | 5.3e-15 | 7.1e-17 | 1.8e-11 | 20 | 0.01 | yes | yes | yes |
+| `qbore3d` | 233 | 315 | optimal | 3100.200802 | 3100.2008 | 5.7e-10 | 5.3e-15 | 7.1e-17 | 1.8e-11 | 20 | 0.00 | yes | yes | yes |
 | `qbrandy` | 220 | 249 | optimal | 28375.11486 | 28375.115 | 5.1e-09 | 1.4e-14 | 2.6e-18 | 1.5e-12 | 19 | 0.01 | yes | yes | yes |
-| `qcapri` | 271 | 353 | optimal | 66793293.27 | 66793293 | 4.0e-09 | 3.3e-17 | 1.7e-17 | 2.2e-16 | 40 | 0.37 | yes | yes | yes |
-| `qe226` | 223 | 282 | optimal | 212.6534329 | 212.65343 | 1.4e-08 | 4.6e-18 | 1.1e-13 | 3.3e-10 | 23 | 0.02 | yes | yes | yes |
-| `qetamacr` | 400 | 688 | optimal | 86760.36963 | 86760.37 | 4.3e-09 | 3.2e-15 | 0.0e+00 | 7.5e-11 | 34 | 0.07 | yes | yes | yes |
-| `qfffff80` | 524 | 854 | optimal | 873147.4605 | 873147.47 | 1.1e-08 | 6.2e-17 | 4.0e-12 | 1.6e-15 | 176 | 3.65 | yes | yes | yes |
-| `qforplan` | 161 | 421 | feasible | 7456631461 | 7.4566315e+09 | 5.3e-09 | 1.3e-16 | 0.0e+00 | 4.2e-14 | 30 | 0.52 | yes | **no** | **no** |
-| `qgfrdxpn` | 616 | 1092 | feasible | 1.007905849e+11 | 1.0079059e+11 | 5.1e-08 | 3.1e-15 | 1.5e-23 | 7.6e-15 | 39 | 1.30 | yes | **no** | **no** |
-| `qgrow15` | 300 | 645 | optimal | -101693640.5 | -1.0169364e+08 | 4.6e-09 | 2.7e-16 | 2.2e-17 | 1.5e-16 | 28 | 2.28 | yes | yes | yes |
-| `qgrow22` | 440 | 946 | optimal | -149628953.5 | -1.4962895e+08 | 2.3e-08 | 3.1e-16 | 1.5e-17 | 6.0e-16 | 33 | 0.06 | yes | yes | yes |
+| `qcapri` | 271 | 353 | optimal | 66793293.27 | 66793293 | 4.0e-09 | 3.3e-17 | 1.7e-17 | 2.2e-16 | 40 | 0.21 | yes | yes | yes |
+| `qe226` | 223 | 282 | optimal | 212.6534329 | 212.65343 | 1.4e-08 | 4.6e-18 | 1.1e-13 | 3.3e-10 | 23 | 0.01 | yes | yes | yes |
+| `qetamacr` | 400 | 688 | optimal | 86760.36963 | 86760.37 | 4.3e-09 | 3.2e-15 | 0.0e+00 | 7.5e-11 | 34 | 0.05 | yes | yes | yes |
+| `qfffff80` | 524 | 854 | optimal | 873147.4605 | 873147.47 | 1.1e-08 | 6.2e-17 | 4.0e-12 | 1.6e-15 | 176 | 2.23 | yes | yes | yes |
+| `qforplan` | 161 | 421 | feasible | 7456631461 | 7.4566315e+09 | 5.3e-09 | 1.3e-16 | 0.0e+00 | 4.1e-14 | 30 | 0.30 | yes | **no** | **no** |
+| `qgfrdxpn` | 616 | 1092 | feasible | 1.007905849e+11 | 1.0079059e+11 | 5.1e-08 | 3.1e-15 | 1.5e-23 | 7.6e-15 | 39 | 0.77 | yes | **no** | **no** |
+| `qgrow15` | 300 | 645 | optimal | -101693640.5 | -1.0169364e+08 | 4.6e-09 | 2.7e-16 | 2.2e-17 | 1.5e-16 | 28 | 1.35 | yes | yes | yes |
+| `qgrow22` | 440 | 946 | optimal | -149628953.5 | -1.4962895e+08 | 2.3e-08 | 3.1e-16 | 1.5e-17 | 6.0e-16 | 33 | 0.04 | yes | yes | yes |
 | `qgrow7` | 140 | 301 | optimal | -42798713.87 | -42798714 | 3.0e-09 | 2.6e-16 | 1.2e-16 | 1.7e-14 | 27 | 0.01 | yes | yes | yes |
 | `qisrael` | 174 | 142 | optimal | 25347837.79 | 25347838 | 8.3e-09 | 0.0e+00 | 1.6e-17 | 1.6e-14 | 29 | 0.01 | yes | yes | yes |
 | `qpcblend` | 74 | 83 | optimal | -0.007842542988 | -0.0078425409 | 2.1e-09 | 1.4e-17 | 0.0e+00 | 1.0e-10 | 16 | 0.00 | yes | yes | yes |
-| `qpcboei1` | 351 | 384 | optimal | 11503914.01 | 11503914 | 8.5e-10 | 1.3e-17 | 1.7e-19 | 1.6e-16 | 31 | 1.01 | yes | yes | yes |
-| `qpcboei2` | 166 | 143 | optimal | 8171962.244 | 8171962.3 | 6.8e-09 | 3.9e-16 | 8.0e-20 | 6.8e-16 | 33 | 0.06 | yes | yes | yes |
-| `qpcstair` | 356 | 467 | optimal | 6204387.476 | 6204387.5 | 3.9e-09 | 1.1e-16 | 3.7e-17 | 2.0e-13 | 25 | 0.05 | yes | yes | yes |
-| `qpilotno` | 975 | 2172 | iteration_limit | 4755887.979 | 4728586.9 | 5.8e-03 | 1.4e-06 | 4.3e-07 | 1.0e+00 | 210 | 2.89 | - | **no** | **no** |
+| `qpcboei1` | 351 | 384 | optimal | 11503914.01 | 11503914 | 8.5e-10 | 1.3e-17 | 1.7e-19 | 1.6e-16 | 31 | 0.60 | yes | yes | yes |
+| `qpcboei2` | 166 | 143 | optimal | 8171962.244 | 8171962.3 | 6.8e-09 | 3.9e-16 | 8.0e-20 | 6.8e-16 | 33 | 0.04 | yes | yes | yes |
+| `qpcstair` | 356 | 467 | optimal | 6204387.476 | 6204387.5 | 3.9e-09 | 1.1e-16 | 3.7e-17 | 2.0e-13 | 25 | 0.03 | yes | yes | yes |
+| `qpilotno` | 975 | 2172 | optimal | 4728586.899 | 4728586.9 | 2.1e-10 | 1.1e-15 | 1.8e-16 | 4.1e-12 | 248 | 0.26 | yes | yes | yes |
 | `qptest` | 2 | 2 | optimal | 4.371875 | 4.371875 | 3.1e-12 | 0.0e+00 | 0.0e+00 | 9.1e-12 | 8 | 0.00 | yes | yes | yes |
-| `qrecipe` | 91 | 180 | optimal | -266.6159999 | -266.616 | 2.5e-10 | 9.7e-16 | 1.9e-15 | 4.9e-10 | 18 | 0.01 | yes | yes | yes |
+| `qrecipe` | 91 | 180 | optimal | -266.6159999 | -266.616 | 2.5e-10 | 9.7e-16 | 1.9e-15 | 4.9e-10 | 18 | 0.00 | yes | yes | yes |
 | `qsc205` | 205 | 203 | optimal | -0.00581395345 | -0.0058139518 | 1.6e-09 | 1.4e-16 | 1.5e-15 | 4.0e-11 | 14 | 0.00 | yes | yes | yes |
-| `qscagr25` | 471 | 500 | optimal | 201737938.4 | 2.0173794e+08 | 8.1e-09 | 2.4e-16 | 3.2e-15 | 2.1e-15 | 20 | 0.01 | yes | yes | yes |
+| `qscagr25` | 471 | 500 | optimal | 201737938.4 | 2.0173794e+08 | 8.1e-09 | 2.4e-16 | 3.2e-15 | 2.1e-15 | 20 | 0.00 | yes | yes | yes |
 | `qscagr7` | 129 | 140 | optimal | 26865948.59 | 26865949 | 1.5e-08 | 2.0e-16 | 9.1e-16 | 1.6e-14 | 21 | 0.00 | yes | yes | yes |
-| `qscfxm1` | 330 | 457 | optimal | 16882691.64 | 16882692 | 2.1e-08 | 1.2e-17 | 1.5e-16 | 1.3e-14 | 29 | 0.04 | yes | yes | yes |
-| `qscfxm2` | 660 | 914 | optimal | 27776161.58 | 27776162 | 1.5e-08 | 2.8e-18 | 7.5e-17 | 1.6e-15 | 37 | 0.11 | yes | yes | yes |
-| `qscfxm3` | 990 | 1371 | optimal | 30816354.47 | 30816355 | 1.7e-08 | 7.3e-18 | 1.4e-17 | 3.6e-16 | 43 | 12.30 | yes | yes | yes |
+| `qscfxm1` | 330 | 457 | optimal | 16882691.64 | 16882692 | 2.1e-08 | 1.2e-17 | 1.5e-16 | 1.3e-14 | 29 | 0.03 | yes | yes | yes |
+| `qscfxm2` | 660 | 914 | optimal | 27776161.58 | 27776162 | 1.5e-08 | 2.8e-18 | 7.5e-17 | 1.6e-15 | 37 | 0.08 | yes | yes | yes |
+| `qscfxm3` | 990 | 1371 | optimal | 30816354.47 | 30816355 | 1.7e-08 | 7.3e-18 | 1.4e-17 | 3.6e-16 | 43 | 7.30 | yes | yes | yes |
 | `qscorpio` | 388 | 358 | optimal | 1880.509553 | 1880.5096 | 2.5e-08 | 1.4e-14 | 6.3e-17 | 6.8e-11 | 17 | 0.01 | yes | yes | yes |
-| `qscrs8` | 490 | 1169 | optimal | 904.5600139 | 904.56001 | 4.3e-09 | 6.7e-16 | 4.5e-16 | 1.2e-10 | 31 | 0.03 | yes | yes | yes |
+| `qscrs8` | 490 | 1169 | optimal | 904.5600139 | 904.56001 | 4.3e-09 | 6.7e-16 | 4.5e-16 | 1.2e-10 | 31 | 0.02 | yes | yes | yes |
 | `qscsd1` | 77 | 760 | optimal | 8.666666675 | 8.6666667 | 2.9e-09 | 2.8e-16 | 0.0e+00 | 1.1e-10 | 13 | 0.01 | yes | yes | yes |
-| `qscsd6` | 147 | 1350 | optimal | 50.80821391 | 50.808214 | 1.7e-09 | 8.7e-16 | 0.0e+00 | 3.5e-10 | 16 | 0.02 | yes | yes | yes |
-| `qscsd8` | 397 | 2750 | optimal | 940.7635742 | 940.76357 | 4.5e-09 | 5.6e-15 | 0.0e+00 | 6.2e-11 | 14 | 0.03 | yes | yes | yes |
+| `qscsd6` | 147 | 1350 | optimal | 50.80821391 | 50.808214 | 1.7e-09 | 8.7e-16 | 0.0e+00 | 3.5e-10 | 16 | 0.01 | yes | yes | yes |
+| `qscsd8` | 397 | 2750 | optimal | 940.7635742 | 940.76357 | 4.5e-09 | 5.6e-15 | 0.0e+00 | 6.2e-11 | 14 | 0.02 | yes | yes | yes |
 | `qsctap1` | 300 | 480 | optimal | 1415.861111 | 1415.8611 | 7.9e-09 | 4.7e-17 | 0.0e+00 | 1.3e-11 | 23 | 0.01 | yes | yes | yes |
-| `qsctap2` | 1090 | 1880 | optimal | 1735.026498 | 1735.0265 | 9.7e-10 | 1.3e-17 | 0.0e+00 | 6.0e-10 | 21 | 0.04 | yes | yes | yes |
-| `qsctap3` | 1480 | 2480 | optimal | 1438.754681 | 1438.7547 | 1.3e-08 | 8.9e-18 | 0.0e+00 | 5.4e-12 | 23 | 0.06 | yes | yes | yes |
-| `qseba` | 515 | 1028 | optimal | 81481800.36 | 81481801 | 7.9e-09 | 1.4e-16 | 2.9e-15 | 3.7e-16 | 39 | 2.26 | yes | yes | yes |
-| `qshare1b` | 117 | 225 | optimal | 720078.3182 | 720078.32 | 2.6e-09 | 2.0e-16 | 1.9e-16 | 6.1e-15 | 31 | 0.02 | yes | yes | yes |
+| `qsctap2` | 1090 | 1880 | optimal | 1735.026498 | 1735.0265 | 9.7e-10 | 1.3e-17 | 0.0e+00 | 6.0e-10 | 21 | 0.03 | yes | yes | yes |
+| `qsctap3` | 1480 | 2480 | optimal | 1438.754681 | 1438.7547 | 1.3e-08 | 8.9e-18 | 0.0e+00 | 5.4e-12 | 23 | 0.05 | yes | yes | yes |
+| `qseba` | 515 | 1028 | optimal | 81481800.36 | 81481801 | 7.9e-09 | 1.4e-16 | 2.9e-15 | 3.7e-16 | 39 | 1.35 | yes | yes | yes |
+| `qshare1b` | 117 | 225 | optimal | 720078.3182 | 720078.32 | 2.6e-09 | 2.0e-16 | 1.9e-16 | 6.1e-15 | 31 | 0.01 | yes | yes | yes |
 | `qshare2b` | 96 | 79 | optimal | 11703.69172 | 11703.692 | 2.4e-08 | 2.1e-15 | 3.7e-13 | 5.7e-12 | 19 | 0.00 | yes | yes | yes |
-| `qshell` | 536 | 1775 | feasible | 1.572636843e+12 | 1.5726368e+12 | 2.7e-08 | 4.1e-16 | 8.7e-17 | 4.7e-16 | 37 | 2.57 | yes | **no** | **no** |
+| `qshell` | 536 | 1775 | feasible | 1.572636843e+12 | 1.5726368e+12 | 2.7e-08 | 4.1e-16 | 8.7e-17 | 4.7e-16 | 37 | 1.54 | yes | **no** | **no** |
 | `qship04l` | 402 | 2118 | optimal | 2420015.534 | 2420015.5 | 1.4e-08 | 1.8e-14 | 2.4e-17 | 4.2e-14 | 18 | 0.02 | yes | yes | yes |
 | `qship04s` | 402 | 1458 | optimal | 2424993.673 | 2424993.7 | 1.1e-08 | 9.0e-14 | 1.0e-16 | 1.4e-11 | 17 | 0.01 | yes | yes | yes |
-| `qship08l` | 778 | 4283 | optimal | 2376040.617 | 2376040.6 | 7.0e-09 | 5.3e-15 | 1.2e-18 | 9.4e-15 | 23 | 0.68 | yes | yes | yes |
-| `qship08s` | 778 | 2387 | optimal | 2385728.851 | 2385728.9 | 2.0e-08 | 3.4e-16 | 4.7e-18 | 6.8e-15 | 22 | 0.17 | yes | yes | yes |
-| `qship12l` | 1151 | 5427 | optimal | 3018876.577 | 3018876.6 | 7.6e-09 | 8.0e-16 | 2.6e-18 | 1.5e-16 | 28 | 6.93 | yes | yes | yes |
-| `qship12s` | 1151 | 2763 | optimal | 3056962.249 | 3056962.3 | 1.7e-08 | 1.3e-16 | 1.2e-18 | 1.5e-16 | 28 | 1.08 | yes | yes | yes |
-| `qsierra` | 1227 | 2036 | optimal | 23750458.18 | 23750458 | 7.5e-09 | 2.1e-16 | 7.6e-20 | 7.3e-13 | 24 | 0.09 | yes | yes | yes |
-| `qstair` | 356 | 467 | optimal | 7985452.756 | 7985452.8 | 5.5e-09 | 6.9e-18 | 2.4e-16 | 1.0e-13 | 28 | 0.03 | yes | yes | yes |
-| `qstandat` | 359 | 1075 | optimal | 6411.83839 | 6411.8384 | 1.6e-09 | 5.6e-16 | 2.8e-16 | 1.1e-10 | 24 | 0.02 | yes | yes | yes |
+| `qship08l` | 778 | 4283 | optimal | 2376040.617 | 2376040.6 | 7.0e-09 | 5.3e-15 | 1.2e-18 | 9.4e-15 | 23 | 0.46 | yes | yes | yes |
+| `qship08s` | 778 | 2387 | optimal | 2385728.851 | 2385728.9 | 2.0e-08 | 3.4e-16 | 4.7e-18 | 6.8e-15 | 22 | 0.11 | yes | yes | yes |
+| `qship12l` | 1151 | 5427 | optimal | 3018876.577 | 3018876.6 | 7.6e-09 | 8.0e-16 | 2.6e-18 | 1.5e-16 | 28 | 4.24 | yes | yes | yes |
+| `qship12s` | 1151 | 2763 | optimal | 3056962.249 | 3056962.3 | 1.7e-08 | 1.3e-16 | 1.2e-18 | 1.5e-16 | 28 | 0.65 | yes | yes | yes |
+| `qsierra` | 1227 | 2036 | optimal | 23750458.18 | 23750458 | 7.5e-09 | 2.1e-16 | 7.6e-20 | 7.3e-13 | 24 | 0.06 | yes | yes | yes |
+| `qstair` | 356 | 467 | optimal | 7985452.756 | 7985452.8 | 5.5e-09 | 6.9e-18 | 2.4e-16 | 1.0e-13 | 28 | 0.02 | yes | yes | yes |
+| `qstandat` | 359 | 1075 | optimal | 6411.83839 | 6411.8384 | 1.6e-09 | 6.7e-16 | 2.8e-16 | 1.1e-10 | 24 | 0.01 | yes | yes | yes |
 | `s268` | 5 | 5 | optimal | 2.704291546e-08 | 5.7310705e-07 | 5.5e-07 | 0.0e+00 | 4.0e-16 | 5.8e-08 | 11 | 0.00 | yes | yes | **no** |
-| `stadat1` | 3999 | 2001 | iteration_limit | -28707058.45 | -28526864 | 6.3e-03 | 1.9e-04 | 5.7e-05 | 2.0e-04 | 1000000 | 50.58 | - | **no** | **no** |
-| `stadat2` | 3999 | 2001 | optimal | -32.62666486 | -32.626665 | 4.2e-09 | 0.0e+00 | 4.9e-14 | 3.9e-10 | 17 | 0.07 | yes | yes | yes |
-| `stadat3` | 7999 | 4001 | optimal | -35.77945295 | -35.779453 | 1.5e-09 | 0.0e+00 | 4.7e-14 | 1.8e-10 | 19 | 0.15 | yes | yes | yes |
-| `stcqp1` | 2052 | 4097 | optimal | 155143.5547 | 155143.56 | 3.4e-08 | 1.5e-16 | 0.0e+00 | 3.9e-14 | 10 | 0.06 | yes | yes | yes |
-| `stcqp2` | 2052 | 4097 | optimal | 22327.31327 | 22327.313 | 1.2e-08 | 0.0e+00 | 0.0e+00 | 6.8e-13 | 10 | 0.22 | yes | yes | yes |
+| `stadat1` | 3999 | 2001 | optimal | -28526864.04 | -28526864 | 1.6e-09 | 1.7e-13 | 2.4e-14 | 1.2e-13 | 244 | 19.03 | yes | yes | yes |
+| `stadat2` | 3999 | 2001 | optimal | -32.62666486 | -32.626665 | 4.2e-09 | 0.0e+00 | 4.9e-14 | 3.9e-10 | 17 | 0.05 | yes | yes | yes |
+| `stadat3` | 7999 | 4001 | optimal | -35.77945295 | -35.779453 | 1.5e-09 | 0.0e+00 | 4.7e-14 | 1.8e-10 | 19 | 0.10 | yes | yes | yes |
+| `stcqp1` | 2052 | 4097 | optimal | 155143.5547 | 155143.56 | 3.4e-08 | 1.5e-16 | 0.0e+00 | 3.9e-14 | 10 | 0.04 | yes | yes | yes |
+| `stcqp2` | 2052 | 4097 | optimal | 22327.31327 | 22327.313 | 1.2e-08 | 0.0e+00 | 0.0e+00 | 6.8e-13 | 10 | 0.15 | yes | yes | yes |
 | `tame` | 1 | 2 | optimal | 0 | 0 | 0.0e+00 | 3.1e-12 | 0.0e+00 | 1.6e-10 | 5 | 0.00 | yes | yes | yes |
-| `ubh1` | 12000 | 18009 | optimal | 1.116000816 | 1.1160008 | 1.4e-08 | 1.9e-16 | 2.1e-16 | 3.9e-10 | 11 | 0.44 | yes | yes | yes |
+| `ubh1` | 12000 | 18009 | optimal | 1.116000816 | 1.1160008 | 1.4e-08 | 1.9e-16 | 2.1e-16 | 3.9e-10 | 11 | 0.28 | yes | yes | yes |
 | `values` | 1 | 202 | model_error | 0 | -1.3966211 | 1.0e+00 | - | - | - | 0 | 0.00 | - | **no** | **no** |
-| `yao` | 2000 | 2002 | optimal | 197.704256 | 197.70426 | 2.0e-08 | 5.6e-17 | 1.1e-13 | 9.0e-11 | 68 | 0.38 | yes | yes | yes |
+| `yao` | 2000 | 2002 | optimal | 197.704256 | 197.70426 | 2.0e-08 | 5.6e-17 | 1.1e-13 | 9.0e-11 | 68 | 0.24 | yes | yes | yes |
 | `zecevic2` | 2 | 2 | optimal | -4.125 | -4.125 | 1.1e-11 | 8.0e-12 | 0.0e+00 | 8.4e-10 | 6 | 0.00 | yes | yes | yes |
 
 Every failure, named:
 
-- **Did not reach `optimal`** (7): `huestis`, `qforplan`, `qgfrdxpn`, `qpilotno`, `qshell`, `stadat1`, `values`.
+- **Did not reach `optimal`** (5): `huestis`, `qforplan`, `qgfrdxpn`, `qshell`, `values`.
 - **`optimal` but more than 1e-6 relative from the reference objective** (2): `hues-mod`, `liswet8`.
 - **`optimal` but not successful at 1e-9 relative** (14): `gouldqp3`, `hs268`, `hs35mod`, `liswet1`, `liswet10`, `liswet11`, `liswet2`, `liswet3`, `liswet4`, `liswet5`, `liswet6`, `liswet7`, `liswet8`, `s268`.
 
@@ -2643,8 +2638,8 @@ Every failure, named:
 
 | instance | published | optimum | relative difference | ours (this run) | how |
 |---|---:|---:|---:|---:|---|
-| `hues-mod` | 3.4824690e+07 | 34824463.87334522571976875 | 6.4933e-06 | 34824463.873345532 | `bench/runners/exact_diagonal_qp.py data/maros-meszaros/hues-mod.qps` |
-| `huestis` | 3.4824690e+11 | 348244638733.4522571976875 | 6.4933e-06 | 348244638733.45282 | `bench/runners/exact_diagonal_qp.py data/maros-meszaros/huestis.qps` |
+| `hues-mod` | 3.4824690e+07 | 34824463.87334522571976875 | 6.4933e-06 | 34824463.87334545 | `bench/runners/exact_diagonal_qp.py data/maros-meszaros/hues-mod.qps` |
+| `huestis` | 3.4824690e+11 | 348244638733.4522571976875 | 6.4933e-06 | 348244638733.453 | `bench/runners/exact_diagonal_qp.py data/maros-meszaros/huestis.qps` |
 | `liswet8` | 7.1447006e+03 | 714.47006 | 9.0000e-01 | 714.4700597551564 | HiGHS 714.4700590543218, Clp 714.4700590347206 and PIQP 714.4700559636733, each optimal and the latter two accepted by tools/verify_solution.py, in bench/results/head-to-head-maros-meszaros-d0eb672.csv (#1084); SANKHYA 714.470059768, optimal and verified, with qp_ipm_adaptive_dual_drop (#1178) |
 
 ---
@@ -2658,43 +2653,43 @@ Bilinear quality terms make every one a non-convex QCQP. A run passes only on `o
 the published optimum with a solution the independent verifier accepts; a model the solver
 refuses is listed as refused, not dropped (`bench/runners/pooling.py`).
 
-Source CSV: `bench/results/pooling-1659c8b.csv`  
-Commit `1659c8b` · machine `Linux-x86_64` · time limit 60 s per run · `nonconvex=global` (set by the runner, #516), otherwise solver defaults
+Source CSV: `bench/results/pooling-d412fae9.csv`  
+Commit `d412fae9` · machine `Linux-x86_64` · time limit 60 s per run · `nonconvex=global` (set by the runner, #516), otherwise solver defaults
 
-**38 of 39 runs** (13 instances) reached the published global optimum within 1e-4 relative, claimed `optimal`, and were accepted by `tools/verify_solution.py` against the original non-convex model.
+**39 of 39 runs** (13 instances) reached the published global optimum within 1e-4 relative, claimed `optimal`, and were accepted by `tools/verify_solution.py` against the original non-convex model.
 
 | instance | form | status | our objective | global optimum | proven bound | root bound | nodes | time (s) | verified |
 |---|---|---|---:|---:|---:|---:|---:|---:|:--:|
-| `adhya1` | P | optimal | -549.7948331 | -549.8030502 | -549.8487943 | -989.18928 | 3601 | 2.07 | yes |
+| `adhya1` | P | optimal | -549.7810283 | -549.8030502 | -549.8117994 | -840.27056 | 590 | 0.61 | yes |
 | `adhya1` | PQ | optimal | -549.7863779 | -549.8030502 | -549.8400811 | -840.27056 | 159 | 0.08 | yes |
 | `adhya1` | Q | optimal | -549.7865523 | -549.8030502 | -549.8400811 | -840.27056 | 163 | 0.07 | yes |
-| `adhya2` | P | optimal | -549.7707537 | -549.8030502 | -549.8256722 | -847.00386 | 13359 | 13.16 | yes |
-| `adhya2` | PQ | optimal | -549.7790974 | -549.8030502 | -549.8292582 | -574.78261 | 157 | 0.09 | yes |
+| `adhya2` | P | optimal | -549.7550707 | -549.8030502 | -549.8093078 | -574.78261 | 509 | 0.71 | yes |
+| `adhya2` | PQ | optimal | -549.7790974 | -549.8030502 | -549.8292582 | -574.78261 | 157 | 0.08 | yes |
 | `adhya2` | Q | optimal | -549.8029624 | -549.8030502 | -549.8031413 | -574.78261 | 270 | 0.12 | yes |
-| `adhya3` | P | feasible | -560.7955363 | -561.0446875 | -574.2235064 | -876.20685 | 32224 | 60.01 | yes |
-| `adhya3` | PQ | optimal | -561.0008763 | -561.0446875 | -561.0492389 | -574.78261 | 80 | 0.10 | yes |
-| `adhya3` | Q | optimal | -561.0446701 | -561.0446875 | -561.0447103 | -574.78261 | 130 | 0.14 | yes |
-| `adhya4` | P | optimal | -877.6417921 | -877.6457399 | -877.6767281 | -992.66728 | 890 | 0.82 | yes |
+| `adhya3` | P | optimal | -561.0038952 | -561.0446875 | -561.0589476 | -574.78261 | 270 | 0.69 | yes |
+| `adhya3` | PQ | optimal | -561.0008763 | -561.0446875 | -561.0492389 | -574.78261 | 80 | 0.09 | yes |
+| `adhya3` | Q | optimal | -561.0446701 | -561.0446875 | -561.0447103 | -574.78261 | 130 | 0.11 | yes |
+| `adhya4` | P | optimal | -877.6034145 | -877.6457399 | -877.6896771 | -961.93218 | 51 | 0.10 | yes |
 | `adhya4` | PQ | optimal | -877.6457443 | -877.6457399 | -877.6462669 | -961.93218 | 40 | 0.04 | yes |
 | `adhya4` | Q | optimal | -877.6457443 | -877.6457399 | -877.6462669 | -961.93218 | 40 | 0.04 | yes |
 | `bental4` | P | optimal | -450 | -450 | -450 | -550 | 3 | 0.00 | yes |
 | `bental4` | PQ | optimal | -450 | -450 | -450 | -550 | 3 | 0.00 | yes |
 | `bental4` | Q | optimal | -450 | -450 | -450 | -550 | 3 | 0.00 | yes |
-| `bental5` | P | optimal | -3500 | -3500 | -3500 | -3500 | 1 | 0.00 | yes |
+| `bental5` | P | optimal | -3500 | -3500 | -3500 | -3500 | 2 | 0.01 | yes |
 | `bental5` | PQ | optimal | -3500 | -3500 | -3500 | -3500 | 1 | 0.00 | yes |
 | `bental5` | Q | optimal | -3500 | -3500 | -3500 | -3500 | 1 | 0.01 | yes |
 | `foulds2` | P | optimal | -1100 | -1100 | -1100 | -1100 | 1 | 0.00 | yes |
 | `foulds2` | PQ | optimal | -1100 | -1100 | -1100 | -1100 | 1 | 0.00 | yes |
 | `foulds2` | Q | optimal | -1100 | -1100 | -1100 | -1100 | 2 | 0.00 | yes |
-| `foulds3` | P | optimal | -8 | -8 | -8 | -8 | 1 | 0.02 | yes |
+| `foulds3` | P | optimal | -8 | -8 | -8 | -8 | 2 | 0.08 | yes |
 | `foulds3` | PQ | optimal | -8 | -8 | -8 | -8 | 1 | 0.03 | yes |
 | `foulds3` | Q | optimal | -8 | -8 | -8 | -8 | 1 | 0.07 | yes |
-| `foulds4` | P | optimal | -8 | -8 | -8 | -8 | 2 | 0.02 | yes |
-| `foulds4` | PQ | optimal | -8 | -8 | -8 | -8 | 1 | 0.04 | yes |
+| `foulds4` | P | optimal | -8 | -8 | -8 | -8 | 1 | 0.06 | yes |
+| `foulds4` | PQ | optimal | -8 | -8 | -8 | -8 | 1 | 0.03 | yes |
 | `foulds4` | Q | optimal | -8 | -8 | -8 | -8 | 2 | 0.08 | yes |
-| `foulds5` | P | optimal | -8 | -8 | -8 | -8 | 1 | 0.01 | yes |
-| `foulds5` | PQ | optimal | -8 | -8 | -8 | -8 | 5 | 0.15 | yes |
-| `foulds5` | Q | optimal | -8 | -8 | -8 | -8 | 3 | 0.14 | yes |
+| `foulds5` | P | optimal | -8 | -8 | -8 | -8 | 9 | 0.09 | yes |
+| `foulds5` | PQ | optimal | -8 | -8 | -8 | -8 | 5 | 0.14 | yes |
+| `foulds5` | Q | optimal | -8 | -8 | -8 | -8 | 3 | 0.12 | yes |
 | `haverly1` | P | optimal | -400 | -400 | -400 | -500 | 3 | 0.00 | yes |
 | `haverly1` | PQ | optimal | -400 | -400 | -400 | -500 | 3 | 0.00 | yes |
 | `haverly1` | Q | optimal | -400 | -400 | -400 | -500 | 3 | 0.00 | yes |
@@ -2703,16 +2698,16 @@ Commit `1659c8b` · machine `Linux-x86_64` · time limit 60 s per run · `noncon
 | `haverly2` | Q | optimal | -600 | -600 | -600 | -1000 | 3 | 0.00 | yes |
 | `haverly3` | P | optimal | -750 | -750 | -750 | -800 | 7 | 0.00 | yes |
 | `haverly3` | PQ | optimal | -750 | -750 | -750 | -800 | 3 | 0.00 | yes |
-| `haverly3` | Q | optimal | -750 | -750 | -750 | -800 | 3 | 0.01 | yes |
+| `haverly3` | Q | optimal | -750 | -750 | -750 | -800 | 3 | 0.00 | yes |
 
 #### Root relaxation: PQ against P
 
 | instance | P root bound | Q root bound | PQ root bound | global optimum | P root gap closed by PQ |
 |---|---:|---:|---:|---:|---:|
-| `adhya1` | -989.18928 | -840.27056 | -840.27056 | -549.8030502 | 33.9 % |
-| `adhya2` | -847.00386 | -574.78261 | -574.78261 | -549.8030502 | 91.6 % |
-| `adhya3` | -876.20685 | -574.78261 | -574.78261 | -561.0446875 | 95.6 % |
-| `adhya4` | -992.66728 | -961.93218 | -961.93218 | -877.6457399 | 26.7 % |
+| `adhya1` | -840.27056 | -840.27056 | -840.27056 | -549.8030502 | 0.0 % |
+| `adhya2` | -574.78261 | -574.78261 | -574.78261 | -549.8030502 | 0.0 % |
+| `adhya3` | -574.78261 | -574.78261 | -574.78261 | -561.0446875 | 0.0 % |
+| `adhya4` | -961.93218 | -961.93218 | -961.93218 | -877.6457399 | -0.0 % |
 | `bental4` | -550 | -550 | -550 | -450 | 0.0 % |
 | `bental5` | -3500 | -3500 | -3500 | -3500 | - |
 | `foulds2` | -1100 | -1100 | -1100 | -1100 | - |
@@ -2721,11 +2716,9 @@ Commit `1659c8b` · machine `Linux-x86_64` · time limit 60 s per run · `noncon
 | `foulds5` | -8 | -8 | -8 | -8 | - |
 | `haverly1` | -500 | -500 | -500 | -400 | 0.0 % |
 | `haverly2` | -1000 | -1000 | -1000 | -600 | 0.0 % |
-| `haverly3` | -800 | -800 | -800 | -750 | -0.0 % |
+| `haverly3` | -800 | -800 | -800 | -750 | 0.0 % |
 
-Every run that did not pass, named:
-
-- **gap not closed, incumbent worse than the optimum** (1): `adhya3_p`.
+Every run passed.
 
 #### The global bound certificate, checked (#514)
 
@@ -2735,43 +2728,43 @@ rebuilds every relaxation from the original model in exact arithmetic and accept
 only when the bound it proves closes the gap. A certified search uses no bound tightening, so
 it is a different search from the run above.
 
-Source CSV: `bench/results/pooling-certificate-1659c8b.csv`  
-Commit `1659c8b` · machine `Linux-x86_64` · time limit 60 s per run · `nonconvex=global` and `write_certificate` (set by the runner)
+Source CSV: `bench/results/pooling-certificate-d412fae9.csv`  
+Commit `d412fae9` · machine `Linux-x86_64` · time limit 60 s per run · `nonconvex=global` and `write_certificate` (set by the runner)
 
-**38 of 39 runs certified**: `optimal` at the published global optimum, accepted by `tools/verify_solution.py`, and the certificate accepted by `tools/verify_global_certificate.py` in exact arithmetic. Status: feasible 1, optimal 38. Checker verdict: verified 39.
+**39 of 39 runs certified**: `optimal` at the published global optimum, accepted by `tools/verify_solution.py`, and the certificate accepted by `tools/verify_global_certificate.py` in exact arithmetic. Status: optimal 39. Checker verdict: verified 39.
 
 | instance | form | status | our objective | proven bound | nodes | time (s) | certificate |
 |---|---|---|---:|---:|---:|---:|---|
-| `adhya1` | P | optimal | -549.7685155 | -549.8233376 | 5037 | 2.70 | verified |
-| `adhya1` | PQ | optimal | -549.7998144 | -549.8054088 | 350 | 0.16 | verified |
-| `adhya1` | Q | optimal | -549.7526842 | -549.8073823 | 323 | 0.13 | verified |
-| `adhya2` | P | optimal | -549.7983014 | -549.8531637 | 16063 | 14.86 | verified |
-| `adhya2` | PQ | optimal | -549.8030215 | -549.8032364 | 500 | 0.23 | verified |
-| `adhya2` | Q | optimal | -549.8026782 | -549.8030708 | 530 | 0.24 | verified |
-| `adhya3` | P | feasible | -560.6142829 | -574.4335109 | 32412 | 60.50 | verified |
-| `adhya3` | PQ | optimal | -561.0442048 | -561.0451696 | 140 | 0.13 | verified |
-| `adhya3` | Q | optimal | -561.0187163 | -561.0457062 | 140 | 0.13 | verified |
-| `adhya4` | P | optimal | -877.6442226 | -877.6857026 | 1310 | 1.11 | verified |
-| `adhya4` | PQ | optimal | -877.6429502 | -877.65716 | 30 | 0.05 | verified |
-| `adhya4` | Q | optimal | -877.6429502 | -877.65716 | 30 | 0.04 | verified |
+| `adhya1` | P | optimal | -549.7576022 | -549.8114853 | 893 | 0.83 | verified |
+| `adhya1` | PQ | optimal | -549.7998144 | -549.8054088 | 350 | 0.15 | verified |
+| `adhya1` | Q | optimal | -549.7526842 | -549.8073823 | 323 | 0.12 | verified |
+| `adhya2` | P | optimal | -549.760274 | -549.8147615 | 655 | 0.87 | verified |
+| `adhya2` | PQ | optimal | -549.8030215 | -549.8032364 | 500 | 0.22 | verified |
+| `adhya2` | Q | optimal | -549.8026782 | -549.8030708 | 530 | 0.22 | verified |
+| `adhya3` | P | optimal | -561.0336733 | -561.0547415 | 440 | 1.11 | verified |
+| `adhya3` | PQ | optimal | -561.0442048 | -561.0451696 | 140 | 0.12 | verified |
+| `adhya3` | Q | optimal | -561.0187163 | -561.0457062 | 140 | 0.12 | verified |
+| `adhya4` | P | optimal | -877.6383914 | -877.7192382 | 61 | 0.11 | verified |
+| `adhya4` | PQ | optimal | -877.6429502 | -877.65716 | 30 | 0.04 | verified |
+| `adhya4` | Q | optimal | -877.6429502 | -877.65716 | 30 | 0.03 | verified |
 | `bental4` | P | optimal | -450 | -450 | 3 | 0.00 | verified |
 | `bental4` | PQ | optimal | -450 | -450 | 3 | 0.00 | verified |
 | `bental4` | Q | optimal | -450 | -450 | 3 | 0.00 | verified |
-| `bental5` | P | optimal | -3500 | -3500 | 1 | 0.00 | verified |
+| `bental5` | P | optimal | -3500 | -3500 | 2 | 0.01 | verified |
 | `bental5` | PQ | optimal | -3500 | -3500 | 1 | 0.00 | verified |
-| `bental5` | Q | optimal | -3500 | -3500 | 1 | 0.01 | verified |
+| `bental5` | Q | optimal | -3500 | -3500 | 1 | 0.00 | verified |
 | `foulds2` | P | optimal | -1100 | -1100 | 1 | 0.00 | verified |
 | `foulds2` | PQ | optimal | -1100 | -1100 | 1 | 0.00 | verified |
 | `foulds2` | Q | optimal | -1100 | -1100 | 1 | 0.00 | verified |
-| `foulds3` | P | optimal | -8 | -8 | 1 | 0.02 | verified |
+| `foulds3` | P | optimal | -8 | -8 | 2 | 0.08 | verified |
 | `foulds3` | PQ | optimal | -8 | -8 | 1 | 0.03 | verified |
-| `foulds3` | Q | optimal | -8 | -8 | 1 | 0.07 | verified |
-| `foulds4` | P | optimal | -8 | -8 | 2 | 0.02 | verified |
-| `foulds4` | PQ | optimal | -8 | -8 | 1 | 0.04 | verified |
+| `foulds3` | Q | optimal | -8 | -8 | 1 | 0.06 | verified |
+| `foulds4` | P | optimal | -8 | -8 | 1 | 0.06 | verified |
+| `foulds4` | PQ | optimal | -8 | -8 | 1 | 0.03 | verified |
 | `foulds4` | Q | optimal | -8 | -8 | 2 | 0.08 | verified |
-| `foulds5` | P | optimal | -8 | -8 | 1 | 0.01 | verified |
-| `foulds5` | PQ | optimal | -8 | -8 | 5 | 0.15 | verified |
-| `foulds5` | Q | optimal | -8 | -8 | 5 | 0.19 | verified |
+| `foulds5` | P | optimal | -8 | -8 | 8 | 0.08 | verified |
+| `foulds5` | PQ | optimal | -8 | -8 | 5 | 0.14 | verified |
+| `foulds5` | Q | optimal | -8 | -8 | 5 | 0.17 | verified |
 | `haverly1` | P | optimal | -400 | -400 | 3 | 0.00 | verified |
 | `haverly1` | PQ | optimal | -400 | -400 | 3 | 0.00 | verified |
 | `haverly1` | Q | optimal | -400 | -400 | 3 | 0.00 | verified |
@@ -3403,8 +3396,8 @@ default path, which classifies every quadratic row convex by the LDL^T test and 
 model as a second-order cone program (`src/conic`), and by `nonconvex=global`, the spatial
 branch and bound of #514.
 
-Source CSV: `bench/results/qplib-qcqp-fc7e7b4.csv`  
-Commit `fc7e7b4` · machine `github-actions ubuntu-24.04 4 vCPU AMD EPYC 7763 64-Core Processor 15 GiB RAM` · time limit 300 s per instance
+Source CSV: `bench/results/qplib-qcqp-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM` · time limit 300 s per instance
 
 - `conic`: **passed 13 of 13**; `optimal` on 13 of 13, verified on 13.
 - `global`: **passed 0 of 13**; `optimal` on 0 of 13, verified on 0; not passed: `QPLIB_2456`, `QPLIB_2468`, `QPLIB_2482`, `QPLIB_2519`, `QPLIB_2626`, `QPLIB_2676`, `QPLIB_2784`, `QPLIB_2862`, `QPLIB_3029`, `QPLIB_3088`, `QPLIB_3105`, `QPLIB_3185`, `QPLIB_3312`.
@@ -3415,48 +3408,48 @@ A pass is `optimal`, within 1e-6 relative of QPLIB's value (qplib.solu, a best k
 
 | instance | engine | status | our objective | QPLIB value | rel. gap | iters | solver time (s) | verified | passed |
 |---|---|---|---:|---:|---:|---:|---:|:--:|:--:|
-| `QPLIB_2456` | conic | optimal | -0.9449664155 | -0.9449662766 | 1.4e-07 | 26 | 1.45 | yes | yes |
-| `QPLIB_2456` | global | time_limit | - | -0.9449662766 | - | 39428 | 300.01 | - | **no** |
-| `QPLIB_2468` | conic | optimal | -0.9364047461 | -0.9364048895 | 1.4e-07 | 27 | 7.42 | yes | yes |
-| `QPLIB_2468` | global | time_limit | - | -0.9364048895 | - | 27635 | 300.96 | - | **no** |
-| `QPLIB_2482` | conic | optimal | -0.968198961 | -0.9681989608 | 2.5e-10 | 17 | 0.22 | yes | yes |
-| `QPLIB_2482` | global | time_limit | - | -0.9681989608 | - | 296488 | 300.00 | - | **no** |
-| `QPLIB_2519` | conic | optimal | -0.9511095142 | -0.9511095024 | 1.2e-08 | 26 | 1.58 | yes | yes |
-| `QPLIB_2519` | global | time_limit | - | -0.9511095024 | - | 112933 | 302.45 | - | **no** |
-| `QPLIB_2626` | conic | optimal | -6.382103498 | -6.382103498 | 2.5e-12 | 26 | 6.83 | yes | yes |
-| `QPLIB_2626` | global | time_limit | - | -6.382103498 | - | 45412 | 300.03 | - | **no** |
-| `QPLIB_2676` | conic | optimal | -0.9670769898 | -0.9670769923 | 2.5e-09 | 23 | 0.16 | yes | yes |
-| `QPLIB_2676` | global | time_limit | - | -0.9670769923 | - | 440572 | 300.00 | - | **no** |
-| `QPLIB_2784` | conic | optimal | -0.9460285013 | -0.9460284722 | 2.9e-08 | 23 | 0.71 | yes | yes |
-| `QPLIB_2784` | global | time_limit | - | -0.9460284722 | - | 560458 | 300.01 | - | **no** |
-| `QPLIB_2862` | conic | optimal | -0.9313831574 | -0.931383145 | 1.2e-08 | 25 | 33.82 | yes | yes |
-| `QPLIB_2862` | global | time_limit | - | -0.931383145 | - | 21441 | 300.04 | - | **no** |
-| `QPLIB_3029` | conic | optimal | -6.295315542 | -6.295315542 | 1.6e-11 | 20 | 0.59 | yes | yes |
-| `QPLIB_3029` | global | time_limit | - | -6.295315542 | - | 80513 | 300.01 | - | **no** |
-| `QPLIB_3088` | conic | optimal | -0.9460285013 | -0.9460285027 | 1.4e-09 | 25 | 0.68 | yes | yes |
-| `QPLIB_3088` | global | time_limit | - | -0.9460285027 | - | 787717 | 300.01 | - | **no** |
-| `QPLIB_3105` | conic | optimal | -0.9378035044 | -0.9378032911 | 2.1e-07 | 29 | 18.10 | yes | yes |
-| `QPLIB_3105` | global | time_limit | - | -0.9378032911 | - | 17009 | 300.02 | - | **no** |
-| `QPLIB_3185` | conic | optimal | -0.9350529465 | -0.9350528778 | 6.9e-08 | 23 | 6.93 | yes | yes |
-| `QPLIB_3185` | global | time_limit | - | -0.9350528778 | - | 78866 | 300.03 | - | **no** |
-| `QPLIB_3312` | conic | optimal | -0.9332595709 | -0.9332596231 | 5.2e-08 | 33 | 83.17 | yes | yes |
-| `QPLIB_3312` | global | time_limit | - | -0.9332596231 | - | 17528 | 300.06 | - | **no** |
+| `QPLIB_2456` | conic | optimal | -0.9449664155 | -0.9449662766 | 1.4e-07 | 26 | 0.90 | yes | yes |
+| `QPLIB_2456` | global | time_limit | - | -0.9449662766 | - | 57707 | 300.01 | - | **no** |
+| `QPLIB_2468` | conic | optimal | -0.9364047461 | -0.9364048895 | 1.4e-07 | 27 | 4.98 | yes | yes |
+| `QPLIB_2468` | global | time_limit | - | -0.9364048895 | - | 30373 | 308.26 | - | **no** |
+| `QPLIB_2482` | conic | optimal | -0.968198961 | -0.9681989608 | 2.5e-10 | 17 | 0.15 | yes | yes |
+| `QPLIB_2482` | global | time_limit | - | -0.9681989608 | - | 709007 | 300.08 | - | **no** |
+| `QPLIB_2519` | conic | optimal | -0.9511095142 | -0.9511095024 | 1.2e-08 | 26 | 1.09 | yes | yes |
+| `QPLIB_2519` | global | time_limit | - | -0.9511095024 | - | 125408 | 300.01 | - | **no** |
+| `QPLIB_2626` | conic | optimal | -6.382103498 | -6.382103498 | 2.5e-12 | 26 | 4.35 | yes | yes |
+| `QPLIB_2626` | global | time_limit | - | -6.382103498 | - | 49980 | 300.67 | - | **no** |
+| `QPLIB_2676` | conic | optimal | -0.9670769898 | -0.9670769923 | 2.5e-09 | 23 | 0.11 | yes | yes |
+| `QPLIB_2676` | global | time_limit | - | -0.9670769923 | - | 283290 | 300.00 | - | **no** |
+| `QPLIB_2784` | conic | optimal | -0.9460285013 | -0.9460284722 | 2.9e-08 | 23 | 0.48 | yes | yes |
+| `QPLIB_2784` | global | time_limit | - | -0.9460284722 | - | 761721 | 300.00 | - | **no** |
+| `QPLIB_2862` | conic | optimal | -0.9313831574 | -0.931383145 | 1.2e-08 | 25 | 23.04 | yes | yes |
+| `QPLIB_2862` | global | time_limit | - | -0.931383145 | - | 47472 | 300.05 | - | **no** |
+| `QPLIB_3029` | conic | optimal | -6.295315542 | -6.295315542 | 1.6e-11 | 20 | 0.36 | yes | yes |
+| `QPLIB_3029` | global | time_limit | - | -6.295315542 | - | 215556 | 300.00 | - | **no** |
+| `QPLIB_3088` | conic | optimal | -0.9460285013 | -0.9460285027 | 1.4e-09 | 25 | 0.47 | yes | yes |
+| `QPLIB_3088` | global | time_limit | - | -0.9460285027 | - | 1043877 | 300.12 | - | **no** |
+| `QPLIB_3105` | conic | optimal | -0.9378035044 | -0.9378032911 | 2.1e-07 | 29 | 13.30 | yes | yes |
+| `QPLIB_3105` | global | time_limit | - | -0.9378032911 | - | 20048 | 300.02 | - | **no** |
+| `QPLIB_3185` | conic | optimal | -0.9350529465 | -0.9350528778 | 6.9e-08 | 23 | 4.49 | yes | yes |
+| `QPLIB_3185` | global | time_limit | - | -0.9350528778 | - | 98317 | 300.02 | - | **no** |
+| `QPLIB_3312` | conic | optimal | -0.9332595709 | -0.9332596231 | 5.2e-08 | 33 | 67.85 | yes | yes |
+| `QPLIB_3312` | global | time_limit | - | -0.9332596231 | - | 15079 | 300.02 | - | **no** |
 
 Why the rows that did not pass stopped where they did:
 
 - `QPLIB_2456` (global): no feasible point found before the time_limit; 1 nodes, 10954 FBBT tightenings, 0 alternating-LP calls
 - `QPLIB_2468` (global): no feasible point found before the time_limit; 1 nodes, 29770 FBBT tightenings, 0 alternating-LP calls
-- `QPLIB_2482` (global): no feasible point found before the time_limit; 250 nodes, 2638 FBBT tightenings, 32 alternating-LP calls, 6 node LPs failed (parent bound kept), 243 node LPs whose multipliers proved no bound (parent 
-- `QPLIB_2519` (global): no feasible point found before the time_limit; 6 nodes, 5775 FBBT tightenings, 6 alternating-LP calls, 6 node LPs whose multipliers proved no bound (parent bound kept)
+- `QPLIB_2482` (global): no feasible point found before the time_limit; 1660 nodes, 5379 FBBT tightenings, 174 alternating-LP calls, 10 node LPs failed (parent bound kept), 1650 node LPs whose multipliers proved no bound (par
+- `QPLIB_2519` (global): no feasible point found before the time_limit; 1 nodes, 5766 FBBT tightenings, 0 alternating-LP calls
 - `QPLIB_2626` (global): no feasible point found before the time_limit; 1 nodes, 44654 FBBT tightenings, 0 alternating-LP calls
-- `QPLIB_2676` (global): no feasible point found before the time_limit; 1509 nodes, 7250 FBBT tightenings, 159 alternating-LP calls
-- `QPLIB_2784` (global): no feasible point found before the time_limit; 565 nodes, 105218 FBBT tightenings, 65 alternating-LP calls, 2 node LPs whose multipliers proved no bound (parent bound kept)
+- `QPLIB_2676` (global): no feasible point found before the time_limit; 717 nodes, 4957 FBBT tightenings, 80 alternating-LP calls
+- `QPLIB_2784` (global): no feasible point found before the time_limit; 911 nodes, 230479 FBBT tightenings, 100 alternating-LP calls, 1 node LPs whose multipliers proved no bound (parent bound kept)
 - `QPLIB_2862` (global): no feasible point found before the time_limit; 1 nodes, 80678 FBBT tightenings, 0 alternating-LP calls
-- `QPLIB_3029` (global): no feasible point found before the time_limit; 1 nodes, 11534 FBBT tightenings, 0 alternating-LP calls
-- `QPLIB_3088` (global): no feasible point found before the time_limit; 1306 nodes, 203559 FBBT tightenings, 139 alternating-LP calls, 3 node LPs whose multipliers proved no bound (parent bound kept)
+- `QPLIB_3029` (global): no feasible point found before the time_limit; 3 nodes, 11544 FBBT tightenings, 2 alternating-LP calls
+- `QPLIB_3088` (global): no feasible point found before the time_limit; 1780 nodes, 202527 FBBT tightenings, 187 alternating-LP calls, 3 node LPs whose multipliers proved no bound (parent bound kept)
 - `QPLIB_3105` (global): no feasible point found before the time_limit; 1 nodes, 22326 FBBT tightenings, 0 alternating-LP calls
 - `QPLIB_3185` (global): no feasible point found before the time_limit; 1 nodes, 43508 FBBT tightenings, 0 alternating-LP calls
-- `QPLIB_3312` (global): no feasible point found before the time_limit; 1 nodes, 49686 FBBT tightenings, 0 alternating-LP calls
+- `QPLIB_3312` (global): no feasible point found before the time_limit; 2 nodes, 49686 FBBT tightenings, 0 alternating-LP calls, 1 node LPs failed (parent bound kept)
 
 ---
 
@@ -3623,8 +3616,8 @@ Chinneck's collection of infeasible LPs (`netlib.org/lp/infeas`, fetched and has
 alone proves nothing; a pass needs the Farkas certificate the solver wrote to survive
 `tools/verify_solution.py` (`bench/runners/netlib_infeasible.py`).
 
-Source CSV: `bench/results/netlib-infeasible-1659c8b.csv`  
-Commit `1659c8b` · machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM` · time limit 60 s per instance
+Source CSV: `bench/results/netlib-infeasible-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04 4 vCPU INTEL(R) XEON(R) PLATINUM 8573C 15 GiB RAM` · time limit 60 s per instance
 
 **29 of 29** reported `infeasible` **and** wrote a Farkas certificate that `tools/verify_solution.py` accepted. A status of `infeasible` without a certificate is not counted: the verifier has nothing to check, so the verdict is unproven.
 
@@ -3635,34 +3628,34 @@ Every instance in the collection passed.
 | instance | rows | cols | status | engine | certificate | multipliers | time (s) | verified | IIS | the solver's message |
 |---|---:|---:|---|---|---|---:|---:|:--:|---|---|
 | `bgdbg1` | 348 | 407 | infeasible | presolve | farkas | 2 | 0.004 | yes | 3 proved | row 163 allows activity of at most 24 but the column bounds force at least 54; proved by presolve; proof: the rows aggre |
-| `bgetam` | 400 | 688 | infeasible | simplex-dual | farkas | 39 | 0.051 | yes | 78 proved | dual simplex: basic variable 635 is outside its bounds by 4.647e+03, far above the 1.0e-07 feasibility tolerance, and no |
-| `bgindy` | 2671 | 10116 | infeasible | simplex-dual | farkas | 3 | 0.832 | yes | 154 proved | dual simplex: basic variable 12627 is outside its bounds by 7.134e+03, far above the 1.0e-07 feasibility tolerance, and  |
+| `bgetam` | 400 | 688 | infeasible | simplex-dual | farkas | 39 | 0.056 | yes | 78 proved | dual simplex: basic variable 635 is outside its bounds by 4.647e+03, far above the 1.0e-07 feasibility tolerance, and no |
+| `bgindy` | 2671 | 10116 | infeasible | simplex-dual | farkas | 3 | 0.768 | yes | 154 proved | dual simplex: basic variable 12627 is outside its bounds by 7.134e+03, far above the 1.0e-07 feasibility tolerance, and  |
 | `bgprtr` | 20 | 34 | infeasible | simplex-dual+primal | farkas | 6 | 0.003 | yes | 12 proved | phase 1 terminated with max bound violation 2.343e+01, far above the 1.0e-07 feasibility tolerance; proof: the rows aggr |
 | `box1` | 231 | 261 | infeasible | simplex-dual | farkas | 9 | 0.005 | yes | 10 proved | dual simplex: basic variable 101 is outside its bounds by 5.000e-01, far above the 1.0e-07 feasibility tolerance, and no |
-| `ceria3d` | 3576 | 824 | infeasible | presolve | farkas | 222 | 1.662 | yes | 222 proved | row 292 needs activity of at least 0.75 but the column bounds cap it at 0.5; proved by presolve; certificate from the el |
-| `chemcom` | 288 | 720 | infeasible | simplex-dual | farkas | 21 | 0.032 | yes | 98 proved | dual simplex: basic variable 704 is outside its bounds by 1.436e+03, far above the 1.0e-07 feasibility tolerance, and no |
-| `cplex1` | 3005 | 3221 | infeasible | simplex-dual+primal | farkas | 5 | 0.211 | yes | 6 proved | phase 1 terminated with max bound violation 6.834e+06, far above the 1.0e-07 feasibility tolerance; proof: the rows aggr |
-| `cplex2` | 224 | 221 | infeasible | simplex-dual+primal | farkas | 134 | 0.048 | yes | - | proved infeasible in exact rational arithmetic: the model as read into doubles is exactly infeasible: its elastic LP's e |
-| `ex72a` | 197 | 215 | infeasible | simplex-dual | farkas | 60 | 0.018 | yes | 61 proved | dual simplex: basic variable 50 is outside its bounds by 5.000e-01, far above the 1.0e-07 feasibility tolerance, and no  |
+| `ceria3d` | 3576 | 824 | infeasible | simplex-dual+primal | farkas | 298 | 2.353 | yes | 298 proved | phase 1 terminated with max bound violation 4.419e-02, far above the 1.0e-07 feasibility tolerance; proof: the rows aggr |
+| `chemcom` | 288 | 720 | infeasible | simplex-dual | farkas | 21 | 0.035 | yes | 98 proved | dual simplex: basic variable 704 is outside its bounds by 1.436e+03, far above the 1.0e-07 feasibility tolerance, and no |
+| `cplex1` | 3005 | 3221 | infeasible | simplex-dual+primal | farkas | 5 | 0.225 | yes | 6 proved | phase 1 terminated with max bound violation 6.834e+06, far above the 1.0e-07 feasibility tolerance; proof: the rows aggr |
+| `cplex2` | 224 | 221 | infeasible | simplex-dual+primal | farkas | 134 | 0.051 | yes | - | proved infeasible in exact rational arithmetic: the model as read into doubles is exactly infeasible: its elastic LP's e |
+| `ex72a` | 197 | 215 | infeasible | simplex-dual | farkas | 60 | 0.020 | yes | 61 proved | dual simplex: basic variable 50 is outside its bounds by 5.000e-01, far above the 1.0e-07 feasibility tolerance, and no  |
 | `ex73a` | 193 | 211 | infeasible | simplex-dual | farkas | 25 | 0.007 | yes | 26 proved | dual simplex: basic variable 48 is outside its bounds by 5.000e-01, far above the 1.0e-07 feasibility tolerance, and no  |
-| `forest6` | 66 | 95 | infeasible | simplex-dual | farkas | 66 | 0.027 | yes | 94 proved | dual simplex: basic variable 0 is outside its bounds by 3.221e+05, far above the 1.0e-07 feasibility tolerance, and no n |
-| `galenet` | 8 | 8 | infeasible | presolve | farkas | 3 | 0.003 | yes | 6 proved | row 4 needs activity of at least 30 but the column bounds cap it at 20; proved by presolve; certificate from the elastic |
-| `gosh` | 3792 | 10733 | infeasible | simplex-dual+primal | farkas | 9 | 3.024 | yes | 9 proved | phase 1 terminated with max bound violation 1.263e+01, far above the 1.0e-07 feasibility tolerance; proof: the rows aggr |
-| `gran` | 2658 | 2520 | infeasible | presolve | farkas | 97 | 2.534 | yes | 212 proved | row 1612 allows activity of at most 97.7 but the column bounds force at least 97.7; proved by presolve; certificate from |
-| `greenbea` | 2393 | 5405 | infeasible | presolve | farkas | 1 | 0.235 | yes | 94 proved | row 1491 allows activity of at most 0 but the column bounds force at least 320; proved by presolve; proof: the rows aggr |
-| `itest2` | 9 | 4 | infeasible | presolve | farkas | 3 | 0.003 | yes | 3 proved | row 4 allows activity of at most 2 but the column bounds force at least 13; proved by presolve; proof: the rows aggregat |
+| `forest6` | 66 | 95 | infeasible | simplex-dual | farkas | 66 | 0.029 | yes | 94 proved | dual simplex: basic variable 0 is outside its bounds by 3.221e+05, far above the 1.0e-07 feasibility tolerance, and no n |
+| `galenet` | 8 | 8 | infeasible | presolve | farkas | 3 | 0.002 | yes | 6 proved | row 4 needs activity of at least 30 but the column bounds cap it at 20; proved by presolve; certificate from the elastic |
+| `gosh` | 3792 | 10733 | infeasible | simplex-dual+primal | farkas | 9 | 3.289 | yes | 9 proved | phase 1 terminated with max bound violation 1.263e+01, far above the 1.0e-07 feasibility tolerance; proof: the rows aggr |
+| `gran` | 2658 | 2520 | infeasible | presolve | farkas | 4 | 121.615 | yes | 5 proved | row 1612 allows activity of at most 97.7 but the column bounds force at least 97.7; proved by presolve; certificate from |
+| `greenbea` | 2393 | 5405 | infeasible | presolve | farkas | 1 | 0.251 | yes | 94 proved | row 1491 allows activity of at most 0 but the column bounds force at least 320; proved by presolve; proof: the rows aggr |
+| `itest2` | 9 | 4 | infeasible | presolve | farkas | 3 | 0.002 | yes | 3 proved | row 4 allows activity of at most 2 but the column bounds force at least 13; proved by presolve; proof: the rows aggregat |
 | `itest6` | 11 | 8 | infeasible | presolve | farkas | 3 | 0.002 | yes | 3 proved | row 3 needs activity of at least 50000 but the column bounds cap it at -30000; proved by presolve; proof: the rows aggre |
-| `klein1` | 54 | 54 | infeasible | simplex-dual | farkas | 51 | 0.054 | yes | 55 **not proved** | dual simplex: basic variable 89 is outside its bounds by 7.734e+04, far above the 1.0e-07 feasibility tolerance, and no  |
-| `klein2` | 477 | 54 | infeasible | simplex-dual | farkas | 54 | 0.195 | yes | 55 proved | dual simplex: basic variable 282 is outside its bounds by 5.350e+04, far above the 1.0e-07 feasibility tolerance, and no |
-| `klein3` | 994 | 88 | infeasible | simplex-dual | farkas | 87 | 1.437 | yes | 89 proved | dual simplex: basic variable 414 is outside its bounds by 6.342e+04, far above the 1.0e-07 feasibility tolerance, and no |
-| `mondou2` | 312 | 604 | infeasible | simplex-dual | farkas | 34 | 0.026 | yes | 61 proved | dual simplex: basic variable 375 is outside its bounds by 9.130e+03, far above the 1.0e-07 feasibility tolerance, and no |
-| `pang` | 361 | 460 | infeasible | simplex-dual+primal | farkas | 13 | 0.049 | yes | 35 proved | phase 1 terminated with max bound violation 8.174e+04, far above the 1.0e-07 feasibility tolerance; route: the scaled at |
-| `pilot4i` | 410 | 1000 | infeasible | presolve | farkas | 1 | 0.021 | yes | 43 proved | row 390 needs activity of at least 15.17 but the column bounds cap it at 0; proved by presolve; proof: the rows aggregat |
-| `qual` | 323 | 464 | infeasible | simplex-dual+primal | farkas | 125 | 1.544 | yes | 225 proved | phase 1 terminated with max bound violation 1.363e+06, far above the 1.0e-07 feasibility tolerance; certificate from the |
+| `klein1` | 54 | 54 | infeasible | simplex-dual | farkas | 51 | 0.058 | yes | 55 **not proved** | dual simplex: basic variable 89 is outside its bounds by 7.734e+04, far above the 1.0e-07 feasibility tolerance, and no  |
+| `klein2` | 477 | 54 | infeasible | simplex-dual | farkas | 54 | 0.220 | yes | 55 proved | dual simplex: basic variable 282 is outside its bounds by 5.350e+04, far above the 1.0e-07 feasibility tolerance, and no |
+| `klein3` | 994 | 88 | infeasible | simplex-dual | farkas | 87 | 1.667 | yes | 89 proved | dual simplex: basic variable 414 is outside its bounds by 6.342e+04, far above the 1.0e-07 feasibility tolerance, and no |
+| `mondou2` | 312 | 604 | infeasible | simplex-dual | farkas | 34 | 0.029 | yes | 61 proved | dual simplex: basic variable 375 is outside its bounds by 9.130e+03, far above the 1.0e-07 feasibility tolerance, and no |
+| `pang` | 361 | 460 | infeasible | simplex-dual+primal | farkas | 13 | 0.027 | yes | 35 proved | phase 1 terminated with max bound violation 8.174e+04, far above the 1.0e-07 feasibility tolerance; proof: the rows aggr |
+| `pilot4i` | 410 | 1000 | infeasible | presolve | farkas | 1 | 0.024 | yes | 43 proved | row 390 needs activity of at least 15.17 but the column bounds cap it at 0; proved by presolve; proof: the rows aggregat |
+| `qual` | 323 | 464 | infeasible | simplex-dual+primal | farkas | 125 | 1.677 | yes | 225 proved | phase 1 terminated with max bound violation 1.363e+06, far above the 1.0e-07 feasibility tolerance; route: the scaled at |
 | `reactor` | 318 | 637 | infeasible | presolve | farkas | 1 | 0.008 | yes | 15 proved | row 116 needs activity of at least 0 but the column bounds cap it at -1; proved by presolve; proof: the rows aggregate t |
-| `refinery` | 323 | 464 | infeasible | simplex-dual+primal | farkas | 82 | 0.230 | yes | 165 proved | phase 1 terminated with max bound violation 2.129e+07, far above the 1.0e-07 feasibility tolerance; certificate from the |
-| `vol1` | 323 | 464 | infeasible | simplex-dual+primal | farkas | 130 | 1.870 | yes | 231 **not proved** | phase 1 terminated with max bound violation 2.094e+07, far above the 1.0e-07 feasibility tolerance; certificate from the |
-| `woodinfe` | 35 | 89 | infeasible | presolve | farkas | 1 | 0.003 | yes | 2 proved | row 17 needs activity of at least 0 but the column bounds cap it at -5; proved by presolve; proof: the rows aggregate to |
+| `refinery` | 323 | 464 | infeasible | simplex-dual+primal | farkas | 82 | 0.252 | yes | 165 proved | phase 1 terminated with max bound violation 2.129e+07, far above the 1.0e-07 feasibility tolerance; certificate from the |
+| `vol1` | 323 | 464 | infeasible | simplex-dual+primal | farkas | 130 | 2.117 | yes | 232 **not proved** | phase 1 terminated with max bound violation 2.094e+07, far above the 1.0e-07 feasibility tolerance; route: the scaled at |
+| `woodinfe` | 35 | 89 | infeasible | presolve | farkas | 1 | 0.002 | yes | 2 proved | row 17 needs activity of at least 0 but the column bounds cap it at -5; proved by presolve; proof: the rows aggregate to |
 
 No per-engine option run is committed yet (`--solver-option algorithm=simplex`, `dual-simplex`, `pdhg`).
 
@@ -3878,19 +3871,19 @@ SANKHYA included.
 
 ### 4a.1 Netlib LP
 
-Source CSV: `bench/results/head-to-head-netlib-1659c8b.csv`  
-Commit `1659c8b` · machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`  
+Source CSV: `bench/results/head-to-head-netlib-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`  
 94 instances · time limit 120 s · 1 thread per solver · every solver a separate process
 
 **The 92 LPs netlib.org ships as EMPS files:**
 
 | solver | version | runs | solved | matched | matched exact | verified | checked on | SGM time, shift 10 s |
 |---|---|---:|---:|---:|---:|---:|---|---:|
-| SANKHYA | 1659c8b | 92 | 92 | 83 | 92 | 92 | primal+dual | 0.229 s |
+| SANKHYA | 1fc8526b | 92 | 92 | 83 | 92 | 92 | primal+dual | 0.229 s |
 | HiGHS | 1.16.0 | 92 | 92 | 83 | 92 | 92 | primal+dual | 0.128 s |
-| SCIP | 10.0.2 | 92 | 92 | 83 | 92 | 92 | primal-only | 0.312 s |
+| SCIP | 10.0.2 | 92 | 92 | 83 | 92 | 92 | primal-only | 0.313 s |
 | CBC/Clp | 1.17.9 | 92 | 92 | 83 | 92 | 88 | primal+dual | 1.314 s |
-| GLPK | 5.0 | 92 | 92 | 83 | 92 | 91 | primal+dual | 0.437 s |
+| GLPK | 5.0 | 92 | 92 | 83 | 92 | 91 | primal+dual | 0.438 s |
 
 **Instance by instance, SANKHYA against each rival:**
 
@@ -3898,8 +3891,8 @@ Commit `1659c8b` · machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P
 |---|---:|---:|---:|---:|---:|---:|
 | HiGHS | 92 | 5 | 81 | 6 | 1.00x | 0.82x |
 | SCIP | 92 | 19 | 70 | 3 | 1.00x | 0.30x |
-| CBC/Clp | 92 | 6 | 80 | 6 | 1.00x | 0.60x |
-| GLPK | 92 | 12 | 76 | 4 | 1.00x | 0.64x |
+| CBC/Clp | 92 | 7 | 79 | 6 | 1.00x | 0.59x |
+| GLPK | 92 | 14 | 75 | 3 | 1.00x | 0.61x |
 
 *A tie is two times within 10% of each other, or both under 0.1 s (the coarsest clock here cannot tell those apart). A run that did not count loses to one that did, and an instance on which neither counted is left out. Both medians are over the instances both solvers counted on, and above 1x SANKHYA is the slower one: the first floors each time at 0.1 s as the profile below does, the second takes each solver's clock as recorded, which on instances of a few milliseconds is a ratio of start-up costs and, for a solver that prints 0.0, is left out.*
 
@@ -3907,11 +3900,11 @@ Commit `1659c8b` · machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P
 
 | solver | version | runs | solved | matched | matched exact | verified | checked on | SGM time, shift 10 s |
 |---|---|---:|---:|---:|---:|---:|---|---:|
-| SANKHYA | 1659c8b | 2 | 2 | 1 | 2 | 2 | primal+dual | 1.530 s |
-| HiGHS | 1.16.0 | 2 | 2 | 1 | 2 | 2 | primal+dual | 1.204 s |
-| SCIP | 10.0.2 | 2 | 2 | 1 | 2 | 2 | primal-only | 1.671 s |
-| CBC/Clp | 1.17.9 | 2 | 2 | 1 | 2 | 2 | primal+dual | 0.952 s |
-| GLPK | 5.0 | 2 | 2 | 1 | 2 | 2 | primal+dual | 1.557 s |
+| SANKHYA | 1fc8526b | 2 | 2 | 1 | 2 | 2 | primal+dual | 1.497 s |
+| HiGHS | 1.16.0 | 2 | 2 | 1 | 2 | 2 | primal+dual | 1.211 s |
+| SCIP | 10.0.2 | 2 | 2 | 1 | 2 | 2 | primal-only | 1.703 s |
+| CBC/Clp | 1.17.9 | 2 | 2 | 1 | 2 | 2 | primal+dual | 0.955 s |
+| GLPK | 5.0 | 2 | 2 | 1 | 2 | 2 | primal+dual | 1.603 s |
 
 `matched` grades against the readme's optimum and `matched exact` against Koch's exact rational optimum (`data/netlib/koch_exact.json`, #747); the timing counts the exact grade. Where the two differ the readme is the one that is wrong: on 80bau3b, ganges, greenbea, greenbeb, nesm, pilot, pilot.we, scrs8 and stocfor3 every solver here agrees with Koch.
 
@@ -3934,26 +3927,26 @@ What the verifier rejected:
 
 ### 4a.2 Kennington LP
 
-Source CSV: `bench/results/head-to-head-kennington-8eaf18c.csv`  
-Commit `8eaf18c` · machine `github-actions ubuntu-24.04; AMD EPYC 9V45 96-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`  
+Source CSV: `bench/results/head-to-head-kennington-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`  
 16 instances · time limit 120 s · 1 thread per solver · every solver a separate process
 
 | solver | version | runs | solved | matched | verified | checked on | SGM time, shift 10 s |
 |---|---|---:|---:|---:|---:|---|---:|
-| SANKHYA | 8eaf18c | 16 | 15 | 15 | 15 | primal+dual | 3.060 s |
-| HiGHS | 1.16.0 | 16 | 16 | 16 | 16 | primal+dual | 0.867 s |
-| SCIP | 10.0.2 | 16 | 15 | 15 | 15 | primal-only | 6.920 s |
-| CBC/Clp | 1.17.9 | 16 | 16 | 16 | 16 | primal+dual | 0.358 s |
-| GLPK | 5.0 | 16 | 15 | 15 | 15 | primal+dual | 4.623 s |
+| SANKHYA | 1fc8526b | 16 | 16 | 16 | 16 | primal+dual | 1.425 s |
+| HiGHS | 1.16.0 | 16 | 16 | 16 | 16 | primal+dual | 1.295 s |
+| SCIP | 10.0.2 | 16 | 15 | 15 | 15 | primal-only | 8.379 s |
+| CBC/Clp | 1.17.9 | 16 | 16 | 16 | 16 | primal+dual | 0.449 s |
+| GLPK | 5.0 | 16 | 15 | 15 | 15 | primal+dual | 5.605 s |
 
 **Instance by instance, SANKHYA against each rival:**
 
 | against | instances compared | SANKHYA faster | tie | rival faster | median of SANKHYA's time over the rival's, floored | the same, clocks as recorded |
 |---|---:|---:|---:|---:|---:|---:|
-| HiGHS | 16 | 1 | 8 | 7 | 1.08x | 1.29x |
-| SCIP | 16 | 13 | 2 | 1 | 0.30x | 0.26x |
-| CBC/Clp | 16 | 0 | 4 | 12 | 1.74x | 1.74x |
-| GLPK | 16 | 11 | 2 | 3 | 0.65x | 0.44x |
+| HiGHS | 16 | 5 | 5 | 6 | 1.00x | 1.10x |
+| SCIP | 16 | 14 | 2 | 0 | 0.24x | 0.23x |
+| CBC/Clp | 16 | 1 | 5 | 10 | 1.59x | 1.66x |
+| GLPK | 16 | 11 | 3 | 2 | 0.50x | 0.30x |
 
 *A tie is two times within 10% of each other, or both under 0.1 s (the coarsest clock here cannot tell those apart). A run that did not count loses to one that did, and an instance on which neither counted is left out. Both medians are over the instances both solvers counted on, and above 1x SANKHYA is the slower one: the first floors each time at 0.1 s as the profile below does, the second takes each solver's clock as recorded, which on instances of a few milliseconds is a ratio of start-up costs and, for a solver that prints 0.0, is left out.*
 
@@ -3963,41 +3956,40 @@ Commit `8eaf18c` · machine `github-actions ubuntu-24.04; AMD EPYC 9V45 96-Core 
 
 Every run that did not count, by solver:
 
-- **SANKHYA**, 1: `pds-20` (feasible)
 - **SCIP**, 1: `osa-60` (time_limit)
 - **GLPK**, 1: `ken-18` (time_limit)
 
 ### 4a.3 Maros-Meszaros QP
 
-Source CSV: `bench/results/head-to-head-maros-meszaros-1659c8b.csv`  
-Commit `1659c8b` · machine `github-actions ubuntu-24.04; AMD EPYC 9V45 96-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`  
+Source CSV: `bench/results/head-to-head-maros-meszaros-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04; AMD EPYC 9V74 80-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`  
 138 instances · time limit 60 s · 1 thread per solver · every solver a separate process
 
 | solver | version | runs | solved | matched | verified | checked on | SGM time, shift 10 s |
 |---|---|---:|---:|---:|---:|---|---:|
-| SANKHYA | 1659c8b | 138 | 131 | 129 | 131 | primal+dual | 2.387 s |
-| HiGHS | 1.16.0 | 138 | 102 | 94 | 28 | primal+dual | 37.928 s |
-| HiGHS, QP regularization 0 | 1.16.0 | 138 | 106 | 103 | 84 | primal+dual | 12.899 s |
-| SCIP | 10.0.2 | 138 | 87 | 85 | 60 | primal-only | 23.655 s |
-| CBC/Clp | 1.17.9 | 138 | 129 | 115 | 64 | primal+dual | 20.019 s |
+| SANKHYA | 1fc8526b | 138 | 133 | 131 | 133 | primal+dual | 2.398 s |
+| HiGHS | 1.16.0 | 138 | 102 | 94 | 28 | primal+dual | 38.044 s |
+| HiGHS, QP regularization 0 | 1.16.0 | 138 | 106 | 103 | 84 | primal+dual | 13.428 s |
+| SCIP | 10.0.2 | 138 | 87 | 85 | 60 | primal-only | 24.403 s |
+| CBC/Clp | 1.17.9 | 138 | 129 | 115 | 64 | primal+dual | 20.182 s |
 | GLPK | - | 138 | unsupported | - | - | - | - |
-| OSQP | 1.1.3 | 138 | 65 | 61 | 48 | primal-only | 26.644 s |
-| Clarabel | 0.11.1 | 138 | 132 | 105 | 107 | primal-only | 10.074 s |
-| PIQP | 0.7.0 | 138 | 136 | 130 | 134 | primal-only | 1.932 s |
-| SCS | 3.3.2 | 138 | 124 | 101 | 65 | primal-only | 18.506 s |
+| OSQP | 1.1.3 | 138 | 65 | 61 | 48 | primal-only | 26.669 s |
+| Clarabel | 0.11.1 | 138 | 132 | 105 | 107 | primal-only | 10.219 s |
+| PIQP | 0.8.0 | 138 | 136 | 130 | 134 | primal-only | 2.087 s |
+| SCS | 3.3.2 | 138 | 124 | 101 | 65 | primal-only | 18.623 s |
 
 **Instance by instance, SANKHYA against each rival:**
 
 | against | instances compared | SANKHYA faster | tie | rival faster | median of SANKHYA's time over the rival's, floored | the same, clocks as recorded |
 |---|---:|---:|---:|---:|---:|---:|
-| HiGHS | 130 | 107 | 21 | 2 | 1.00x | 0.21x |
-| HiGHS, QP regularization 0 | 130 | 70 | 52 | 8 | 1.00x | 0.33x |
-| SCIP | 130 | 100 | 25 | 5 | 1.00x | 0.09x |
-| CBC/Clp | 130 | 80 | 34 | 16 | 1.00x | 0.39x |
-| OSQP | 130 | 88 | 40 | 2 | 1.00x | 1.58x |
-| Clarabel | 132 | 49 | 67 | 16 | 1.00x | 1.41x |
-| PIQP | 134 | 6 | 86 | 42 | 1.00x | 3.16x |
-| SCS | 129 | 71 | 53 | 5 | 1.00x | 0.66x |
+| HiGHS | 132 | 109 | 20 | 3 | 1.00x | 0.22x |
+| HiGHS, QP regularization 0 | 132 | 71 | 52 | 9 | 1.00x | 0.35x |
+| SCIP | 131 | 103 | 24 | 4 | 0.86x | 0.11x |
+| CBC/Clp | 132 | 82 | 34 | 16 | 1.00x | 0.46x |
+| OSQP | 132 | 90 | 40 | 2 | 1.00x | 1.62x |
+| Clarabel | 133 | 51 | 66 | 16 | 1.00x | 1.50x |
+| PIQP | 134 | 6 | 83 | 45 | 1.00x | 3.49x |
+| SCS | 131 | 73 | 52 | 6 | 1.00x | 0.70x |
 
 *A tie is two times within 10% of each other, or both under 0.1 s (the coarsest clock here cannot tell those apart). A run that did not count loses to one that did, and an instance on which neither counted is left out. Both medians are over the instances both solvers counted on, and above 1x SANKHYA is the slower one: the first floors each time at 0.1 s as the profile below does, the second takes each solver's clock as recorded, which on instances of a few milliseconds is a ratio of start-up costs and, for a solver that prints 0.0, is left out.*
 
@@ -4007,15 +3999,15 @@ Commit `1659c8b` · machine `github-actions ubuntu-24.04; AMD EPYC 9V45 96-Core 
 
 Every run that did not count, by solver:
 
-- **SANKHYA**, 9: `hues-mod` (optimal at relative gap 6.5e-06), `huestis` (feasible), `liswet8` (optimal at relative gap 9.0e-01), `qforplan` (feasible), `qgfrdxpn` (feasible), `qpilotno` (iteration_limit), `qshell` (feasible), `stadat1` (iteration_limit), `values` (model_error)
+- **SANKHYA**, 7: `hues-mod` (optimal at relative gap 6.5e-06), `huestis` (feasible), `liswet8` (optimal at relative gap 9.0e-01), `qforplan` (feasible), `qgfrdxpn` (feasible), `qshell` (feasible), `values` (model_error)
 - **HiGHS**, 110: `aug2d` (solve error), `aug2dc` (solve error), `aug2dcqp` (time_limit), `aug2dqp` (time_limit), `aug3d` (optimal, rejected by the verifier), `aug3dc` (optimal, rejected by the verifier), `aug3dcqp` (optimal, rejected by the verifier), `aug3dqp` (optimal, rejected by the verifier), `boyd1` (time_limit), `boyd2` (time_limit), `cont-050` (optimal, rejected by the verifier), `cont-100` (optimal, rejected by the verifier), `cont-101` (optimal, rejected by the verifier), `cont-200` (time_limit), `cont-201` (time_limit), `cont-300` (time_limit), `cvxqp1l` (optimal, rejected by the verifier), `cvxqp2l` (optimal, rejected by the verifier), `cvxqp2m` (optimal, rejected by the verifier), `cvxqp2s` (optimal, rejected by the verifier), `cvxqp3l` (solve error), `cvxqp3m` (optimal, rejected by the verifier), `dpklo1` (optimal, rejected by the verifier), `dtoc3` (solve error), `exdata` (optimal, rejected by the verifier), `gouldqp2` (optimal, rejected by the verifier), `gouldqp3` (optimal, rejected by the verifier), `hs118` (optimal, rejected by the verifier), `hs268` (optimal, rejected by the verifier), `hs35` (optimal, rejected by the verifier), `hs35mod` (optimal, rejected by the verifier), `hs51` (optimal, rejected by the verifier), `hs76` (optimal, rejected by the verifier), `hues-mod` (time_limit), `huestis` (time_limit), `ksip` (time_limit), `laser` (time_limit), `liswet1` (optimal, rejected by the verifier), `liswet10` (optimal, rejected by the verifier), `liswet11` (time_limit), `liswet12` (optimal, rejected by the verifier), `liswet2` (optimal, rejected by the verifier), `liswet3` (optimal, rejected by the verifier), `liswet4` (optimal, rejected by the verifier), `liswet5` (optimal, rejected by the verifier), `liswet6` (optimal, rejected by the verifier), `liswet7` (optimal, rejected by the verifier), `liswet8` (optimal, rejected by the verifier), `liswet9` (optimal, rejected by the verifier), `lotschd` (optimal, rejected by the verifier), `mosarqp1` (solve error), `mosarqp2` (time_limit), `powell20` (optimal, rejected by the verifier), `primalc1` (optimal, rejected by the verifier), `primalc2` (optimal, rejected by the verifier), `primalc5` (optimal, rejected by the verifier), `primalc8` (optimal, rejected by the verifier), `q25fv47` (time_limit), `qadlittl` (optimal, rejected by the verifier), `qafiro` (optimal, rejected by the verifier), `qbandm` (optimal, rejected by the verifier), `qbeaconf` (optimal, rejected by the verifier), `qbore3d` (optimal, rejected by the verifier), `qbrandy` (optimal, rejected by the verifier), `qcapri` (solve error), `qe226` (optimal, rejected by the verifier), `qetamacr` (optimal, rejected by the verifier), `qfffff80` (optimal, rejected by the verifier), `qforplan` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `qgrow15` (time_limit), `qgrow22` (solve error), `qgrow7` (solve error), `qisrael` (optimal, rejected by the verifier), `qpcboei1` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qpcstair` (time_limit), `qpilotno` (time_limit), `qrecipe` (optimal, rejected by the verifier), `qsc205` (time_limit), `qscagr25` (optimal, rejected by the verifier), `qscagr7` (optimal, rejected by the verifier), `qscfxm1` (optimal, rejected by the verifier), `qscfxm2` (optimal, rejected by the verifier), `qscfxm3` (optimal, rejected by the verifier), `qscorpio` (optimal, rejected by the verifier), `qscrs8` (optimal, rejected by the verifier), `qscsd1` (solve error), `qscsd8` (solve error), `qsctap1` (optimal, rejected by the verifier), `qsctap2` (solve error), `qsctap3` (solve error), `qseba` (optimal, rejected by the verifier), `qshare1b` (optimal, rejected by the verifier), `qshare2b` (optimal, rejected by the verifier), `qshell` (optimal, rejected by the verifier), `qship04l` (optimal, rejected by the verifier), `qship04s` (optimal, rejected by the verifier), `qship08l` (optimal, rejected by the verifier), `qship08s` (optimal, rejected by the verifier), `qship12l` (time_limit), `qship12s` (optimal, rejected by the verifier), `qsierra` (solve error), `qstair` (time_limit), `qstandat` (optimal, rejected by the verifier), `s268` (optimal, rejected by the verifier), `stadat1` (crashed), `stadat2` (optimal, rejected by the verifier), `stadat3` (time_limit), `ubh1` (time_limit)
-- **HiGHS, QP regularization 0**, 54: `aug2d` (solve error), `aug2dc` (solve error), `aug2dcqp` (solve error), `aug2dqp` (time_limit), `aug3d` (solve error), `boyd1` (time_limit), `boyd2` (time_limit), `cont-200` (time_limit), `cont-201` (time_limit), `cont-300` (time_limit), `cvxqp1l` (optimal, rejected by the verifier), `cvxqp3l` (time_limit), `dpklo1` (optimal, rejected by the verifier), `dtoc3` (solve error), `hues-mod` (time_limit), `huestis` (time_limit), `ksip` (time_limit), `laser` (solve error), `liswet1` (optimal, rejected by the verifier), `liswet10` (optimal, rejected by the verifier), `liswet11` (optimal, rejected by the verifier), `liswet12` (optimal, rejected by the verifier), `liswet3` (optimal, rejected by the verifier), `liswet4` (optimal, rejected by the verifier), `liswet5` (optimal, rejected by the verifier), `liswet6` (optimal, rejected by the verifier), `liswet7` (optimal, rejected by the verifier), `liswet8` (optimal, rejected by the verifier), `liswet9` (optimal, rejected by the verifier), `mosarqp1` (solve error), `mosarqp2` (time_limit), `q25fv47` (time_limit), `qcapri` (optimal, rejected by the verifier), `qe226` (time_limit), `qforplan` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `qgrow15` (optimal, rejected by the verifier), `qgrow22` (solve error), `qgrow7` (time_limit), `qpcboei1` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qpcstair` (time_limit), `qpilotno` (time_limit), `qscagr25` (optimal, rejected by the verifier), `qscfxm1` (optimal, rejected by the verifier), `qscsd8` (solve error), `qsctap2` (solve error), `qsctap3` (solve error), `qshell` (optimal, rejected by the verifier), `qsierra` (solve error), `qstair` (time_limit), `stadat1` (crashed), `stadat3` (time_limit), `ubh1` (time_limit)
-- **SCIP**, 80: `aug2d` (hung), `aug2dc` (hung), `aug2dcqp` (hung), `aug2dqp` (hung), `boyd1` (time_limit), `boyd2` (time_limit), `cont-050` (optimal, rejected by the verifier), `cont-100` (hung), `cont-101` (crashed), `cont-200` (time_limit), `cont-201` (hung), `cont-300` (time_limit), `cvxqp1l` (time_limit), `cvxqp1m` (time_limit), `cvxqp2l` (time_limit), `cvxqp2m` (time_limit), `cvxqp3l` (hung), `dpklo1` (optimal, rejected by the verifier), `dtoc3` (hung), `dual1` (optimal, rejected by the verifier), `dual2` (time_limit), `dual3` (time_limit), `dual4` (optimal, rejected by the verifier), `dualc1` (optimal at relative gap 6.8e-06), `exdata` (crashed), `genhs28` (optimal, rejected by the verifier), `gouldqp2` (time_limit), `gouldqp3` (time_limit), `hs268` (time_limit), `hs35` (optimal, rejected by the verifier), `hs35mod` (optimal, rejected by the verifier), `hs51` (optimal, rejected by the verifier), `hs52` (time_limit), `hs53` (optimal, rejected by the verifier), `hs76` (optimal, rejected by the verifier), `hues-mod` (hung), `huestis` (hung), `ksip` (optimal, rejected by the verifier), `laser` (crashed), `liswet1` (hung), `liswet10` (hung), `liswet11` (time_limit), `liswet12` (time_limit), `liswet2` (hung), `liswet3` (hung), `liswet4` (hung), `liswet5` (hung), `liswet6` (hung), `liswet7` (time_limit), `liswet8` (hung), `liswet9` (hung), `powell20` (hung), `primal1` (optimal, rejected by the verifier), `primal2` (optimal, rejected by the verifier), `primal3` (optimal, rejected by the verifier), `primal4` (optimal, rejected by the verifier), `qafiro` (optimal, rejected by the verifier), `qe226` (optimal, rejected by the verifier), `qforplan` (time_limit), `qgfrdxpn` (crashed), `qisrael` (optimal, rejected by the verifier), `qpcblend` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qptest` (optimal, rejected by the verifier), `qsc205` (optimal, rejected by the verifier), `qsctap1` (optimal, rejected by the verifier), `qsctap2` (optimal, rejected by the verifier), `qsctap3` (optimal, rejected by the verifier), `qshell` (crashed), `s268` (time_limit), `stadat1` (crashed), `stadat2` (crashed), `stadat3` (crashed), `stcqp1` (time_limit), `stcqp2` (time_limit), `tame` (optimal, rejected by the verifier), `ubh1` (time_limit), `values` (time_limit), `yao` (optimal at relative gap 7.7e-03), `zecevic2` (optimal, rejected by the verifier)
+- **HiGHS, QP regularization 0**, 54: `aug2d` (solve error), `aug2dc` (solve error), `aug2dcqp` (time_limit), `aug2dqp` (time_limit), `aug3d` (solve error), `boyd1` (time_limit), `boyd2` (time_limit), `cont-200` (time_limit), `cont-201` (time_limit), `cont-300` (time_limit), `cvxqp1l` (optimal, rejected by the verifier), `cvxqp3l` (time_limit), `dpklo1` (optimal, rejected by the verifier), `dtoc3` (solve error), `hues-mod` (time_limit), `huestis` (time_limit), `ksip` (time_limit), `laser` (solve error), `liswet1` (optimal, rejected by the verifier), `liswet10` (optimal, rejected by the verifier), `liswet11` (optimal, rejected by the verifier), `liswet12` (optimal, rejected by the verifier), `liswet3` (optimal, rejected by the verifier), `liswet4` (optimal, rejected by the verifier), `liswet5` (optimal, rejected by the verifier), `liswet6` (optimal, rejected by the verifier), `liswet7` (optimal, rejected by the verifier), `liswet8` (optimal, rejected by the verifier), `liswet9` (optimal, rejected by the verifier), `mosarqp1` (solve error), `mosarqp2` (time_limit), `q25fv47` (time_limit), `qcapri` (optimal, rejected by the verifier), `qe226` (time_limit), `qforplan` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `qgrow15` (optimal, rejected by the verifier), `qgrow22` (solve error), `qgrow7` (time_limit), `qpcboei1` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qpcstair` (time_limit), `qpilotno` (time_limit), `qscagr25` (optimal, rejected by the verifier), `qscfxm1` (optimal, rejected by the verifier), `qscsd8` (solve error), `qsctap2` (solve error), `qsctap3` (solve error), `qshell` (optimal, rejected by the verifier), `qsierra` (solve error), `qstair` (time_limit), `stadat1` (crashed), `stadat3` (time_limit), `ubh1` (time_limit)
+- **SCIP**, 80: `aug2d` (hung), `aug2dc` (hung), `aug2dcqp` (hung), `aug2dqp` (hung), `boyd1` (time_limit), `boyd2` (time_limit), `cont-050` (optimal, rejected by the verifier), `cont-100` (hung), `cont-101` (time_limit), `cont-200` (time_limit), `cont-201` (hung), `cont-300` (time_limit), `cvxqp1l` (time_limit), `cvxqp1m` (time_limit), `cvxqp2l` (time_limit), `cvxqp2m` (time_limit), `cvxqp3l` (hung), `dpklo1` (optimal, rejected by the verifier), `dtoc3` (hung), `dual1` (optimal, rejected by the verifier), `dual2` (time_limit), `dual3` (time_limit), `dual4` (optimal, rejected by the verifier), `dualc1` (optimal at relative gap 6.8e-06), `exdata` (crashed), `genhs28` (optimal, rejected by the verifier), `gouldqp2` (time_limit), `gouldqp3` (time_limit), `hs268` (time_limit), `hs35` (optimal, rejected by the verifier), `hs35mod` (optimal, rejected by the verifier), `hs51` (optimal, rejected by the verifier), `hs52` (time_limit), `hs53` (optimal, rejected by the verifier), `hs76` (optimal, rejected by the verifier), `hues-mod` (hung), `huestis` (hung), `ksip` (optimal, rejected by the verifier), `laser` (crashed), `liswet1` (hung), `liswet10` (hung), `liswet11` (hung), `liswet12` (hung), `liswet2` (hung), `liswet3` (hung), `liswet4` (hung), `liswet5` (hung), `liswet6` (hung), `liswet7` (hung), `liswet8` (hung), `liswet9` (hung), `powell20` (hung), `primal1` (optimal, rejected by the verifier), `primal2` (optimal, rejected by the verifier), `primal3` (optimal, rejected by the verifier), `primal4` (optimal, rejected by the verifier), `qafiro` (optimal, rejected by the verifier), `qe226` (optimal, rejected by the verifier), `qforplan` (time_limit), `qgfrdxpn` (crashed), `qisrael` (optimal, rejected by the verifier), `qpcblend` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qptest` (optimal, rejected by the verifier), `qsc205` (optimal, rejected by the verifier), `qsctap1` (optimal, rejected by the verifier), `qsctap2` (optimal, rejected by the verifier), `qsctap3` (optimal, rejected by the verifier), `qshell` (crashed), `s268` (time_limit), `stadat1` (crashed), `stadat2` (crashed), `stadat3` (crashed), `stcqp1` (time_limit), `stcqp2` (time_limit), `tame` (optimal, rejected by the verifier), `ubh1` (time_limit), `values` (time_limit), `yao` (optimal at relative gap 7.7e-03), `zecevic2` (optimal, rejected by the verifier)
 - **CBC/Clp**, 76: `aug2dcqp` (optimal, rejected by the verifier), `aug2dqp` (optimal, rejected by the verifier), `boyd1` (optimal, rejected by the verifier), `boyd2` (hung), `cont-050` (optimal, rejected by the verifier), `cont-100` (optimal, rejected by the verifier), `cont-101` (optimal, rejected by the verifier), `cont-200` (unparsed), `cont-201` (unparsed), `cont-300` (hung), `cvxqp1l` (unparsed), `cvxqp3l` (unparsed), `dpklo1` (optimal, rejected by the verifier), `dual1` (optimal, rejected by the verifier), `dual2` (optimal, rejected by the verifier), `dual3` (optimal, rejected by the verifier), `dual4` (optimal, rejected by the verifier), `gouldqp2` (optimal, rejected by the verifier), `hs268` (optimal, rejected by the verifier), `hs35` (optimal, rejected by the verifier), `hs35mod` (optimal, rejected by the verifier), `hs53` (optimal, rejected by the verifier), `hs76` (optimal, rejected by the verifier), `hues-mod` (optimal at relative gap 6.5e-06), `huestis` (optimal, rejected by the verifier), `ksip` (optimal, rejected by the verifier), `liswet8` (optimal at relative gap 9.0e-01), `mosarqp2` (optimal, rejected by the verifier), `primal1` (optimal, rejected by the verifier), `primal2` (optimal, rejected by the verifier), `primal3` (optimal, rejected by the verifier), `primalc2` (optimal, rejected by the verifier), `q25fv47` (optimal, rejected by the verifier), `qadlittl` (optimal, rejected by the verifier), `qafiro` (optimal, rejected by the verifier), `qbeaconf` (optimal, rejected by the verifier), `qbore3d` (optimal, rejected by the verifier), `qbrandy` (optimal, rejected by the verifier), `qcapri` (unparsed), `qe226` (optimal, rejected by the verifier), `qfffff80` (unparsed), `qforplan` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `qgrow15` (optimal, rejected by the verifier), `qgrow22` (optimal, rejected by the verifier), `qgrow7` (optimal, rejected by the verifier), `qisrael` (optimal, rejected by the verifier), `qpcblend` (optimal, rejected by the verifier), `qpcboei1` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qpcstair` (optimal, rejected by the verifier), `qpilotno` (unparsed), `qptest` (optimal, rejected by the verifier), `qsc205` (optimal, rejected by the verifier), `qscagr25` (optimal, rejected by the verifier), `qscagr7` (optimal, rejected by the verifier), `qscfxm1` (optimal, rejected by the verifier), `qscfxm2` (optimal, rejected by the verifier), `qscfxm3` (optimal, rejected by the verifier), `qscsd8` (optimal, rejected by the verifier), `qsctap1` (optimal, rejected by the verifier), `qsctap3` (optimal, rejected by the verifier), `qseba` (optimal, rejected by the verifier), `qshare1b` (optimal, rejected by the verifier), `qshell` (optimal, rejected by the verifier), `qship08l` (optimal, rejected by the verifier), `qship08s` (optimal, rejected by the verifier), `qsierra` (optimal, rejected by the verifier), `qstair` (optimal, rejected by the verifier), `qstandat` (optimal, rejected by the verifier), `s268` (optimal, rejected by the verifier), `stadat1` (optimal, rejected by the verifier), `stadat3` (optimal, rejected by the verifier), `tame` (optimal, rejected by the verifier), `ubh1` (optimal, rejected by the verifier), `zecevic2` (optimal, rejected by the verifier)
 - **OSQP**, 92: `boyd1` (iteration_limit), `boyd2` (iteration_limit), `cont-100` (iteration_limit), `cont-101` (iteration_limit), `cont-200` (iteration_limit), `cont-201` (iteration_limit), `cont-300` (time_limit), `cvxqp1l` (iteration_limit), `cvxqp1m` (optimal, rejected by the verifier), `cvxqp1s` (optimal, rejected by the verifier), `cvxqp2l` (optimal, rejected by the verifier), `cvxqp2m` (optimal, rejected by the verifier), `cvxqp3l` (iteration_limit), `cvxqp3m` (optimal, rejected by the verifier), `cvxqp3s` (optimal, rejected by the verifier), `exdata` (optimal, rejected by the verifier), `gouldqp2` (optimal, rejected by the verifier), `hs268` (optimal at relative gap 2.1e-04), `hues-mod` (infeasible), `huestis` (infeasible), `ksip` (iteration_limit), `liswet1` (iteration_limit), `liswet10` (feasible), `liswet11` (feasible), `liswet12` (feasible), `liswet2` (feasible), `liswet3` (feasible), `liswet4` (feasible), `liswet5` (feasible), `liswet6` (feasible), `liswet7` (feasible), `liswet8` (feasible), `liswet9` (feasible), `powell20` (iteration_limit), `primalc1` (unbounded), `primalc2` (unbounded), `primalc5` (unbounded), `primalc8` (iteration_limit), `q25fv47` (iteration_limit), `qadlittl` (optimal, rejected by the verifier), `qafiro` (optimal, rejected by the verifier), `qbandm` (iteration_limit), `qbeaconf` (optimal, rejected by the verifier), `qbore3d` (iteration_limit), `qbrandy` (iteration_limit), `qcapri` (iteration_limit), `qe226` (iteration_limit), `qetamacr` (iteration_limit), `qfffff80` (iteration_limit), `qforplan` (iteration_limit), `qgfrdxpn` (iteration_limit), `qgrow15` (iteration_limit), `qgrow22` (iteration_limit), `qgrow7` (iteration_limit), `qisrael` (iteration_limit), `qpcblend` (optimal, rejected by the verifier), `qpcboei1` (iteration_limit), `qpcboei2` (iteration_limit), `qpcstair` (feasible), `qpilotno` (iteration_limit), `qscagr25` (iteration_limit), `qscagr7` (iteration_limit), `qscfxm1` (iteration_limit), `qscfxm2` (iteration_limit), `qscfxm3` (iteration_limit), `qscorpio` (iteration_limit), `qscrs8` (iteration_limit), `qscsd1` (optimal, rejected by the verifier), `qscsd6` (iteration_limit), `qscsd8` (optimal, rejected by the verifier), `qsctap1` (iteration_limit), `qsctap2` (iteration_limit), `qsctap3` (iteration_limit), `qseba` (iteration_limit), `qshare1b` (iteration_limit), `qshare2b` (iteration_limit), `qshell` (feasible), `qship04l` (iteration_limit), `qship04s` (optimal, rejected by the verifier), `qship08l` (iteration_limit), `qship08s` (feasible), `qship12l` (optimal, rejected by the verifier), `qship12s` (optimal, rejected by the verifier), `qsierra` (iteration_limit), `qstair` (iteration_limit), `qstandat` (iteration_limit), `s268` (optimal at relative gap 2.1e-04), `stadat1` (iteration_limit), `stadat2` (iteration_limit), `stadat3` (iteration_limit), `ubh1` (iteration_limit), `yao` (iteration_limit)
 - **Clarabel**, 48: `boyd1` (AlmostSolved), `boyd2` (iteration_limit), `gouldqp3` (optimal at relative gap 3.8e-04), `hs268` (optimal at relative gap 1.3e-03), `hs35mod` (optimal at relative gap 1.3e-06), `hues-mod` (optimal at relative gap 6.4e-06), `huestis` (optimal at relative gap 6.5e-06), `liswet1` (optimal, rejected by the verifier), `liswet10` (optimal at relative gap 4.9e-01), `liswet11` (optimal, rejected by the verifier), `liswet12` (AlmostSolved), `liswet2` (optimal at relative gap 2.5e-05), `liswet5` (optimal at relative gap 1.0e-04), `liswet7` (optimal, rejected by the verifier), `liswet8` (optimal, rejected by the verifier), `liswet9` (AlmostSolved), `powell20` (infeasible), `q25fv47` (optimal, rejected by the verifier), `qbandm` (optimal, rejected by the verifier), `qbeaconf` (optimal at relative gap 1.9e-06), `qbore3d` (optimal at relative gap 1.3e-05), `qbrandy` (optimal, rejected by the verifier), `qcapri` (optimal, rejected by the verifier), `qfffff80` (optimal, rejected by the verifier), `qforplan` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `qpcboei1` (optimal, rejected by the verifier), `qpcstair` (optimal, rejected by the verifier), `qpilotno` (optimal, rejected by the verifier), `qscfxm1` (optimal, rejected by the verifier), `qscfxm2` (optimal, rejected by the verifier), `qscfxm3` (optimal, rejected by the verifier), `qscorpio` (optimal, rejected by the verifier), `qscrs8` (optimal at relative gap 7.9e-05), `qscsd8` (optimal, rejected by the verifier), `qsctap1` (optimal, rejected by the verifier), `qsctap2` (optimal, rejected by the verifier), `qsctap3` (optimal, rejected by the verifier), `qseba` (optimal, rejected by the verifier), `qshare1b` (optimal at relative gap 1.6e-05), `qshare2b` (optimal, rejected by the verifier), `qship04l` (optimal at relative gap 1.6e-06), `qship08l` (optimal at relative gap 1.4e-06), `qship12l` (optimal at relative gap 3.1e-06), `qstair` (optimal, rejected by the verifier), `s268` (optimal at relative gap 1.3e-03), `ubh1` (optimal at relative gap 5.6e-04), `yao` (AlmostSolved)
 - **PIQP**, 10: `boyd2` (optimal at relative gap 1.2e-05), `hs268` (optimal at relative gap 2.1e-06), `hues-mod` (optimal at relative gap 6.5e-06), `huestis` (infeasible), `liswet7` (iteration_limit), `liswet8` (optimal at relative gap 9.0e-01), `qafiro` (optimal at relative gap 1.3e-05), `qcapri` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `s268` (optimal at relative gap 2.1e-06)
-- **SCS**, 73: `boyd2` (solved (inaccurate - reached time_limit_secs)), `cont-100` (optimal, rejected by the verifier), `cont-201` (optimal, rejected by the verifier), `cvxqp1l` (solved (inaccurate - reached time_limit_secs)), `cvxqp2m` (optimal, rejected by the verifier), `cvxqp3l` (optimal, rejected by the verifier), `cvxqp3s` (optimal, rejected by the verifier), `gouldqp2` (optimal, rejected by the verifier), `gouldqp3` (optimal, rejected by the verifier), `hues-mod` (optimal, rejected by the verifier), `huestis` (optimal, rejected by the verifier), `ksip` (optimal, rejected by the verifier), `laser` (infeasible (inaccurate - reached max_iters)), `liswet1` (optimal, rejected by the verifier), `liswet10` (optimal, rejected by the verifier), `liswet11` (optimal, rejected by the verifier), `liswet12` (solved (inaccurate - reached max_iters)), `liswet2` (optimal, rejected by the verifier), `liswet3` (optimal, rejected by the verifier), `liswet4` (optimal, rejected by the verifier), `liswet5` (optimal, rejected by the verifier), `liswet6` (optimal, rejected by the verifier), `liswet7` (optimal, rejected by the verifier), `liswet8` (optimal, rejected by the verifier), `liswet9` (solved (inaccurate - reached max_iters)), `lotschd` (optimal, rejected by the verifier), `mosarqp2` (optimal, rejected by the verifier), `powell20` (infeasible), `primalc1` (optimal, rejected by the verifier), `primalc8` (optimal, rejected by the verifier), `q25fv47` (optimal, rejected by the verifier), `qbandm` (optimal, rejected by the verifier), `qbeaconf` (optimal, rejected by the verifier), `qbore3d` (optimal, rejected by the verifier), `qbrandy` (optimal, rejected by the verifier), `qcapri` (solved (inaccurate - reached max_iters)), `qe226` (optimal, rejected by the verifier), `qetamacr` (solved (inaccurate - reached max_iters)), `qfffff80` (optimal, rejected by the verifier), `qforplan` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `qgrow15` (unbounded), `qgrow22` (unbounded), `qgrow7` (unbounded (inaccurate - reached max_iters)), `qisrael` (optimal, rejected by the verifier), `qpcboei1` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qpcstair` (optimal, rejected by the verifier), `qpilotno` (optimal, rejected by the verifier), `qscagr25` (optimal, rejected by the verifier), `qscagr7` (optimal, rejected by the verifier), `qscfxm1` (optimal, rejected by the verifier), `qscfxm2` (solved (inaccurate - reached max_iters)), `qscfxm3` (optimal, rejected by the verifier), `qscsd6` (optimal, rejected by the verifier), `qsctap2` (optimal, rejected by the verifier), `qseba` (optimal, rejected by the verifier), `qshare1b` (optimal, rejected by the verifier), `qshell` (optimal, rejected by the verifier), `qship04l` (optimal, rejected by the verifier), `qship04s` (optimal, rejected by the verifier), `qship08l` (optimal, rejected by the verifier), `qship08s` (optimal, rejected by the verifier), `qship12l` (optimal, rejected by the verifier), `qsierra` (optimal, rejected by the verifier), `qstair` (optimal, rejected by the verifier), `qstandat` (optimal, rejected by the verifier), `stadat1` (unbounded), `stcqp2` (optimal, rejected by the verifier), `ubh1` (optimal, rejected by the verifier), `values` (optimal, rejected by the verifier), `yao` (solved (inaccurate - reached max_iters)), `zecevic2` (optimal, rejected by the verifier)
+- **SCS**, 73: `boyd2` (solved (inaccurate - reached time_limit_secs)), `cont-100` (optimal, rejected by the verifier), `cont-201` (optimal, rejected by the verifier), `cvxqp1l` (solved (inaccurate - reached time_limit_secs)), `cvxqp2m` (optimal, rejected by the verifier), `cvxqp3l` (optimal, rejected by the verifier), `cvxqp3s` (optimal, rejected by the verifier), `gouldqp2` (optimal, rejected by the verifier), `gouldqp3` (optimal, rejected by the verifier), `hues-mod` (optimal, rejected by the verifier), `huestis` (optimal, rejected by the verifier), `ksip` (optimal, rejected by the verifier), `laser` (infeasible (inaccurate - reached max_iters)), `liswet1` (optimal, rejected by the verifier), `liswet10` (optimal, rejected by the verifier), `liswet11` (optimal, rejected by the verifier), `liswet12` (solved (inaccurate - reached time_limit_secs)), `liswet2` (optimal, rejected by the verifier), `liswet3` (optimal, rejected by the verifier), `liswet4` (optimal, rejected by the verifier), `liswet5` (optimal, rejected by the verifier), `liswet6` (optimal, rejected by the verifier), `liswet7` (optimal, rejected by the verifier), `liswet8` (optimal, rejected by the verifier), `liswet9` (solved (inaccurate - reached time_limit_secs)), `lotschd` (optimal, rejected by the verifier), `mosarqp2` (optimal, rejected by the verifier), `powell20` (infeasible), `primalc1` (optimal, rejected by the verifier), `primalc8` (optimal, rejected by the verifier), `q25fv47` (optimal, rejected by the verifier), `qbandm` (optimal, rejected by the verifier), `qbeaconf` (optimal, rejected by the verifier), `qbore3d` (optimal, rejected by the verifier), `qbrandy` (optimal, rejected by the verifier), `qcapri` (solved (inaccurate - reached max_iters)), `qe226` (optimal, rejected by the verifier), `qetamacr` (solved (inaccurate - reached max_iters)), `qfffff80` (optimal, rejected by the verifier), `qforplan` (optimal, rejected by the verifier), `qgfrdxpn` (optimal, rejected by the verifier), `qgrow15` (unbounded), `qgrow22` (unbounded), `qgrow7` (unbounded (inaccurate - reached max_iters)), `qisrael` (optimal, rejected by the verifier), `qpcboei1` (optimal, rejected by the verifier), `qpcboei2` (optimal, rejected by the verifier), `qpcstair` (optimal, rejected by the verifier), `qpilotno` (optimal, rejected by the verifier), `qscagr25` (optimal, rejected by the verifier), `qscagr7` (optimal, rejected by the verifier), `qscfxm1` (optimal, rejected by the verifier), `qscfxm2` (solved (inaccurate - reached max_iters)), `qscfxm3` (optimal, rejected by the verifier), `qscsd6` (optimal, rejected by the verifier), `qsctap2` (optimal, rejected by the verifier), `qseba` (optimal, rejected by the verifier), `qshare1b` (optimal, rejected by the verifier), `qshell` (optimal, rejected by the verifier), `qship04l` (optimal, rejected by the verifier), `qship04s` (optimal, rejected by the verifier), `qship08l` (optimal, rejected by the verifier), `qship08s` (optimal, rejected by the verifier), `qship12l` (optimal, rejected by the verifier), `qsierra` (optimal, rejected by the verifier), `qstair` (optimal, rejected by the verifier), `qstandat` (optimal, rejected by the verifier), `stadat1` (unbounded), `stcqp2` (optimal, rejected by the verifier), `ubh1` (optimal, rejected by the verifier), `values` (optimal, rejected by the verifier), `yao` (solved (inaccurate - reached max_iters)), `zecevic2` (optimal, rejected by the verifier)
 
 What the verifier rejected:
 
@@ -4362,22 +4354,22 @@ shifted geometric mean. Produced by `python bench/runners/compare.py --suite ref
 | 10 | crude procurement lot-sizing MILP | Wagner and Whitin, Management Science 5 (1958); Pochet and Wolsey (2006) ch. 7 | medium | 360 | 540 | 180 | 0 | `e01938dc0254` | 85810.3 | exact, Wagner-Whitin recursion |
 | 10 | crude procurement lot-sizing MILP | Wagner and Whitin, Management Science 5 (1958); Pochet and Wolsey (2006) ch. 7 | large | 1800 | 2700 | 900 | 0 | `266a6ee08f73` | 434744 | exact, Wagner-Whitin recursion |
 
-Source CSV: `bench/results/head-to-head-refinery-8d4b07b3.csv`  
-Commit `8d4b07b3` · machine `shared laptop (other applications open; timings indicative only); Intel64 Family 6 Model 140 Stepping 1, GenuineIntel; 8 cores; unknown RAM; Windows-AMD64`  
+Source CSV: `bench/results/head-to-head-refinery-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`  
 30 instances · time limit 600 s · 1 thread per solver · every solver a separate process · **a shared laptop, so the times are indicative; the counts are the result**
 
 | solver | version | runs | solved | matched | verified | checked on | SGM time, shift 10 s |
 |---|---|---:|---:|---:|---:|---|---:|
-| SANKHYA | 8d4b07b3 | 30 | 26 | 26 | 26 | primal+dual | 9.525 s |
-| HiGHS | 1.15.1 | 30 | 30 | 30 | 30 | primal+dual, primal-only | 1.925 s |
-| SCIP | 10.0.2 | 30 | 30 | 30 | 30 | primal-only | 4.024 s |
+| SANKHYA | 1fc8526b | 30 | 29 | 29 | 29 | primal+dual | 5.424 s |
+| HiGHS | 1.16.0 | 30 | 30 | 30 | 30 | primal+dual, primal-only | 0.917 s |
+| SCIP | 10.0.2 | 30 | 30 | 30 | 30 | primal-only | 2.303 s |
 
 **Instance by instance, SANKHYA against each rival:**
 
 | against | instances compared | SANKHYA faster | tie | rival faster | median of SANKHYA's time over the rival's, floored | the same, clocks as recorded |
 |---|---:|---:|---:|---:|---:|---:|
-| HiGHS | 30 | 5 | 17 | 8 | 1.00x | 0.69x |
-| SCIP | 30 | 5 | 18 | 7 | 1.00x | 0.35x |
+| HiGHS | 30 | 3 | 20 | 7 | 1.00x | 0.81x |
+| SCIP | 30 | 5 | 19 | 6 | 1.00x | 0.42x |
 
 *A tie is two times within 10% of each other, or both under 0.1 s (the coarsest clock here cannot tell those apart). A run that did not count loses to one that did, and an instance on which neither counted is left out. Both medians are over the instances both solvers counted on, and above 1x SANKHYA is the slower one: the first floors each time at 0.1 s as the profile below does, the second takes each solver's clock as recorded, which on instances of a few milliseconds is a ratio of start-up costs and, for a solver that prints 0.0, is left out.*
 
@@ -4387,40 +4379,40 @@ Commit `8d4b07b3` · machine `shared laptop (other applications open; timings in
 
 | instance | kind | reference | SANKHYA | HiGHS | SCIP |
 |---|---|---:|---|---|---|
-| `crude_blend_large` | lp | 146636 | 146636, gap 2.0e-16, verified, 0.27 s | 146636, gap 2.0e-16, verified, 0.88 s | 146636, gap 4.0e-16, verified, 2.00 s |
-| `crude_blend_medium` | lp | -1769.64 | -1769.64, gap 3.9e-16, verified, 0.00 s | -1769.64, gap 1.3e-16, verified, 0.01 s | -1769.64, gap 9.0e-16, verified, 0.00 s |
-| `crude_blend_small` | lp | 12.129 | 12.129, gap 3.1e-15, verified, 0.00 s | 12.129, gap 1.9e-15, verified, 0.00 s | 12.129, gap 1.9e-15, verified, 0.00 s |
-| `distribution_large` | lp | -632238 | -632238, gap 1.8e-16, verified, 0.18 s | -632238, gap 0.0e+00, verified, 0.18 s | -632238, gap 0.0e+00, verified, 1.00 s |
-| `distribution_medium` | lp | -41552 | -41552, gap 0.0e+00, verified, 0.01 s | -41552, gap 0.0e+00, verified, 0.01 s | -41552, gap 0.0e+00, verified, 0.00 s |
+| `crude_blend_large` | lp | 146636 | 146636, gap 2.0e-16, verified, 0.11 s | 146636, gap 4.0e-16, verified, 0.35 s | 146636, gap 0.0e+00, verified, 0.67 s |
+| `crude_blend_medium` | lp | -1769.64 | -1769.64, gap 3.9e-16, verified, 0.00 s | -1769.64, gap 1.3e-16, verified, 0.00 s | -1769.64, gap 1.2e-15, verified, 0.00 s |
+| `crude_blend_small` | lp | 12.129 | 12.129, gap 2.5e-15, verified, 0.00 s | 12.129, gap 1.6e-15, verified, 0.00 s | 12.129, gap 1.6e-15, verified, 0.00 s |
+| `distribution_large` | lp | -632238 | -632238, gap 0.0e+00, verified, 0.10 s | -632238, gap 0.0e+00, verified, 0.06 s | -632238, gap 0.0e+00, verified, 0.43 s |
+| `distribution_medium` | lp | -41552 | -41552, gap 0.0e+00, verified, 0.00 s | -41552, gap 0.0e+00, verified, 0.00 s | -41552, gap 0.0e+00, verified, 0.01 s |
 | `distribution_small` | lp | -1943 | -1943, gap 2.3e-16, verified, 0.00 s | -1943, gap 0.0e+00, verified, 0.00 s | -1943, gap 0.0e+00, verified, 0.00 s |
-| `haverly_discrete_large` | mip | -10300 | -10300, gap 1.8e-16, verified, 0.02 s | -10300, gap 0.0e+00, verified, 0.04 s | -10300, gap 5.3e-16, verified, 0.00 s |
-| `haverly_discrete_medium` | mip | -2504.29 | -2504.29, gap 0.0e+00, verified, 0.00 s | -2504.29, gap 0.0e+00, verified, 0.09 s | -2504.29, gap 1.8e-16, verified, 0.00 s |
-| `haverly_discrete_small` | mip | -400 | -400, gap 5.7e-16, verified, 0.00 s | -400, gap 5.7e-16, verified, 0.02 s | -400, gap 2.3e-15, verified, 0.00 s |
-| `haverly_mccormick_large` | lp | -10300 | -10300, gap 1.8e-16, verified, 0.00 s | -10300, gap 0.0e+00, verified, 0.21 s | -10300, gap 0.0e+00, verified, 0.00 s |
-| `haverly_mccormick_medium` | lp | -4221.43 | -4221.43, gap 4.3e-16, verified, 0.00 s | -4221.43, gap 2.2e-16, verified, 0.00 s | -4221.43, gap 0.0e+00, verified, 0.00 s |
-| `haverly_mccormick_small` | lp | -600 | -600, gap 7.6e-16, verified, 0.00 s | -600, gap 0.0e+00, verified, 0.00 s | -600, gap 0.0e+00, verified, 0.00 s |
-| `lot_sizing_large` | mip | 434744 | feasible, 600.02 s | 434744, gap 6.7e-16, verified, 1.95 s | 434744, gap 6.7e-16, verified, 1.00 s |
-| `lot_sizing_medium` | mip | 85810.3 | feasible, 600.37 s | 85810.3, gap 5.1e-16, verified, 0.24 s | 85810.3, gap 5.1e-16, verified, 0.00 s |
-| `lot_sizing_small` | mip | 18739.9 | 18739.9, gap 1.9e-16, verified, 0.05 s | 18739.9, gap 3.9e-16, verified, 0.04 s | 18739.9, gap 3.9e-16, verified, 0.00 s |
-| `multi_period_large` | lp | -487485 | -487485, gap 1.2e-16, verified, 0.57 s | -487485, gap 2.4e-16, verified, 0.44 s | -487485, gap 3.6e-16, verified, 1.00 s |
-| `multi_period_medium` | lp | -70480.5 | -70480.5, gap 4.1e-16, verified, 0.02 s | -70480.5, gap 4.1e-16, verified, 0.02 s | -70480.5, gap 6.2e-16, verified, 0.00 s |
-| `multi_period_small` | lp | -27270.1 | -27270.1, gap 0.0e+00, verified, 0.00 s | -27270.1, gap 0.0e+00, verified, 0.01 s | -27270.1, gap 1.3e-16, verified, 0.00 s |
-| `product_blend_large` | lp | -1.48322e+07 | -1.48322e+07, gap 8.8e-16, verified, 2.77 s | -1.48322e+07, gap 1.3e-16, verified, 3.35 s | -1.48322e+07, gap 1.1e-15, verified, 8.00 s |
-| `product_blend_medium` | lp | -734959 | -734959, gap 1.6e-16, verified, 0.02 s | -734959, gap 3.2e-16, verified, 0.03 s | -734959, gap 1.6e-16, verified, 0.00 s |
-| `product_blend_small` | lp | -18714 | -18714, gap 1.9e-16, verified, 0.00 s | -18714, gap 1.9e-16, verified, 0.00 s | -18714, gap 0.0e+00, verified, 0.00 s |
-| `two_stage_large` | lp | -79599.2 | -79599.2, gap 7.3e-16, verified, 1.70 s | -79599.2, gap 1.6e-15, verified, 0.89 s | -79599.2, gap 2.0e-15, verified, 1.00 s |
-| `two_stage_medium` | lp | -14140.5 | -14140.5, gap 3.9e-16, verified, 0.03 s | -14140.5, gap 7.7e-16, verified, 0.02 s | -14140.5, gap 9.0e-16, verified, 0.00 s |
-| `two_stage_small` | lp | -138.525 | -138.525, gap 2.1e-16, verified, 0.00 s | -138.525, gap 2.1e-16, verified, 0.00 s | -138.525, gap 2.1e-16, verified, 0.00 s |
-| `unit_modes_large` | mip | -489245 | feasible, 600.01 s | -489245, gap 5.9e-16, verified, 62.41 s | -489245, gap 2.4e-16, verified, 550.00 s |
-| `unit_modes_medium` | mip | -212991 | -212991, gap 1.2e-14, verified, 3.70 s | -212991, gap 1.2e-14, verified, 7.15 s | -212991, gap 1.2e-14, verified, 138.00 s |
-| `unit_modes_small` | mip | -37204.6 | -37204.6, gap 2.0e-16, verified, 0.02 s | -37204.6, gap 2.0e-16, verified, 0.16 s | -37204.6, gap 2.0e-16, verified, 0.00 s |
-| `unloading_large` | mip | 3126.6 | feasible, 600.00 s | 3126.6, gap 2.9e-16, verified, 24.14 s | 3126.6, gap 2.9e-16, verified, 26.00 s |
-| `unloading_medium` | mip | 1250.6 | 1250.6, gap 1.8e-16, verified, 150.49 s | 1250.6, gap 1.8e-16, verified, 11.03 s | 1250.6, gap 3.6e-16, verified, 17.00 s |
-| `unloading_small` | mip | 1142.4 | 1142.4, gap 2.0e-16, verified, 0.21 s | 1142.4, gap 2.0e-16, verified, 0.03 s | 1142.4, gap 0.0e+00, verified, 0.00 s |
+| `haverly_discrete_large` | mip | -10300 | -10300, gap 1.8e-16, verified, 0.01 s | -10300, gap 0.0e+00, verified, 0.01 s | -10300, gap 3.5e-16, verified, 0.01 s |
+| `haverly_discrete_medium` | mip | -2504.29 | -2504.29, gap 3.6e-16, verified, 0.00 s | -2504.29, gap 0.0e+00, verified, 0.01 s | -2504.29, gap 1.8e-16, verified, 0.00 s |
+| `haverly_discrete_small` | mip | -400 | -400, gap 5.7e-16, verified, 0.00 s | -400, gap 5.7e-16, verified, 0.00 s | -400, gap 3.0e-15, verified, 0.00 s |
+| `haverly_mccormick_large` | lp | -10300 | -10300, gap 0.0e+00, verified, 0.00 s | -10300, gap 0.0e+00, verified, 0.00 s | -10300, gap 0.0e+00, verified, 0.00 s |
+| `haverly_mccormick_medium` | lp | -4221.43 | -4221.43, gap 2.2e-16, verified, 0.00 s | -4221.43, gap 4.3e-16, verified, 0.00 s | -4221.43, gap 0.0e+00, verified, 0.00 s |
+| `haverly_mccormick_small` | lp | -600 | -600, gap 7.6e-16, verified, 0.00 s | -600, gap 1.9e-16, verified, 0.00 s | -600, gap 0.0e+00, verified, 0.00 s |
+| `lot_sizing_large` | mip | 434744 | feasible, 600.00 s | 434768, gap 5.5e-05, verified, 0.78 s | 434744, gap 0.0e+00, verified, 0.54 s |
+| `lot_sizing_medium` | mip | 85810.3 | 85810.3, gap 0.0e+00, verified, 0.42 s | 85810.3, gap 0.0e+00, verified, 0.11 s | 85810.3, gap 0.0e+00, verified, 0.06 s |
+| `lot_sizing_small` | mip | 18739.9 | 18739.9, gap 1.9e-16, verified, 0.02 s | 18739.9, gap 1.9e-16, verified, 0.02 s | 18739.9, gap 1.9e-16, verified, 0.01 s |
+| `multi_period_large` | lp | -487485 | -487485, gap 0.0e+00, verified, 0.34 s | -487485, gap 0.0e+00, verified, 0.28 s | -487485, gap 0.0e+00, verified, 0.47 s |
+| `multi_period_medium` | lp | -70480.5 | -70480.5, gap 0.0e+00, verified, 0.01 s | -70480.5, gap 0.0e+00, verified, 0.01 s | -70480.5, gap 0.0e+00, verified, 0.04 s |
+| `multi_period_small` | lp | -27270.1 | -27270.1, gap 0.0e+00, verified, 0.00 s | -27270.1, gap 0.0e+00, verified, 0.00 s | -27270.1, gap 0.0e+00, verified, 0.01 s |
+| `product_blend_large` | lp | -1.48322e+07 | -1.48322e+07, gap 0.0e+00, verified, 1.92 s | -1.48322e+07, gap 0.0e+00, verified, 2.31 s | -1.48322e+07, gap 0.0e+00, verified, 3.77 s |
+| `product_blend_medium` | lp | -734959 | -734959, gap 0.0e+00, verified, 0.01 s | -734959, gap 0.0e+00, verified, 0.01 s | -734959, gap 0.0e+00, verified, 0.04 s |
+| `product_blend_small` | lp | -18714 | -18714, gap 0.0e+00, verified, 0.00 s | -18714, gap 0.0e+00, verified, 0.00 s | -18714, gap 0.0e+00, verified, 0.00 s |
+| `two_stage_large` | lp | -79599.2 | -79599.2, gap 0.0e+00, verified, 0.75 s | -79599.2, gap 0.0e+00, verified, 0.68 s | -79599.2, gap 0.0e+00, verified, 0.52 s |
+| `two_stage_medium` | lp | -14140.5 | -14140.5, gap 1.3e-16, verified, 0.01 s | -14140.5, gap 1.3e-16, verified, 0.01 s | -14140.5, gap 1.3e-16, verified, 0.02 s |
+| `two_stage_small` | lp | -138.525 | -138.525, gap 2.1e-16, verified, 0.00 s | -138.525, gap 2.1e-16, verified, 0.00 s | -138.525, gap 0.0e+00, verified, 0.00 s |
+| `unit_modes_large` | mip | -489245 | -489245, gap 0.0e+00, verified, 269.84 s | -489245, gap 0.0e+00, verified, 13.09 s | -489245, gap 0.0e+00, verified, 115.64 s |
+| `unit_modes_medium` | mip | -212991 | -212991, gap 1.2e-14, verified, 2.34 s | -212991, gap 2.3e-14, verified, 3.53 s | -212991, gap 1.2e-14, verified, 50.30 s |
+| `unit_modes_small` | mip | -37204.6 | -37204.6, gap 2.0e-16, verified, 0.02 s | -37204.6, gap 0.0e+00, verified, 0.08 s | -37204.6, gap 0.0e+00, verified, 0.03 s |
+| `unloading_large` | mip | 3126.6 | 3126.6, gap 1.5e-16, verified, 144.20 s | 3126.6, gap 1.5e-16, verified, 9.74 s | 3126.6, gap 0.0e+00, verified, 13.87 s |
+| `unloading_medium` | mip | 1250.6 | 1250.6, gap 7.3e-16, verified, 85.53 s | 1250.6, gap 3.6e-16, verified, 4.46 s | 1250.6, gap 5.5e-16, verified, 5.21 s |
+| `unloading_small` | mip | 1142.4 | 1142.4, gap 2.0e-16, verified, 0.02 s | 1142.4, gap 0.0e+00, verified, 0.01 s | 1142.4, gap 0.0e+00, verified, 0.01 s |
 
 Every run that did not count, by solver:
 
-- **SANKHYA**, 4: `lot_sizing_large` (feasible), `lot_sizing_medium` (feasible), `unit_modes_large` (feasible), `unloading_large` (feasible)
+- **SANKHYA**, 1: `lot_sizing_large` (feasible)
 
 
 ## 4d. The refinery model with convex cost curves, at 13k, 110k and 1M columns, against HiGHS's QP solver
@@ -4435,20 +4427,20 @@ HiGHS's QP solver, every answer checked against an optimum known exactly. Produc
 
 **The model.** `bench/runners/generate_refinery_lp.py`'s T-period refinery (#211) - crude purchases, CDU throughput, crude and product tanks, yields, unit capacities, quality budgets and delivery commitments - with convex cost curves: every purchase column `BUY[k,t]` and throughput column `RUN[k,t]` carries `q_j x_j^2 / 2`, `q_j` a hundredth in [0.01, 0.09], so the Hessian is diagonal, positive on those columns and zero elsewhere. The optimum is exact by construction: the LP generator's plan, tight set and multipliers are kept and the linear prices re-derived as `c = d + A'y - Q x*`, every KKT condition of the QP re-checked in rational arithmetic before the file is written (`bench/refinery/refinery_qp.py`). Generated where the comparison runs by `python bench/refinery/generate.py --qp` (seed 1) and not committed - the largest file is about 120 MB - so the generator and its seed are the record and the CSV carries the sha256 of every file each solver read. Graded as section 4a: `matched` within 1e-6 relative of the constructed optimum at the solver's own point, `verified` by `tools/verify_solution.py`; 600 s, one thread, each solver a separate process.
 
-Source CSV: `bench/results/head-to-head-refinery-qp-90d952a.csv`  
-Commit `90d952a` · machine `github-actions ubuntu-24.04; AMD EPYC 7763 64-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`  
+Source CSV: `bench/results/head-to-head-refinery-qp-1fc8526b.csv`  
+Commit `1fc8526b` · machine `github-actions ubuntu-24.04; AMD EPYC 9V74 80-Core Processor; 4 cores; 16 GiB RAM; Linux-x86_64`  
 time limit 600 s · 1 thread per solver
 
 | instance | rows | columns | sha256 | optimum | SANKHYA, interior point (default) | SANKHYA, Condat-Vu (first-order) | SANKHYA, Condat-Vu with `qp_relative_stop`, finished by the interior point | HiGHS QP |
 |---|---:|---:|---|---:|---|---|---|---|
-| `refinery_qp_13k` | 8,455 | 13,110 | `9c192adaf4e5` | -517917.97688 | optimal, 10.63 s, gap 1.7e-12, verified | optimal, 115.32 s, gap 2.1e-13, verified | optimal, 4.05 s, gap 1.7e-12, verified | **time_limit**, 600.01 s |
-| `refinery_qp_110k` | 71,200 | 110,400 | `c432e4bff11a` | -4109020.40198 | optimal, 104.22 s, gap 8.7e-13, verified | **time_limit**, 599.94 s | optimal, 44.43 s, gap 4.2e-13, verified | **not set**, 283.61 s |
-| `refinery_qp_1m` | 649,700 | 1,007,400 | `ad2ea54ef80a` | -38014387.6501 | **time_limit**, 602.23 s | **time_limit**, 599.34 s | **time_limit**, 599.30 s | **time_limit**, 600.56 s |
+| `refinery_qp_13k` | 8,455 | 13,110 | `9c192adaf4e5` | -517917.97688 | optimal, 9.07 s, gap 1.7e-12, verified | optimal, 70.80 s, gap 2.1e-13, verified | optimal, 3.34 s, gap 1.7e-12, verified | **time_limit**, 600.01 s |
+| `refinery_qp_110k` | 71,200 | 110,400 | `c432e4bff11a` | -4109020.40198 | optimal, 91.50 s, gap 8.7e-13, verified | **time_limit**, 599.94 s | optimal, 38.43 s, gap 4.2e-13, verified | **time_limit**, 626.39 s |
+| `refinery_qp_1m` | 649,700 | 1,007,400 | `ad2ea54ef80a` | -38014387.6501 | **time_limit**, 599.33 s | **time_limit**, 599.34 s | **time_limit**, 599.35 s | **hung**, no time |
 
 **Read per instance**, from the cells above:
 
-- `refinery_qp_13k`: SANKHYA optimal, matched and verified in 10.63 s; HiGHS's QP solver time_limit after 600 s, so no ratio is stated.
-- `refinery_qp_110k`: SANKHYA optimal, matched and verified in 104.22 s; HiGHS's QP solver not set after 284 s, so no ratio is stated.
+- `refinery_qp_13k`: SANKHYA optimal, matched and verified in 9.07 s; HiGHS's QP solver time_limit after 600 s, so no ratio is stated.
+- `refinery_qp_110k`: SANKHYA optimal, matched and verified in 91.50 s; HiGHS's QP solver time_limit after 626 s, so no ratio is stated.
 - `refinery_qp_1m`: neither SANKHYA's default engine nor HiGHS's QP solver produced a matched, verified answer within the limit.
 
 **The same suite at 1200 s**, every solver on the same longer limit, to record what the sizes that do not finish in 600 s need:
@@ -4479,12 +4471,12 @@ adapters read no certificate, where SANKHYA's and HiGHS's must pass the verifier
 
 | suite | instances | limit | SANKHYA | HiGHS | SCIP | CBC | GLPK | CSV | commit |
 |---|---:|---:|---|---|---|---|---|---|---|
-| Netlib LP | 94 | 120 s | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 90 / 0 | 94 / 94 / 93 / 0 | `bench/results/head-to-head-netlib-1659c8b.csv` | `1659c8b` |
-| MIPLIB 3 MILP | 65 | 60 s | 45 / 44 / 45 / 0 | 53 / 50 / 53 / 0 | 51 / 46 / 51 / 0 | 49 / 48 / 49 / 0 | 34 / 33 / 33 / 0 | `bench/results/head-to-head-miplib3-60s-5ce0630.csv` | `5ce0630` |
-| Stress set LP | 126 | 60 s | 117 / 117 / 118 / 0 | 116 / 28 / 42 / 86 | 97 / 27 / 23 / 69 | 126 / 59 / 55 / 24 | 126 / 45 / 40 / 60 | `bench/results/stress-1659c8b.csv` | `1659c8b` |
-| Maros-Meszaros QP | 138 | 60 s | 131 / 129 / 131 / 2 | 102 / 94 / 28 / 8 | 87 / 85 / 60 / 2 | no QP | no QP | `bench/results/head-to-head-maros-meszaros-partial-1659c8b.csv` | `1659c8b` |
+| Netlib LP | 94 | 120 s | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 94 / 0 | 94 / 94 / 90 / 0 | 94 / 94 / 93 / 0 | `bench/results/head-to-head-netlib-1fc8526b.csv` | `1fc8526b` |
+| MIPLIB 3 MILP | 65 | 60 s | 46 / 45 / 46 / 0 | 53 / 50 / 53 / 0 | 51 / 46 / 51 / 0 | 49 / 48 / 49 / 0 | 34 / 33 / 33 / 0 | `bench/results/head-to-head-miplib3-60s-1fc8526b.csv` | `1fc8526b` |
+| Stress set LP | 126 | 60 s | 118 / 118 / 119 / 0 | 116 / 28 / 41 / 86 | 97 / 27 / 23 / 69 | 126 / 59 / 55 / 24 | 126 / 45 / 40 / 60 | `bench/results/stress-1fc8526b.csv` | `1fc8526b` |
+| Maros-Meszaros QP | 138 | 60 s | 133 / 131 / 133 / 2 | 101 / 94 / 28 / 7 | 87 / 85 / 60 / 2 | no QP | no QP | `bench/results/head-to-head-maros-meszaros-partial-1fc8526b.csv` | `1fc8526b` |
 
-Netlib LP, matched and verified: SANKHYA 94, HiGHS 94, SCIP 94, GLPK 93, CBC 90. MIPLIB 3 MILP, matched and verified: HiGHS 50, CBC 48, SCIP 46, SANKHYA 44, GLPK 32. Stress set LP, graded correct: SANKHYA 117, CBC 59, GLPK 45, HiGHS 28, SCIP 27. Maros-Meszaros QP, matched and verified: SANKHYA 129, SCIP 58, HiGHS 28.
+Netlib LP, matched and verified: SANKHYA 94, HiGHS 94, SCIP 94, GLPK 93, CBC 90. MIPLIB 3 MILP, matched and verified: HiGHS 50, CBC 48, SCIP 46, SANKHYA 45, GLPK 32. Stress set LP, graded correct: SANKHYA 118, CBC 59, GLPK 45, HiGHS 28, SCIP 27. Maros-Meszaros QP, matched and verified: SANKHYA 131, SCIP 58, HiGHS 28.
 
 **HiGHS off its defaults, `qp_regularization_value = 0`** (same job, same files, not the HiGHS column above): at its defaults HiGHS solves a regularized QP (`qp_regularization_value = 1e-7` in its manual) and its point misses the stationarity of the QP as stated by 1e-7 |x_j|; with the regularization off it reads **106 / 103 / 84 / 3**, 84 matched and verified, of 138; not optimal: 1 `crashed`, 11 `solve error`, 20 `time_limit`.
 
@@ -4497,9 +4489,8 @@ Versions, as each solver reported them in those runs: HiGHS 1.16.0, SCIP 10.0.2,
 - Maros-Meszaros QP, HiGHS, QP regularization 0 on `dpklo1`: optimal; [FAIL] row activity                worst violation 3.653e+01 (3.653e+01 relative to the row's terms) on 53
 - Maros-Meszaros QP, SCIP on `dualc1`: optimal; relative gap 6.75066400474483e-06
 - Maros-Meszaros QP, HiGHS on `gouldqp2`: optimal; [FAIL] strong duality              primal 1.882025166267e-04  dual 1.595588328168e-04  gap 2.864e-05 (relative 2.864e-05), 8.526e-06 of it from per-item violations accepted above
-- Maros-Meszaros QP, SANKHYA on `hues-mod`: optimal; relative gap 6.493285498031229e-06
+- Maros-Meszaros QP, SANKHYA on `hues-mod`: optimal; relative gap 6.4932854999567374e-06
 - Maros-Meszaros QP, SANKHYA on `liswet8`: optimal; relative gap 0.9000000000342703
-- Maros-Meszaros QP, HiGHS on `liswet8`: optimal; [FAIL] dual feasibility (columns)  worst 5.955e-04 (5.955e-04 relative) on C---9549; [FAIL] complementary slackness     worst /multiplier/ * slack = 5.955e-04 relative to its magnitudes on C---9549
 - Maros-Meszaros QP, HiGHS, QP regularization 0 on `liswet8`: optimal; [FAIL] dual feasibility (columns)  worst 3.624e-03 (3.624e-03 relative) on C---9662; [FAIL] complementary slackness     worst /multiplier/ * slack = 3.624e-03 relative to its magnitudes on C---9662
 - Maros-Meszaros QP, HiGHS on `primalc8`: optimal; [FAIL] dual feasibility (columns)  worst 3.311e-03 (3.311e-03 relative) on C------1; [FAIL] complementary slackness     worst /multiplier/ * slack = 1.096e+02 relative to its magnitudes on C------1
 - Maros-Meszaros QP, HiGHS on `qbore3d`: optimal; [FAIL] dual feasibility (columns)  worst 8.437e-04 (8.437e-04 relative) on IUT.KWXI; [FAIL] complementary slackness     worst /multiplier/ * slack = 7.118e+00 relative to its magnitudes on IUT.KWXI
@@ -4629,22 +4620,22 @@ Versions, as each solver reported them in those runs: HiGHS 1.16.0, SCIP 10.0.2,
 - Maros-Meszaros QP, SCIP on `tame`: optimal; [FAIL] objective           recomputed 5.187246390146e-23, solver said -9.985476434923e-09, difference 9.985e-09
 - Maros-Meszaros QP, SCIP on `zecevic2`: optimal; [FAIL] objective           recomputed -4.125000039990e+00, solver said -4.125000049982e+00, difference 9.992e-09
 
-**MIPLIB 3 in detail** (`bench/results/head-to-head-miplib3-60s-5ce0630.csv`, machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`). Every solver stops at a relative gap of 0.0001, SANKHYA's default and HiGHS's, set explicitly for SCIP, CBC and GLPK; everything else is each solver's default. SANKHYA runs once, at its default seed, where section 2a reports the best of three seeds. The time is the shifted geometric mean of each solver's own clock (shift 10 s), a run that is not proved, matched and verified charged the 60 s limit.
+**MIPLIB 3 in detail** (`bench/results/head-to-head-miplib3-60s-1fc8526b.csv`, machine `github-actions ubuntu-24.04; Intel(R) Xeon(R) 6975P-C; 4 cores; 15 GiB RAM; Linux-x86_64`). Every solver stops at a relative gap of 0.0001, SANKHYA's default and HiGHS's, set explicitly for SCIP, CBC and GLPK; everything else is each solver's default. SANKHYA runs once, at its default seed, where section 2a reports the best of three seeds. The time is the shifted geometric mean of each solver's own clock (shift 10 s), a run that is not proved, matched and verified charged the 60 s limit.
 
 | solver | version | proved | matched | proved, matched and verified | wrong | not proved, and how | SGM time |
 |---|---|---:|---:|---:|---:|---|---:|
-| SANKHYA | 5ce0630 | 45 | 44 | 44 | 0 | 19 feasible, 1 time_limit | 13.19 s |
-| HiGHS | 1.16.0 | 53 | 50 | 50 | 0 | 12 time_limit | 9.88 s |
-| SCIP | 10.0.2 | 51 | 46 | 46 | 0 | 14 time_limit | 12.12 s |
-| CBC | 2.10.11 | 49 | 48 | 48 | 0 | 16 time_limit | 9.46 s |
+| SANKHYA | 1fc8526b | 46 | 45 | 45 | 0 | 18 feasible, 1 time_limit | 12.97 s |
+| HiGHS | 1.16.0 | 53 | 50 | 50 | 0 | 12 time_limit | 9.86 s |
+| SCIP | 10.0.2 | 51 | 46 | 46 | 0 | 14 time_limit | 12.09 s |
+| CBC | 2.10.11 | 49 | 48 | 48 | 0 | 16 time_limit | 9.45 s |
 | GLPK | 5.0 | 34 | 33 | 32 | 0 | 31 time_limit | 21.45 s |
 
 Instance by instance, proved, matched and verified:
 
-- HiGHS and not SANKHYA (7): `10teams`, `air05`, `mod011`, `noswot`, `nw04`, `p2756`, `rout`. SANKHYA and not HiGHS (1): `bell5`.
-- SCIP and not SANKHYA (6): `10teams`, `air05`, `noswot`, `nw04`, `p2756`, `rout`. SANKHYA and not SCIP (4): `gesa2_o`, `gesa3`, `gesa3_o`, `misc06`.
-- CBC and not SANKHYA (7): `10teams`, `air05`, `mas76`, `mod011`, `nw04`, `p2756`, `pk1`. SANKHYA and not CBC (3): `air04`, `qiu`, `set1ch`.
-- GLPK and not SANKHYA (1): `nw04`. SANKHYA and not GLPK (13): `air04`, `dsbmip`, `gesa2`, `gesa2_o`, `gt2`, `mitre`, `modglob`, `pp08a`, `pp08aCUTS`, `qiu`, `set1ch`, `vpm1`, `vpm2`.
+- HiGHS and not SANKHYA (6): `10teams`, `mod011`, `noswot`, `nw04`, `p2756`, `rout`. SANKHYA and not HiGHS (1): `bell5`.
+- SCIP and not SANKHYA (5): `10teams`, `noswot`, `nw04`, `p2756`, `rout`. SANKHYA and not SCIP (4): `gesa2_o`, `gesa3`, `gesa3_o`, `misc06`.
+- CBC and not SANKHYA (6): `10teams`, `mas76`, `mod011`, `nw04`, `p2756`, `pk1`. SANKHYA and not CBC (3): `air04`, `qiu`, `set1ch`.
+- GLPK and not SANKHYA (1): `nw04`. SANKHYA and not GLPK (14): `air04`, `air05`, `dsbmip`, `gesa2`, `gesa2_o`, `gt2`, `mitre`, `modglob`, `pp08a`, `pp08aCUTS`, `qiu`, `set1ch`, `vpm1`, `vpm2`.
 
 ---
 
@@ -4722,31 +4713,30 @@ row of the file as written and most of its certificates failing to prove the fil
 (each failing check is named below); Klee-Minty from n = 30, whose last right-hand sides
 reach 5^29 > 1e20, comes back unbounded.
 
-Measured on SANKHYA commit `1659c8b` against HiGHS 1.16.0 (highspy, separate process) and cbc-clp 1.17.9, glpk 5.0, scip 10.0.2 (bench/runners/rivals.py; an `infeasible` or `unbounded` from one of these is graded on the status alone), machine `github-actions ubuntu-24.04 4 vCPU Intel(R) Xeon(R) 6975P-C 15 GiB RAM`, 126 instances. Source: `stress-1659c8b.csv`.
+Measured on SANKHYA commit `1fc8526b` against HiGHS 1.16.0 (highspy, separate process) and cbc-clp 1.17.9, glpk 5.0, scip 10.0.2 (bench/runners/rivals.py; an `infeasible` or `unbounded` from one of these is graded on the status alone), machine `github-actions ubuntu-24.04 4 vCPU AMD EPYC 7763 64-Core Processor 15 GiB RAM`, 126 instances. Source: `stress-1fc8526b.csv`.
 
 | family | instances | sankhya correct / wrong / failed | cbc-clp correct / wrong / failed | glpk correct / wrong / failed | highs correct / wrong / failed | scip correct / wrong / failed |
 |---|---|---|---|---|---|---|
 | `degenerate` | 5 | 5 / 0 / 0 | 5 / 0 / 0 | 5 / 0 / 0 | 5 / 0 / 0 | 5 / 0 / 0 |
 | `klee_minty` | 7 | 7 / 0 / 0 | 4 / 3 / 0 | 6 / 1 / 0 | 4 / 3 / 0 | 4 / 3 / 0 |
 | `near_singular` | 8 | 8 / 0 / 0 | 7 / 1 / 0 | 8 / 0 / 0 | 8 / 0 / 0 | 6 / 0 / 2 |
-| `scaled_netlib` | 94 | 85 / 0 / 9 | 35 / 59 / 0 | 14 / 80 / 0 | 0 / 84 / 10 | 0 / 67 / 27 |
+| `scaled_netlib` | 94 | 86 / 0 / 8 | 35 / 59 / 0 | 14 / 80 / 0 | 0 / 84 / 10 | 0 / 67 / 27 |
 | `thin_infeasible` | 8 | 8 / 0 / 0 | 4 / 4 / 0 | 8 / 0 / 0 | 8 / 0 / 0 | 8 / 0 / 0 |
 | `unbounded` | 4 | 4 / 0 / 0 | 4 / 0 / 0 | 4 / 0 / 0 | 3 / 1 / 0 | 4 / 0 / 0 |
-| **all** | 126 | 117 / 0 / 9 | 59 / 67 / 0 | 45 / 81 / 0 | 28 / 88 / 10 | 27 / 70 / 29 |
+| **all** | 126 | 118 / 0 / 8 | 59 / 67 / 0 | 45 / 81 / 0 | 28 / 88 / 10 | 27 / 70 / 29 |
 
 **Reported `optimal` and wrong**, the headline count (#750): sankhya **0**, cbc-clp **64**, glpk **71**, highs **30**, scip **17**.
 
-**sankhya, failed** (9):
+**sankhya, failed** (8):
 
-- `scaled_bnl2`: no verdict: time_limit (time limit 59.9986s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
-- `scaled_d2q06c`: no verdict: time_limit (time limit 59.9976s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
-- `scaled_dfl001`: no verdict: time_limit (time limit 59.9961s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
-- `scaled_perold`: no verdict: time_limit (time limit 59.9993s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
-- `scaled_pilot`: no verdict: time_limit (time limit 59.9962s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
-- `scaled_pilot.ja`: no verdict: time_limit (time limit 59.9984s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
-- `scaled_pilot.we`: no verdict: numerical_error (phase 1 diverged: the largest bound violation grew to 2.959e+07 from a least of 1.841e-03, which cannot happen on faithf)
-- `scaled_pilot87`: no verdict: time_limit (time limit 59.9927s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
-- `scaled_stair`: no verdict: time_limit (time limit 59.9997s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
+- `scaled_d2q06c`: no verdict: time_limit (time limit 59.9968s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
+- `scaled_dfl001`: no verdict: time_limit (time limit 59.9949s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
+- `scaled_perold`: no verdict: time_limit (stopped at the time limit of 59.9992s after 60.00s, 139462 iterations, 0 nodes; route: the scaled attempt returned time_)
+- `scaled_pilot`: no verdict: time_limit (time limit 59.9952s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
+- `scaled_pilot.ja`: no verdict: time_limit (time limit 59.9981s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
+- `scaled_pilot.we`: no verdict: time_limit (time limit 59.8417s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned nume)
+- `scaled_pilot87`: no verdict: time_limit (time limit 59.9904s reached inside the basis factorization, which was abandoned; route: the scaled attempt returned time)
+- `scaled_stair`: no verdict: numerical_error (phase 2 lost primal feasibility 21 times in a row after the same pivot (column 253 entering, variable 533 leaving), by 5)
 
 **cbc-clp, wrong** (67):
 
@@ -4911,12 +4901,12 @@ Measured on SANKHYA commit `1659c8b` against HiGHS 1.16.0 (highspy, separate pro
 - `scaled_80bau3b`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C1807
 - `scaled_adlittle`: optimal, verifier rejects: [FAIL] row activity                      worst violation 4.385e-02 (4.385e-02 relative to the row's terms) on R27; [FAIL] activity agreement                max /ours - solver's/ = 4.385e-02; [F
 - `scaled_afiro`: optimal, verifier rejects: [FAIL] row activity                      worst violation 2.043e-02 (2.043e-02 relative to the row's terms) on R4; [FAIL] activity agreement                max /ours - solver's/ = 2.043e-02; [FA
-- `scaled_agg`: infeasible, verifier rejects: [FAIL] certificate uses only real bounds  1 lean on an infinite bound: R450
+- `scaled_agg`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C119
 - `scaled_agg2`: optimal, verifier rejects: [FAIL] row activity                      worst violation 7.601e+01 (1.977e+00 relative to the row's terms) on R438; [FAIL] activity agreement                max /ours - solver's/ = 1.850e+02; [
 - `scaled_agg3`: optimal, verifier rejects: [FAIL] row activity                      worst violation 2.556e+00 (1.094e+00 relative to the row's terms) on R503; [FAIL] activity agreement                max /ours - solver's/ = 2.279e+02; [
 - `scaled_bandm`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C278
 - `scaled_beaconfd`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C51
-- `scaled_blend`: unbounded on an instance that is optimal
+- `scaled_blend`: unbounded, verifier rejects: [FAIL] ray respects the row bounds     2 would be crossed: R3, R64
 - `scaled_bnl1`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C4
 - `scaled_bnl2`: infeasible on an instance that is optimal
 - `scaled_boeing1`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C33
@@ -4949,12 +4939,12 @@ Measured on SANKHYA commit `1659c8b` against HiGHS 1.16.0 (highspy, separate pro
 - `scaled_israel`: optimal, verifier rejects: [FAIL] row activity                      worst violation 9.693e+00 (1.000e+00 relative to the row's terms) on R0; [FAIL] activity agreement                max /ours - solver's/ = 9.693e+00; [FA
 - `scaled_kb2`: optimal, verifier rejects: [FAIL] row activity                      worst violation 1.869e-04 (1.869e-04 relative to the row's terms) on R5; [FAIL] activity agreement                max /ours - solver's/ = 1.869e-04; [FA
 - `scaled_lotfi`: optimal, verifier rejects: [FAIL] row activity                      worst violation 2.753e-01 (1.901e-01 relative to the row's terms) on R138; [FAIL] activity agreement                max /ours - solver's/ = 2.753e-01; [
-- `scaled_maros`: unbounded, verifier rejects: [FAIL] row activity                    worst violation 3.015e+00 (1.015e+00 relative to the row's terms) on R570; [FAIL] activity agreement              max /ours - solver's/ = 3.956e+01
+- `scaled_maros`: unbounded, verifier rejects: [FAIL] row activity                    worst violation 3.015e+00 (1.015e+00 relative to the row's terms) on R570; [FAIL] activity agreement              max /ours - solver's/ = 3.956e+01; [FA
 - `scaled_maros-r7`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C5945
 - `scaled_modszk1`: optimal, verifier rejects: [FAIL] row activity                      worst violation 1.454e+00 (1.000e+00 relative to the row's terms) on R685; [FAIL] activity agreement                max /ours - solver's/ = 1.454e+00; [
 - `scaled_nesm`: infeasible, verifier rejects: [FAIL] infeasibility proof                the rows aggregate to at least 7.379150390625e-02, the column bounds allow at most 1.020935039062e-01, a contradiction of -2.830e-02
-- `scaled_pilot`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C82
-- `scaled_pilot.we`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C2014
+- `scaled_pilot`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         13 unbounded in the direction used, so the aggregate proves nothing: C75, C82, C88, C90, C92
+- `scaled_pilot.we`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         3 unbounded in the direction used, so the aggregate proves nothing: C1785, C1957, C2014
 - `scaled_pilot4`: infeasible on an instance that is optimal
 - `scaled_pilot87`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C449
 - `scaled_recipe`: infeasible, verifier rejects: [FAIL] infeasibility proof                the rows aggregate to at least 0.000000000000e+00, the column bounds allow at most 6.675720214844e-05, a contradiction of -6.676e-05
@@ -4962,11 +4952,11 @@ Measured on SANKHYA commit `1659c8b` against HiGHS 1.16.0 (highspy, separate pro
 - `scaled_sc205`: optimal, verifier rejects: [FAIL] row activity                      worst violation 1.345e-01 (1.345e-01 relative to the row's terms) on R116; [FAIL] activity agreement                max /ours - solver's/ = 1.345e-01; [
 - `scaled_sc50a`: optimal, verifier rejects: [FAIL] reduced costs                     max /c - A^T y - d/ = 1.112e-04 (1.000e+00 relative to its terms) on C44
 - `scaled_sc50b`: optimal, verifier rejects: [FAIL] row activity                      worst violation 1.150e-04 (1.150e-04 relative to the row's terms) on R35; [FAIL] activity agreement                max /ours - solver's/ = 1.150e-04
-- `scaled_scagr7`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C96
+- `scaled_scagr7`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         2 unbounded in the direction used, so the aggregate proves nothing: C56, C96
 - `scaled_scfxm1`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C116
 - `scaled_scfxm2`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C690
 - `scaled_scfxm3`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C1104
-- `scaled_scorpion`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         2 unbounded in the direction used, so the aggregate proves nothing: C249, C263
+- `scaled_scorpion`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         3 unbounded in the direction used, so the aggregate proves nothing: C249, C263, C281
 - `scaled_scrs8`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C1132
 - `scaled_scsd1`: optimal, verifier rejects: [FAIL] row activity                      worst violation 2.271e-05 (2.271e-05 relative to the row's terms) on R7; [FAIL] activity agreement                max /ours - solver's/ = 2.271e-05; [FA
 - `scaled_scsd6`: optimal, verifier rejects: [FAIL] row activity                      worst violation 3.052e-05 (3.052e-05 relative to the row's terms) on R101; [FAIL] activity agreement                max /ours - solver's/ = 3.052e-05; [
@@ -4986,7 +4976,7 @@ Measured on SANKHYA commit `1659c8b` against HiGHS 1.16.0 (highspy, separate pro
 - `scaled_stair`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C406
 - `scaled_standata`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C235
 - `scaled_standmps`: infeasible, verifier rejects: [FAIL] infeasibility proof                the rows aggregate to at least 0.000000000000e+00, the column bounds allow at most 9.918212890625e-05, a contradiction of -9.918e-05
-- `scaled_stocfor1`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C86
+- `scaled_stocfor1`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         9 unbounded in the direction used, so the aggregate proves nothing: C3, C4, C5, C8, C12
 - `scaled_truss`: optimal, verifier rejects: [FAIL] row activity                      worst violation 1.562e-02 (1.562e-02 relative to the row's terms) on R458; [FAIL] activity agreement                max /ours - solver's/ = 1.562e-02; [
 - `scaled_tuff`: infeasible on an instance that is optimal
 - `scaled_vtp.base`: infeasible, verifier rejects: [FAIL] aggregate is bounded above         1 unbounded in the direction used, so the aggregate proves nothing: C114
