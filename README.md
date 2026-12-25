@@ -298,8 +298,9 @@ MIPLIB 2017 is benchmarked too. On the v1.0.0 commit, `1fc8526b`, **18 of 30** e
 reach the published optimum and **10 of 30** also prove it, all 30 with a verified point
 (`bench/results/miplib-1fc8526b.csv`, 60 s, one thread, a GitHub-hosted runner). Against
 `ad57c03` it reaches five more (`ej`, `enlight8`, `enlight_hard`, `neos5`, `noswot`) and one
-fewer (`markshare_4_0`), and it loses one proof, `neos-3611689-kaihu`; the machine differs too,
-and both `enlight8` and `neos-3611689-kaihu` are known to move with the seed (below). The run
+fewer (`markshare_4_0`), and it loses one proof, `neos-3611689-kaihu`. The two runs were on
+different computers (a rented EPYC node then, a GitHub-hosted Xeon now), so 14 to 18 is not a
+measured improvement of the solver: both `enlight8` and `neos-3611689-kaihu` are known to move with the seed (below). The run
 before it: **14 of 30** reach the published optimum and
 **11 of 30** also prove it under the shipped defaults (`bench/results/miplib-ad57c03.csv`, 60 s,
 on `main` at `ad57c03`, the first run with formulation symmetry on by default (#717), alone on

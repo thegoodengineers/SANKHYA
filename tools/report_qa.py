@@ -45,7 +45,7 @@ QA = [
      "win count: most pairs are ties, because most Netlib instances finish in milliseconds.",
      "{h2h_netlib_csv} at `{h2h_netlib_commit}`; `docs/BENCHMARKS.md` section 4a.1."),
     ("And on larger LPs?",
-     "On the Kennington set HiGHS is clearly ahead: SGM {h2h_kennington_sankhya_sgm} s "
+     "On the Kennington set HiGHS is still ahead: SGM {h2h_kennington_sankhya_sgm} s "
      "against {h2h_kennington_highs_sgm} s, SANKHYA faster on {h2h_kennington_wins} of "
      "{h2h_kennington_compared} and slower on {h2h_kennington_losses}, a median ratio of "
      "{h2h_kennington_median}. On Mittelmann's LPs SANKHYA finishes {mittelmann_passed} of "

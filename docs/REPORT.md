@@ -359,7 +359,7 @@ Slower in the aggregate. Shifted geometric mean with a 10 s shift over 92 instan
 
 **Q6. And on larger LPs?**
 
-On the Kennington set HiGHS is clearly ahead: SGM 1.425 s against 1.295 s, SANKHYA faster on 5 of 16 and slower on 6, a median ratio of 1.00x. On Mittelmann's LPs SANKHYA finishes 8 of 16 inside the limit. Speed at size is the main open work.
+On the Kennington set HiGHS is still ahead: SGM 1.425 s against 1.295 s, SANKHYA faster on 5 of 16 and slower on 6, a median ratio of 1.00x. On Mittelmann's LPs SANKHYA finishes 8 of 16 inside the limit. Speed at size is the main open work.
 
 *Evidence: `bench/results/head-to-head-kennington-1fc8526b.csv`, section 4a.2; `bench/results/mittelmann-1fc8526b.csv`, section 1d of `docs/BENCHMARKS.md`.*
 

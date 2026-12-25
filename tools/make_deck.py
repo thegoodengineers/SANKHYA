@@ -91,14 +91,21 @@ class Deck:
                   f"Source: {source}", 10, GREY)
         return slide
 
-    def table(self, slide, rows, x, y, w, size=12, first_bold=True):
+    def table(self, slide, rows, x, y, w, size=12, first_bold=True, row_height=0.35,
+              first_width=None):
         shape = slide.shapes.add_table(len(rows), len(rows[0]), x, y, w,
-                                       Inches(0.35) * len(rows))
+                                       Inches(row_height) * len(rows))
         table = shape.table
+        if first_width:
+            table.columns[0].width = first_width
+            for c in range(1, len(rows[0])):
+                table.columns[c].width = (w - first_width) // (len(rows[0]) - 1)
         for r, row in enumerate(rows):
             for c, value in enumerate(row):
                 cell = table.cell(r, c)
                 cell.text = plain(value)
+                if row_height < 0.35:
+                    cell.margin_top = cell.margin_bottom = Inches(0.03)
                 for para in cell.text_frame.paragraphs:
                     for run in para.runs:
                         run.font.size = Pt(size)
@@ -293,21 +300,23 @@ def write(F: dict, target: Path) -> None:  # noqa: C901 - one slide after anothe
     d.text(s, Inches(0.5), Inches(1.3), W - Inches(1), Inches(0.5),
            f("Maros-Meszaros convex QP, {h2h_maros_n} instances, {h2h_maros_limit} s limit, "
              "head-to-head"), 14, NAVY, True)
-    d.table(s, rows, Inches(0.5), Inches(1.8), Inches(7.5), 12)
+    # Nine solvers and a header must end above the three figures at 5.2 in.
+    d.table(s, rows, Inches(0.5), Inches(1.75), Inches(7.5), 10, row_height=0.27,
+            first_width=Inches(2.2))
     d.text(s, Inches(8.3), Inches(1.8), Inches(4.6), Inches(3), [
         f("A rival's optimal status is not taken on trust either: the verifier rejected "
           "{h2h_maros_rejected} rival QP answers in this run, and only verified runs count "
           "for time. Against HiGHS instance by instance: faster on {h2h_maros_wins}, tie on "
           "{h2h_maros_ties}, slower on {h2h_maros_losses} of {h2h_maros_compared}."),
-        f("Alone, on the laptop: {maros_matched} of {maros_n} at the published objective, "
+        f("In SANKHYA's own run: {maros_matched} of {maros_n} at the published objective, "
           "{maros_rejected} optimal answers rejected ({maros_csv}).")], 12)
-    d.big(s, Inches(0.5), Inches(4.9), f("{miplib_matched} of {miplib_n}"),
+    d.big(s, Inches(0.5), Inches(5.2), f("{miplib_matched} of {miplib_n}"),
           f("MIPLIB 2017 easy set at the published optimum, {miplib_proved} of {miplib_n} "
             "proved optimal inside the limit ({miplib_csv})"), Inches(4))
-    d.big(s, Inches(4.8), Inches(4.9), f("{hs_matched} of {hs_n}"),
+    d.big(s, Inches(4.8), Inches(5.2), f("{hs_matched} of {hs_n}"),
           f("Hock-Schittkowski NLP at the published objective, {hs_verified} accepted by the "
             "checker ({hs_csv})"), Inches(4))
-    d.big(s, Inches(9.1), Inches(4.9), f("{minlp_matched} of {minlp_n}"),
+    d.big(s, Inches(9.1), Inches(5.2), f("{minlp_matched} of {minlp_n}"),
           f("convex MINLPLib at the published objective, {minlp_verified} accepted "
             "({minlp_csv})"), Inches(4))
 
@@ -380,7 +389,7 @@ def write(F: dict, target: Path) -> None:  # noqa: C901 - one slide after anothe
 
     # 10 packaging
     s = d.slide("Packaging: no compiler needed, checked on a fresh machine by CI",
-                ".github/workflows/release.yml; docs/PROVENANCE.md section 2b; the v1.0.0-rc2 "
+                ".github/workflows/release.yml; docs/PROVENANCE.md section 2b; the v1.0.0 "
                 "release")
     d.text(s, Inches(0.5), Inches(1.4), Inches(6.2), Inches(5.2), [
         "Release archives: Linux x86-64 CPU and CUDA (runtime linked in), Windows x64 CPU, "
@@ -394,7 +403,7 @@ def write(F: dict, target: Path) -> None:  # noqa: C901 - one slide after anothe
         "Every archive's MANIFEST.txt records the commit, compiler and libraries; CI fails the "
         "packaging if any of them is an optimization solver."], 13)
     d.text(s, Inches(7), Inches(1.5), Inches(5.8), Inches(3), [
-        "pip install https://github.com/thegoodengineers/SANKHYA/releases/download/v1.0.0-rc2/"
+        "pip install https://github.com/thegoodengineers/SANKHYA/releases/download/v1.0.0/"
         "sankhya-1.0.0-py3-none-manylinux_2_35_x86_64.whl",
         "python -c \"import sankhya; print(sankhya.Model.read('demo/crude_blend.mps')"
         ".solve().objective)\"",
